@@ -1,0 +1,16 @@
+PMID: 36791160
+Title: Respiratory Syncytial Virus Prefusion F Protein Vaccine in Older Adults.
+Authors: Papi A, Ison MG, Langley JM, Lee DG, Leroux-Roels I, Martinon-Torres F, Schwarz TF, van Zyl-Smit RN, Campora L, Dezutter N, de Schrevel N, Fissette L, David MP, Van der Wielen M, Kostanyan L, Hulstrøm V
+Journal: The New England journal of medicine (2023 Feb 16)
+Citation: 388(7):595-608
+DOI: 10.1056/NEJMoa2209604
+Retrieved: 2026-11-28 via PubMed MCP (get_article_metadata)
+
+Abstract:
+BACKGROUND: Respiratory syncytial virus (RSV) is an important cause of acute respiratory infection, lower respiratory tract disease, clinical complications, and death in older adults. There is currently no licensed vaccine against RSV infection.
+
+METHODS: In an ongoing, international, placebo-controlled, phase 3 trial, we randomly assigned, in a 1:1 ratio, adults 60 years of age or older to receive a single dose of an AS01_E_-adjuvanted RSV prefusion F protein-based candidate vaccine (RSVPreF3 OA) or placebo before the RSV season. The primary objective was to show vaccine efficacy of one dose of the RSVPreF3 OA vaccine against RSV-related lower respiratory tract disease, confirmed by reverse-transcriptase polymerase chain reaction (RT-PCR), during one RSV season. The criterion for meeting the primary objective was a lower limit of the confidence interval around the efficacy estimate of more than 20%. Efficacy against severe RSV-related lower respiratory tract disease and RSV-related acute respiratory infection was assessed, and analyses according to RSV subtype (A and B) were performed. Safety was evaluated.
+
+RESULTS: A total of 24,966 participants received one dose of the RSVPreF3 OA vaccine (12,467 participants) or placebo (12,499). Over a median follow-up of 6.7 months, vaccine efficacy against RT-PCR-confirmed RSV-related lower respiratory tract disease was 82.6% (96.95% confidence interval [CI], 57.9 to 94.1), with 7 cases (1.0 per 1000 participant-years) in the vaccine group and 40 cases (5.8 per 1000 participant-years) in the placebo group. Vaccine efficacy was 94.1% (95% CI, 62.4 to 99.9) against severe RSV-related lower respiratory tract disease (assessed on the basis of clinical signs or by the investigator) and 71.7% (95% CI, 56.2 to 82.3) against RSV-related acute respiratory infection. Vaccine efficacy was similar against the RSV A and B subtypes (for RSV-related lower respiratory tract disease: 84.6% and 80.9%, respectively; for RSV-related acute respiratory infection: 71.9% and 70.6%, respectively). High vaccine efficacy was observed in various age groups and in participants with coexisting conditions. The RSVPreF3 OA vaccine was more reactogenic than placebo, but most adverse events for which reports were solicited were transient, with mild-to-moderate severity. The incidences of serious adverse events and potential immune-mediated diseases were similar in the two groups.
+
+CONCLUSIONS: A single dose of the RSVPreF3 OA vaccine had an acceptable safety profile and prevented RSV-related acute respiratory infection and lower respiratory tract disease and severe RSV-related lower respiratory tract disease in adults 60 years of age or older, regardless of RSV subtype and the presence of underlying coexisting conditions. (Funded by GlaxoSmithKline Biologicals; AReSVi-006 ClinicalTrials.gov number, NCT04886596.).
