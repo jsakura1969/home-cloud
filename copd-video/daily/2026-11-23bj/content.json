@@ -1,0 +1,210 @@
+{
+  "date": "2026-11-23bj",
+  "topicId": "asthma-triple",
+  "edition": "japan",
+  "theme": "日本人での喘息3剤吸入薬",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本の喘息治療",
+      "title": "3剤吸入薬<br>日本人では？",
+      "sub": "日本の研究から",
+      "illustration": "inhaler-flat"
+    },
+    {
+      "type": "stat",
+      "label": "コントロール不良→良好に",
+      "count": 92,
+      "unit": "%",
+      "sub": "ICS/LABAから切り替えた日本人<br>（テリルジー100）",
+      "note": "12週・比較対照のない小規模研究",
+      "src": "Kushima Y, et al. Front Allergy 2025｜PMID 40166623"
+    },
+    {
+      "type": "duo",
+      "label": "切り替え8週後の肺機能（1秒量）",
+      "cards": [
+        {
+          "name": "テリルジー100",
+          "value": "+110mL",
+          "sub": "35人",
+          "tone": "accent"
+        },
+        {
+          "name": "テリルジー200",
+          "value": "+117mL",
+          "sub": "30人",
+          "tone": "accent"
+        }
+      ],
+      "src": "Kushima Y, et al. Front Allergy 2025｜PMID 40166623"
+    },
+    {
+      "type": "stat",
+      "label": "日本人で1年間の安全性を確認",
+      "count": 111,
+      "unit": "人",
+      "sub": "新たな安全上の問題なし（52週）",
+      "note": "比較対照のない試験",
+      "src": "Hozawa S, et al. J Asthma Allergy 2021｜PMID 34262299"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "日本人のデータも",
+        "増えてきた"
+      ],
+      "take": "口の渇きや声がれに注意し<br>主治医と相談を",
+      "src": "Kushima Y, et al. Front Allergy 2025｜PMID 40166623 ／ Hozawa S, et al. J Asthma Allergy 2021｜PMID 34262299"
+    }
+  ],
+  "narration": [
+    "喘息の三剤吸入薬、日本人ではどうでしょうか。",
+    "コントロール不良だった人の約九割が、良好になりました。",
+    "八週後には、肺機能が百ミリリットル以上よくなりました。",
+    "日本人百十一人で、一年間の安全性も確かめられています。",
+    "口の渇きや声がれに注意して、主治医と相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "92",
+      "source": "PMID 40166623",
+      "quote": "Patients with ACT scores of <20 (i.e., poor control) before switching showed a greater improvement in the symptoms during T100 therapy, and 92% had reached an ACT score of >20 (i.e., good control)."
+    },
+    {
+      "scene": 1,
+      "value": "100",
+      "from": "T100",
+      "derivation": "T100（FF-UMEC-VI 100-62.5-25 µg）＝テリルジー100",
+      "source": "PMID 40166623",
+      "quote": "Patients with ACT scores of <20 (i.e., poor control) before switching showed a greater improvement in the symptoms during T100 therapy, and 92% had reached an ACT score of >20 (i.e., good control)."
+    },
+    {
+      "scene": 1,
+      "value": "12",
+      "source": "PMID 40166623",
+      "quote": "The ΔFEV1 was improved by more than 100 ml at 8 weeks after switching in both groups (T100, 110.4 ± 39.8 ml; T200, 117.1 ± 39.8 ml) (p < 0.05) but slightly decreased at 12 weeks."
+    },
+    {
+      "scene": 2,
+      "value": "8",
+      "source": "PMID 40166623",
+      "quote": "The ΔFEV1 was improved by more than 100 ml at 8 weeks after switching in both groups (T100, 110.4 ± 39.8 ml; T200, 117.1 ± 39.8 ml) (p < 0.05) but slightly decreased at 12 weeks."
+    },
+    {
+      "scene": 2,
+      "value": "110",
+      "from": "110.4",
+      "derivation": "110.4 ml → +110mL",
+      "source": "PMID 40166623",
+      "quote": "The ΔFEV1 was improved by more than 100 ml at 8 weeks after switching in both groups (T100, 110.4 ± 39.8 ml; T200, 117.1 ± 39.8 ml) (p < 0.05) but slightly decreased at 12 weeks."
+    },
+    {
+      "scene": 2,
+      "value": "117",
+      "from": "117.1",
+      "derivation": "117.1 ml → +117mL",
+      "source": "PMID 40166623",
+      "quote": "The ΔFEV1 was improved by more than 100 ml at 8 weeks after switching in both groups (T100, 110.4 ± 39.8 ml; T200, 117.1 ± 39.8 ml) (p < 0.05) but slightly decreased at 12 weeks."
+    },
+    {
+      "scene": 2,
+      "value": "100",
+      "from": "T100",
+      "derivation": "T100＝テリルジー100",
+      "source": "PMID 40166623",
+      "quote": "The ΔFEV1 was improved by more than 100 ml at 8 weeks after switching in both groups (T100, 110.4 ± 39.8 ml; T200, 117.1 ± 39.8 ml) (p < 0.05) but slightly decreased at 12 weeks."
+    },
+    {
+      "scene": 2,
+      "value": "200",
+      "from": "T200",
+      "derivation": "T200＝テリルジー200",
+      "source": "PMID 40166623",
+      "quote": "The ΔFEV1 was improved by more than 100 ml at 8 weeks after switching in both groups (T100, 110.4 ± 39.8 ml; T200, 117.1 ± 39.8 ml) (p < 0.05) but slightly decreased at 12 weeks."
+    },
+    {
+      "scene": 2,
+      "value": "35",
+      "from": "Thirty-five",
+      "derivation": "Thirty-five → 35人",
+      "source": "PMID 40166623",
+      "quote": "Thirty-five patients were switched to T100, and thirty patients were switched to T200."
+    },
+    {
+      "scene": 2,
+      "value": "30",
+      "from": "thirty",
+      "derivation": "thirty → 30人",
+      "source": "PMID 40166623",
+      "quote": "Thirty-five patients were switched to T100, and thirty patients were switched to T200."
+    },
+    {
+      "scene": 3,
+      "value": "111",
+      "source": "PMID 34262299",
+      "quote": "A total of 111 Japanese patients were included in the intention-to-treat (ITT) population."
+    },
+    {
+      "scene": 3,
+      "value": "52",
+      "source": "PMID 34262299",
+      "quote": "No new safety concerns were identified throughout the 52-week treatment period."
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "3",
+      "reason": "「3剤」＝配合されている薬の数"
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "reason": "「1秒量」＝肺機能検査の項目名（FEV1）"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "reason": "「1年間」＝52週の言い換え"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 40166623",
+      "reason": "獨協医科大学などで日本人の喘息患者65人を対象にした前向き研究"
+    },
+    {
+      "source": "PMID 34262299",
+      "reason": "日本人の喘息患者111人を対象にした52週の第III相試験"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "テリルジー（フルチカゾンフランカルボン酸エステル／ウメクリジニウム／ビランテロール）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書（2026-11-23 本文を直接確認）：効能又は効果「気管支喘息（吸入ステロイド剤、長時間作用性吸入抗コリン剤及び長時間作用性吸入β2刺激剤の併用が必要な場合）」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/340278_2290804G1022_1_07"
+    },
+    {
+      "treatment": "ICS/LABA 配合剤（2剤）",
+      "status": "approved",
+      "evidence": "PMDA 2013年度承認品目一覧：レルベアエリプタ「気管支喘息（吸入ステロイド剤及び長時間作動型吸入β2刺激剤の併用が必要な場合）」 https://www.pmda.go.jp/files/000232598.pdf"
+    }
+  ],
+  "youtube": {
+    "title": "喘息の3剤吸入薬、日本人での効果と安全性は？【30秒エビデンス・日本のデータ】",
+    "summary": "ICS/LABAからテリルジーに切り替えた日本人の研究では、コントロール不良の人の92%が良好になり、8週後の1秒量は110〜117mL改善しました（比較対照のない小規模研究）。日本人111人の52週の試験では、新たな安全上の問題はみられませんでした。",
+    "tags": [
+      "喘息",
+      "3剤配合",
+      "テリルジー",
+      "日本人",
+      "日本のデータ"
+    ],
+    "hashtags": [
+      "#喘息"
+    ]
+  }
+}

@@ -144,7 +144,13 @@
       "hint": "JAMA 2021 メタ解析（Kim LHY）、IRIDIUM・CAPTAIN・KALOS/LOGOS。【日本：承認済み】テリルジー（喘息 2020年）、エナジア（2020年）、ビレーズトリ14.4（喘息 2026年8月）",
       "date": "2026-11-23b",
       "number": 11,
-      "video": "daily/2026-11-23b/short.mp4"
+      "video": "daily/2026-11-23b/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-11-23bj",
+        "number": 11,
+        "video": "daily/2026-11-23bj/short.mp4"
+      }
     },
     {
       "id": "asthma-biologics",
