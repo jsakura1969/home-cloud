@@ -19,7 +19,7 @@ const DISCLAIMER = "本動画は一般的な医療情報の提供を目的とし
 
 const [date, ...flags] = process.argv.slice(2);
 const checkOnly = flags.includes("--check-only");
-// 同じ日に2本目を作るときは日付のあとに英小文字を付ける（例: 2026-11-23b）
+// 同じ日に2本目を作るときは日付のあとに英小文字を付ける（例: 2026-11-23b）。末尾 j は日本版（例: 2026-11-30j）
 if (!/^\d{4}-\d{2}-\d{2}[a-z]?$/.test(date ?? "")) {
   console.error("usage: node build/daily.mjs <YYYY-MM-DD[b]> [--check-only]");
   process.exit(2);
@@ -45,13 +45,18 @@ if (!checkOnly) rmSync(join(DAY, "ready.json"), { force: true });
 const content = JSON.parse(readFileSync(join(DAY, "content.json"), "utf8"));
 const topics = JSON.parse(readFileSync(TOPICS_FILE, "utf8"));
 const topic = topics.topics.find((t) => t.id === content.topicId);
+// 世界版（YYYY-MM-DD）と日本版（同じ日付＋"j"）。日本版は content.edition = "japan"
+const isJapan = date.endsWith("j");
+const EDITION_LABEL = isJapan ? "日本のデータ" : "世界のデータ";
 
 // ---------------------------------------------------------------- 2. 関門: 構造・テーマ
 step("gate: structure and topic");
 if (content.date !== date) fail(`content.date (${content.date}) != ${date}`);
 if (!topic) fail(`topicId "${content.topicId}" is not in topics.json`);
-else if (topic.status === "done" && topic.date !== date) fail(`topic "${topic.id}" was already published on ${topic.date}`);
-else ok(`topic ${content.topicId}`);
+else if (!isJapan && topic.status === "done" && topic.date !== date) fail(`topic "${topic.id}" was already published on ${topic.date}`);
+else if (isJapan && topic.jp?.status === "done" && topic.jp.date !== date) fail(`topic "${topic.id}" (日本版) was already published on ${topic.jp.date}`);
+else ok(`topic ${content.topicId}${isJapan ? "（日本版）" : ""}`);
+if ((content.edition ?? "world") !== (isJapan ? "japan" : "world")) fail(`content.edition must be "${isJapan ? "japan" : "world"}" for ${date}（日本版はフォルダ名の末尾が j）`);
 if (!content.theme || [...content.theme].length > 18) fail("theme must be 1–18 characters");
 if (!Array.isArray(content.scenes) || content.scenes.length !== 5) fail("scenes must have exactly 5 items");
 if (!Array.isArray(content.narration) || content.narration.length !== 5) fail("narration must have exactly 5 lines");
@@ -70,6 +75,17 @@ const srcFiles = existsSync(join(DAY, "sources")) ? readdirSync(join(DAY, "sourc
 const sourceText = {};
 for (const f of srcFiles) sourceText[f.replace(/\.txt$/, "")] = norm(readFileSync(join(DAY, "sources", f), "utf8"));
 // "PMID 12345" → PMID-12345, "NCT01234567" → NCT01234567, "FDA ..." は sources/FDA-*.txt が1つ以上必要
+// 日本の公的資料：画面の出典にこの名前を書き、sources/<接頭辞>-*.txt に本文（1行目は URL: ...）を保存する
+const OFFICIAL = [
+  { re: /FDA|DailyMed/, prefix: "FDA-" },
+  { re: /厚生労働省|厚労省/, prefix: "MHLW-" },
+  { re: /e-Stat|政府統計/, prefix: "ESTAT-" },
+  { re: /JIHS|国立健康危機管理研究機構|国立感染症研究所/, prefix: "JIHS-" },
+  { re: /結核予防会|結核研究所/, prefix: "JATA-" },
+  { re: /PMDA|医薬品医療機器総合機構/, prefix: "PMDA-" },
+];
+const JP_PREFIXES = ["MHLW-", "ESTAT-", "JIHS-", "JATA-", "PMDA-"];
+const officialIn = (text) => OFFICIAL.filter((o) => o.re.test(String(text ?? ""))).map((o) => o.prefix);
 const refsIn = (text) => {
   const refs = [];
   for (const m of String(text).matchAll(/PMID[\s:：]*(\d{5,9})/g)) refs.push(`PMID-${m[1]}`);
@@ -91,8 +107,8 @@ for (const [k, s] of (content.scenes ?? []).entries()) {
   // 根拠シーン（1〜3）には、検証できる出典（PMID / NCT / FDA 文書）が必要
   if (k >= 1 && k <= 3) {
     const refs = refsIn(s.src);
-    const fdaOk = /FDA|DailyMed/.test(s.src ?? "") && srcFiles.some((f) => f.startsWith("FDA-"));
-    if (!refs.length && !fdaOk) fail(`scene ${k}: src must cite a PMID, NCT number or FDA document`);
+    const officialOk = officialIn(s.src).some((p) => srcFiles.some((f) => f.startsWith(p)));
+    if (!refs.length && !officialOk) fail(`scene ${k}: src must cite a PMID, NCT number, FDA document or 日本の公的資料（厚生労働省・e-Stat・JIHS・結核予防会・PMDA）`);
   }
   for (const r of refsIn(s.src)) if (!sourceText[r]) fail(`scene ${k}: ${r} is cited but sources/${r}.txt is missing`);
   // 画面に出る数値は、すべて引用文で裏付けるか、plainNumbers で理由を書く
@@ -103,7 +119,7 @@ for (const [k, s] of (content.scenes ?? []).entries()) {
   }
 }
 for (const [i, c] of claims.entries()) {
-  const id = refsIn(c.source)[0] ?? (/^FDA-/.test(c.source) ? c.source : null);
+  const id = refsIn(c.source)[0] ?? (OFFICIAL.some((o) => String(c.source).startsWith(o.prefix)) ? c.source : null);
   const text = id && sourceText[id];
   if (!text) {
     fail(`claim ${i} (${c.value}): source "${c.source}" has no sources/*.txt`);
@@ -117,6 +133,25 @@ for (const [i, c] of claims.entries()) {
   const scene = content.scenes[c.scene];
   if (scene && c.scene >= 1 && id.startsWith("PMID") && !refsIn(scene.src).includes(id) && !refsIn(content.scenes[4]?.src).includes(id))
     fail(`claim ${i}: ${id} is not shown in scene ${c.scene}'s source line`);
+  const pre = OFFICIAL.find((o) => id.startsWith(o.prefix))?.prefix;
+  if (scene && c.scene >= 1 && pre && !officialIn(scene.src).includes(pre) && !officialIn(content.scenes[4]?.src).includes(pre))
+    fail(`claim ${i}: ${id} の発行元（${pre}）を scene ${c.scene} の出典に書く`);
+}
+// 日本版：日本のデータ（日本の公的資料、または日本の患者の研究）に基づく数字が1つ以上必要
+if (isJapan) {
+  const jpStudies = content.japanStudies ?? [];
+  for (const [i, j] of jpStudies.entries()) {
+    if (!j.source || !j.reason) fail(`japanStudies[${i}]: source（PMID ...）と reason（日本の患者を対象にした研究である根拠）が必要`);
+    const id = refsIn(j.source)[0];
+    if (id && sourceText[id] && !/japan|japanese|日本/.test(sourceText[id])) fail(`japanStudies[${i}]: ${id}.txt に Japan / 日本 の記載がない`);
+  }
+  const jpIds = new Set(jpStudies.map((j) => refsIn(j.source)[0]).filter(Boolean));
+  const jpClaims = claims.filter((c) => {
+    const id = refsIn(c.source)[0] ?? c.source;
+    return JP_PREFIXES.some((p) => String(id).startsWith(p)) || jpIds.has(id);
+  });
+  if (!jpClaims.length) fail("日本版: 日本の公的資料（MHLW-/ESTAT-/JIHS-/JATA-/PMDA-）か japanStudies の研究から取った数字（claims）が1つ以上必要");
+  else ok(`日本のデータ ${jpClaims.length} 件`);
 }
 // 日本での承認状況（ユーザーの方針: 未承認の治療も扱えるが、必ず画面に注釈を付ける）
 const japan = content.japan ?? [];
@@ -149,7 +184,8 @@ stop();
 
 // ---------------------------------------------------------------- 4. HTML・lint・レイアウト
 step("build composition");
-const number = topic.number ?? Math.max(0, ...topics.topics.map((t) => t.number ?? 0)) + 1;
+// 日本版は世界版と同じ番号（世界版がまだなら新しい番号）
+const number = topic.number ?? topic.jp?.number ?? Math.max(0, ...topics.topics.map((t) => Math.max(t.number ?? 0, t.jp?.number ?? 0))) + 1;
 const build = join(ROOT, ".build", `daily-${date}`);
 const voiceDir = join(DAY, "voice");
 rmSync(build, { recursive: true, force: true });
@@ -165,7 +201,7 @@ const writeHtml = (clips) =>
     buildHtml(content, {
       compId: `daily-${date}`,
       title: `${SERIES} #${number} ${content.theme}`,
-      seriesHtml: `<b>呼吸器</b> エビデンス・ショート`,
+      seriesHtml: `<b>呼吸器</b> エビデンス・ショート｜<b>${EDITION_LABEL}</b>`,
       badgeHtml: `<div class="ep">#${number}</div>`,
       clips,
       bgmSrc: "assets/bgm/ambient.wav",
@@ -234,7 +270,9 @@ for (const s of content.scenes.flatMap((sc) => String(sc.src ?? "").split(/／/)
   if (refs.length && refs.every((r) => seenRefs.has(r))) continue;
   if (!refs.length && sources.some((x) => x.startsWith(s))) continue;
   refs.forEach((r) => seenRefs.add(r));
-  const links = refs.map((r) => (r.startsWith("PMID-") ? `https://pubmed.ncbi.nlm.nih.gov/${r.slice(5)}/` : `https://clinicaltrials.gov/study/${r}`));
+  const official = refs.length ? [] : officialIn(s).flatMap((p) => srcFiles.filter((f) => f.startsWith(p)))
+    .map((f) => readFileSync(join(DAY, "sources", f), "utf8").match(/^URL:\s*(\S+)/m)?.[1]).filter(Boolean);
+  const links = official.length ? [...new Set(official)] : refs.map((r) => (r.startsWith("PMID-") ? `https://pubmed.ncbi.nlm.nih.gov/${r.slice(5)}/` : `https://clinicaltrials.gov/study/${r}`));
   sources.push(links.length ? `${s}\n  ${links.join(" ")}` : s);
 }
 const title = `${yt.title} #Shorts`;
@@ -245,11 +283,13 @@ const description = [
   ...sources.map((s) => `・${s}`),
   "",
   "▼この動画について",
-  `${SERIES} #${number}。論文・臨床試験データベース（PubMed／ClinicalTrials.gov／FDA）の情報をもとに作成しています。`,
+  isJapan
+    ? `${SERIES} #${number}（日本のデータ）。厚生労働省などの日本の公的統計と論文の情報をもとに作成しています。`
+    : `${SERIES} #${number}（世界のデータ）。論文・臨床試験データベース（PubMed／ClinicalTrials.gov／FDA）の情報をもとに作成しています。`,
   DISCLAIMER,
   credit,
   "",
-  ["#呼吸器", "#医療", "#Shorts", ...(yt.hashtags ?? [])].join(" "),
+  ["#呼吸器", "#医療", "#Shorts", ...(isJapan ? ["#日本のデータ"] : []), ...(yt.hashtags ?? [])].join(" "),
 ].join("\n");
 if ([...title].length > 100) fail(`title too long (${[...title].length} > 100)`);
 if (Buffer.byteLength(description) > 4900) fail("description exceeds YouTube's 5000-byte limit");
@@ -270,10 +310,14 @@ writeFileSync(join(DAY, "metadata.json"), JSON.stringify(metadata, null, 2) + "\
 ok("metadata.json");
 
 // ---------------------------------------------------------------- 9. 合格
-topic.status = "done";
-topic.date = date;
-topic.number = number;
-topic.video = `daily/${date}/short.mp4`;
+if (isJapan) {
+  topic.jp = { status: "done", date, number, video: `daily/${date}/short.mp4` };
+} else {
+  topic.status = "done";
+  topic.date = date;
+  topic.number = number;
+  topic.video = `daily/${date}/short.mp4`;
+}
 writeFileSync(TOPICS_FILE, JSON.stringify(topics, null, 2) + "\n");
-writeFileSync(join(DAY, "ready.json"), JSON.stringify({ date, topicId: content.topicId, number, checks: passed, createdAt: new Date().toISOString() }, null, 2) + "\n");
+writeFileSync(join(DAY, "ready.json"), JSON.stringify({ date, topicId: content.topicId, edition: isJapan ? "japan" : "world", number, checks: passed, createdAt: new Date().toISOString() }, null, 2) + "\n");
 console.log(`\n✓ all checks passed (${passed.length}) — daily/${date}/ready.json written\n- ${passed.join("\n- ")}`);

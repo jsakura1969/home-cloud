@@ -99,7 +99,7 @@ function sceneBody(s, i, credit) {
           <div class="bar-row a">
             <div class="bar-name">${b.name}</div>
             <div class="bar-track"><div class="bar-fill tone-${b.tone}" style="width:${((b.value / max) * 100).toFixed(1)}%"></div></div>
-            <div class="bar-val tone-text-${b.tone}">${b.value}</div>
+            <div class="bar-val tone-text-${b.tone}">${Number.isInteger(b.value) && b.value >= 1000 ? fmt(b.value) : b.value}</div>
           </div>`,
         )
         .join("");

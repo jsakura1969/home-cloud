@@ -1,7 +1,10 @@
-# 毎日の1本を作る手順（RUNBOOK）
+# 毎日の2本（世界版・日本版）を作る手順（RUNBOOK）
 
 毎日のスケジュールタスクで起動したセッションは、この手順に従う。
-目的は、呼吸器の話題を1つ選び、論文・臨床試験・FDA の根拠にもとづいて30秒の縦型動画を作ること。
+目的は、呼吸器の話題を1つ選び、同じテーマで30秒の縦型動画を**2本**作ること（2026-11-29 からのユーザーの方針）。
+- **世界版**（フォルダ `daily/<DATE>/`、`"edition": "world"`）：論文・臨床試験・FDA など世界の根拠
+- **日本版**（フォルダ `daily/<DATE>j/`、`"edition": "japan"`）：厚生労働省・e-Stat・JIHS・結核予防会・PMDA の日本の公的資料と、日本の患者を対象にした研究
+- 画面上部に「世界のデータ」「日本のデータ」と自動で表示される。番号（#）は同じテーマなら共通
 チェックに合格したらコミットしてプッシュする。**現在は投稿しない方針**で、YouTube 等へのアップロードは自動では行われない（GitHub Actions は手動実行のときだけ動く）。
 確認する人はいないので、**根拠のない数字・言い過ぎは絶対に入れない**。
 
@@ -12,7 +15,8 @@ git pull --ff-only
 npm ci
 ```
 - 日付は日本時間で決める（`TZ=Asia/Tokyo date +%F`）。以下 `<DATE>` と書く。
-- `daily/<DATE>/ready.json` が既にあれば、今日の分は作成済み。何もせずに終了する。
+- `daily/<DATE>/ready.json` と `daily/<DATE>j/ready.json` の両方が既にあれば、今日の分は作成済み。何もせずに終了する。片方だけなら、残りの1本だけ作る。
+- 順番は **世界版 → 日本版**。世界版を作ってプッシュしてから日本版に進む（途中で止まっても世界版は残る）。
 
 ## 1. テーマを選ぶ
 - `daily/topics.json` の `status: "todo"` のうち、**先頭の1件**を選ぶ。
@@ -134,13 +138,30 @@ npm ci
   - 「〜が減った（試験名）」「〜と報告」のように書く
 - まとめの `take` に、受診や主治医への相談を促す一言を入れるとよい。
 
+## 3j. 日本版（`daily/<DATE>j/content.json`）
+世界版と同じテーマ（同じ `topicId`）で、次の点だけ変える。書き方のルール・チェックは世界版と同じ。
+- `"date": "<DATE>j"`、`"edition": "japan"`。`theme` と `youtube.title` に「日本」を入れて世界版と区別する
+- **日本のデータを使う**：
+  - 病気の多さ・死亡・患者数：厚労省の人口動態統計・患者調査、e-Stat、JIHS の感染症発生動向、結核予防会・結核研究所の結核の統計
+  - 薬・ワクチン：PMDA の添付文書・審査報告書（日本での承認・用法・対象）
+  - 日本の患者を対象にした研究（PubMed）：`japanStudies` に `{ "source": "PMID 123", "reason": "日本の多施設コホート" }` を書く
+- 公的資料は本文を `sources/<接頭辞>-<名前>.txt` に保存する。**1行目は `URL: <資料のURL>`**（説明欄にリンクとして載る）。PDF は `pdftotext -layout` で文字を取り出し、そのまま保存する
+  - 接頭辞：厚労省 `MHLW-`、e-Stat `ESTAT-`、JIHS `JIHS-`、結核予防会・結核研究所 `JATA-`、PMDA `PMDA-`
+  - claim の `source` はファイル名（例 `"MHLW-jinkou2025"`）。そのシーンの `src` に発行元の名前（「厚生労働省」「e-Stat」「JIHS」「結核予防会」「PMDA」）を書く
+  - 表の数字は空白で桁区切りされていることが多い（`84 013`）。`from: "84 013"` と `derivation` で言い換える
+- daily.mjs は、日本版に「日本の公的資料か japanStudies から取った数字」が1つ以上あることを確認する
+- 例：`daily/2026-11-25j/`（肺炎の日本版。厚労省 令和7年 人口動態統計）
+- **日本のデータが見つからない場合**：日本版は作らず、`topics.json` のそのテーマに `"jp": { "status": "skipped", "date": "<DATE>", "reason": "…" }` を書いてコミットする（世界版だけで終了してよい）。根拠のない数字で埋めない
+
 ## 4. チェックと書き出し
 ```bash
 node build/daily.mjs <DATE> --check-only   # 構造・出典・数値・レイアウトだけを素早く確認
 node build/daily.mjs <DATE>                # 音声生成（VOICEVOX を自動起動）→ 書き出し → 最終チェック
+node build/daily.mjs <DATE>j --check-only  # 日本版も同じ
+node build/daily.mjs <DATE>j
 ```
 - 失敗したら、表示された理由を直して再実行する。**チェックを緩めたり、`ready.json` を手で作ったりしてはいけない。**
-- 成功すると、`daily/<DATE>/short.mp4`・`preview.jpg`・`metadata.json`・`ready.json` ができる。`topics.json` は自動で `done` になる。
+- 成功すると、`daily/<DATE>/short.mp4`・`preview.jpg`・`metadata.json`・`ready.json` ができる。`topics.json` は自動で `done` になる（日本版はそのテーマの `jp` に記録される）。
 - `preview.jpg`（5シーンの静止画）を必ず目で確認する。文字の重なり・読みにくさ・内容の誤りがあれば直して作り直す。
 - 音声の読みは `daily/<DATE>/voice/manifest.json` の `kana` で確認する。読み違いはカタカナに直す。
 
@@ -149,6 +170,10 @@ node build/daily.mjs <DATE>                # 音声生成（VOICEVOX を自動�
 git add daily/<DATE> daily/topics.json
 git commit -m "Daily short <DATE>: <テーマ>"
 git push origin HEAD:claude/elegant-bohr-9674ux
+# 日本版
+git add daily/<DATE>j daily/topics.json
+git commit -m "Daily short <DATE>j: <テーマ>（日本版）"
+git push origin HEAD:claude/elegant-bohr-9674ux
 ```
 - 現在は投稿しない方針のため、プッシュしても YouTube にはアップロードされない。`.github/workflows/youtube-upload.yml` は手動実行（Run workflow）のときだけ動く。**投稿の操作はしないこと。**
 - 将来、投稿を再開した場合は、アップロード成功時に Actions が `daily/<DATE>/youtube.json` をコミットする。
@@ -156,7 +181,7 @@ git push origin HEAD:claude/elegant-bohr-9674ux
 
 ## 6. 報告
 最後に、次の内容を短く報告する：
-- テーマ
+- テーマ（世界版・日本版それぞれ。日本版を作らなかった場合はその理由）
 - 使った主な出典
 - チェックの結果
 - プッシュしたかどうか

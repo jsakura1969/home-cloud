@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-25j",
+  "topicId": "cap-burden",
+  "edition": "japan",
+  "number": 13,
+  "checks": [
+    "topic cap-burden（日本版）",
+    "日本のデータ 11 件",
+    "11 claims verified against 1 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.7 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-11-29T12:23:30.020Z"
+}
