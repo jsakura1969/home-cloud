@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-21j",
+  "topicId": "asthma-ics",
+  "edition": "japan",
+  "theme": "日本の吸入ステロイドの今",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本の喘息治療",
+      "title": "吸入ステロイド<br>続けられてる？",
+      "sub": "日本の保険データから",
+      "illustration": "inhaler-dpi"
+    },
+    {
+      "type": "stat",
+      "label": "ICS/LABAを続けて使っている人",
+      "count": 38.9,
+      "unit": "%",
+      "sub": "喘息の人28,699人のうち",
+      "note": "日本ではICS/LABAが治療の中心",
+      "src": "Atsuta R, et al. Pulm Ther 2018｜PMID 32026395"
+    },
+    {
+      "type": "compare",
+      "label": "薬が手元にあった日の割合（%）",
+      "bars": [
+        {
+          "name": "1日2回の吸入薬",
+          "value": 21.9,
+          "tone": "muted"
+        },
+        {
+          "name": "1日1回の吸入薬",
+          "value": 26.7,
+          "tone": "accent"
+        }
+      ],
+      "caption": "どちらも<b>4分の1前後</b>",
+      "note": "ICS/LABAを新しく始めた人（1年間）",
+      "src": "Atsuta R, et al. Pulm Ther 2018｜PMID 32026395"
+    },
+    {
+      "type": "stat",
+      "label": "発作止めを年3本以上使う人",
+      "count": 6.4,
+      "unit": "%",
+      "sub": "軽症〜中等症の7,483人",
+      "note": "吸入ステロイド単独では9.9%",
+      "src": "Hozawa S, et al. Respir Investig 2023｜PMID 36689789"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "毎日の吸入が",
+        "発作を防ぐ"
+      ],
+      "take": "症状がなくても<br>自己判断でやめない",
+      "src": "Atsuta R, et al. Pulm Ther 2018｜PMID 32026395 ／ Hozawa S, et al. Respir Investig 2023｜PMID 36689789"
+    }
+  ],
+  "narration": [
+    "吸入ステロイド、日本では続けられているでしょうか。",
+    "喘息の人のうち、続けて使っていたのは約四割でした。",
+    "薬が手元にあった日は、一年の四分の一前後でした。",
+    "発作止めを使いすぎる人は、六・四パーセントでした。",
+    "症状がなくても、毎日の吸入を自己判断でやめないで。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "38.9",
+      "source": "PMID 32026395",
+      "quote": "Of the available patient data (N = 2,953,652), 28,699 patients were identified as having asthma. ICS/LABA was the main asthma treatment prescribed; 11,167 (38.9%) patients were continuous ICS/LABA users."
+    },
+    {
+      "scene": 1,
+      "value": "28699",
+      "from": "28,699",
+      "derivation": "28,699 patients",
+      "source": "PMID 32026395",
+      "quote": "Of the available patient data (N = 2,953,652), 28,699 patients were identified as having asthma. ICS/LABA was the main asthma treatment prescribed; 11,167 (38.9%) patients were continuous ICS/LABA users."
+    },
+    {
+      "scene": 2,
+      "value": "26.7",
+      "source": "PMID 32026395",
+      "quote": "mean (SD) PDC was 26.7% (31.5) for FF/VI versus 21.9% (24.8) for FP/SAL (p = 0.04)"
+    },
+    {
+      "scene": 2,
+      "value": "21.9",
+      "source": "PMID 32026395",
+      "quote": "mean (SD) PDC was 26.7% (31.5) for FF/VI versus 21.9% (24.8) for FP/SAL (p = 0.04)"
+    },
+    {
+      "scene": 2,
+      "value": "4",
+      "from": "26.7",
+      "derivation": "PDC 21.9〜26.7% → 4分の1前後",
+      "source": "PMID 32026395",
+      "quote": "mean (SD) PDC was 26.7% (31.5) for FF/VI versus 21.9% (24.8) for FP/SAL (p = 0.04)"
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "from": "once-daily",
+      "derivation": "once-daily FF/VI → 1日1回／4分の1の分子",
+      "source": "PMID 32026395",
+      "quote": "treatment with once-daily FF/VI was associated with higher medication adherence compared with twice-daily FP/SAL"
+    },
+    {
+      "scene": 2,
+      "value": "2",
+      "from": "twice-daily",
+      "derivation": "twice-daily FP/SAL → 1日2回",
+      "source": "PMID 32026395",
+      "quote": "treatment with once-daily FF/VI was associated with higher medication adherence compared with twice-daily FP/SAL"
+    },
+    {
+      "scene": 3,
+      "value": "6.4",
+      "source": "PMID 36689789",
+      "quote": "Among 7,483 patients with mild-to-moderate asthma, 7,001 (93.6%) and 482 (6.4%) had low and high SABA use, respectively."
+    },
+    {
+      "scene": 3,
+      "value": "7483",
+      "from": "7,483",
+      "derivation": "7,483 patients",
+      "source": "PMID 36689789",
+      "quote": "Among 7,483 patients with mild-to-moderate asthma, 7,001 (93.6%) and 482 (6.4%) had low and high SABA use, respectively."
+    },
+    {
+      "scene": 3,
+      "value": "3",
+      "source": "PMID 36689789",
+      "quote": "SABA overuse was defined as ≥3 canisters per year."
+    },
+    {
+      "scene": 3,
+      "value": "9.9",
+      "source": "PMID 36689789",
+      "quote": "The proportions of patients who overused SABA were 347 (9.9%) and 1,201 (5.6%) in the ICS and ICS/LABA groups, respectively."
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 2,
+      "value": "1",
+      "reason": "「1年間」＝観察期間（12-month post-index period）"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 32026395",
+      "reason": "日本の保険請求データベース（JMDC）を使った日本の喘息患者の研究"
+    },
+    {
+      "source": "PMID 36689789",
+      "reason": "日本の保険請求データベースを使った日本の喘息患者の研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "ICS/LABA 配合剤（フルチカゾンフランカルボン酸エステル／ビランテロール、フルチカゾンプロピオン酸エステル／サルメテロール）",
+      "status": "approved",
+      "evidence": "PMDA 2013年度承認品目一覧：レルベアエリプタ「気管支喘息」 https://www.pmda.go.jp/files/000232598.pdf ／ アドエアも国内で喘息に承認（PMDA 添付文書検索 https://www.pmda.go.jp/PmdaSearch/iyakuSearch/ ）"
+    },
+    {
+      "treatment": "吸入ステロイド単独・発作止め（SABA）",
+      "status": "approved",
+      "evidence": "いずれも国内で喘息治療薬として承認・汎用（研究は国内の保険請求データ https://pubmed.ncbi.nlm.nih.gov/36689789/ ）"
+    }
+  ],
+  "youtube": {
+    "title": "吸入ステロイド、日本では続けられてる？【30秒エビデンス・日本のデータ】",
+    "summary": "日本の保険データ（喘息28,699人）では、ICS/LABAを続けて使っていた人は38.9%でした。新しく始めた人で薬が手元にあった日の割合は、1日1回の薬で26.7%、1日2回の薬で21.9%でした。別の研究では、発作止めを年3本以上使う人は6.4%（吸入ステロイド単独では9.9%）でした。",
+    "tags": [
+      "喘息",
+      "吸入ステロイド",
+      "ICS/LABA",
+      "アドヒアランス",
+      "日本のデータ"
+    ],
+    "hashtags": [
+      "#喘息"
+    ]
+  }
+}
