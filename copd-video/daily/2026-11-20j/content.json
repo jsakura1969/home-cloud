@@ -1,0 +1,226 @@
+{
+  "date": "2026-11-20j",
+  "topicId": "e-cigarettes",
+  "edition": "japan",
+  "theme": "日本の加熱式たばこ",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本の新型たばこ",
+      "title": "日本は<br>加熱式が主流",
+      "sub": "ニコチン入り電子たばこは<br>日本では承認されていません"
+    },
+    {
+      "type": "compare",
+      "label": "たばこを使う人（%）2020年",
+      "bars": [
+        {
+          "name": "紙巻たばこ",
+          "value": 25.9,
+          "tone": "muted"
+        },
+        {
+          "name": "加熱式たばこ",
+          "value": 10.9,
+          "tone": "accent"
+        }
+      ],
+      "caption": "紙巻を吸う人の<b>3人に1人</b>が加熱式も",
+      "note": "15〜74歳の全国インターネット調査",
+      "src": "Odani S, et al. Tob Control 2022｜PMID 33707176"
+    },
+    {
+      "type": "compare",
+      "label": "1年後に紙巻を吸っていた人（%）",
+      "bars": [
+        {
+          "name": "加熱式を使わない人",
+          "value": 1.7,
+          "tone": "muted"
+        },
+        {
+          "name": "加熱式を使う人",
+          "value": 12.7,
+          "tone": "accent"
+        }
+      ],
+      "caption": "紙巻を<b>始める・再開する</b>人が多い",
+      "note": "元喫煙者・非喫煙者5947人を追跡",
+      "src": "Matsuyama Y, et al. Tob Control 2022｜PMID 33408121"
+    },
+    {
+      "type": "stat",
+      "label": "COPDの人の加熱式の併用",
+      "count": 2.88,
+      "unit": "倍",
+      "sub": "紙巻を吸う人どうしで比べて",
+      "note": "40歳以上19,308人の調査",
+      "src": "Noguchi S, et al. BMC Pulm Med 2023｜PMID 37777737"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "加熱式も含めて",
+        "完全な禁煙を"
+      ],
+      "take": "禁煙補助薬は<br>医療機関で相談を",
+      "src": "JASTIS（日本の全国調査）｜PMID 33707176・33408121・37777737"
+    }
+  ],
+  "narration": [
+    "日本では、加熱式たばこが広く使われています。",
+    "紙巻を吸う人の、約三人に一人が加熱式も使っていました。",
+    "加熱式を使う人は、一年後に紙巻を吸う割合が高くなっていました。",
+    "COPDで紙巻を吸う人は、加熱式の併用が約二・九倍でした。",
+    "加熱式も含めた完全な禁煙を。補助薬は医療機関で相談を。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "25.9",
+      "source": "PMID 33707176",
+      "quote": "In 2020, prevalence of current HTP use and cigarette smoking was 10.9% and 25.9% in Japan, respectively."
+    },
+    {
+      "scene": 1,
+      "value": "10.9",
+      "source": "PMID 33707176",
+      "quote": "In 2020, prevalence of current HTP use and cigarette smoking was 10.9% and 25.9% in Japan, respectively."
+    },
+    {
+      "scene": 1,
+      "value": "2020",
+      "source": "PMID 33707176",
+      "quote": "In 2020, prevalence of current HTP use and cigarette smoking was 10.9% and 25.9% in Japan, respectively."
+    },
+    {
+      "scene": 1,
+      "value": "3",
+      "from": "three",
+      "derivation": "One in three → 3人に1人",
+      "source": "PMID 33707176",
+      "quote": "One in three current cigarette smokers used HTPs regardless of whether they were interested inquitting smoking."
+    },
+    {
+      "scene": 1,
+      "value": "1",
+      "from": "One",
+      "derivation": "One in three → 3人に1人",
+      "source": "PMID 33707176",
+      "quote": "One in three current cigarette smokers used HTPs regardless of whether they were interested inquitting smoking."
+    },
+    {
+      "scene": 1,
+      "value": "15",
+      "source": "PMID 33707176",
+      "quote": "conducted during February-March 2020 with individuals aged 15-74 years in Japan(n=9044)"
+    },
+    {
+      "scene": 1,
+      "value": "74",
+      "source": "PMID 33707176",
+      "quote": "conducted during February-March 2020 with individuals aged 15-74 years in Japan(n=9044)"
+    },
+    {
+      "scene": 2,
+      "value": "1.7",
+      "source": "PMID 33408121",
+      "quote": "One year later, 97 (1.7%) non-HTP users and 39 (12.7%) HTP users were smoking combustible cigarettes."
+    },
+    {
+      "scene": 2,
+      "value": "12.7",
+      "source": "PMID 33408121",
+      "quote": "One year later, 97 (1.7%) non-HTP users and 39 (12.7%) HTP users were smoking combustible cigarettes."
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "from": "One",
+      "derivation": "One year later → 1年後",
+      "source": "PMID 33408121",
+      "quote": "One year later, 97 (1.7%) non-HTP users and 39 (12.7%) HTP users were smoking combustible cigarettes."
+    },
+    {
+      "scene": 2,
+      "value": "5947",
+      "source": "PMID 33408121",
+      "quote": "5947 (follow-up rate: 76.6%) responded to the follow-up survey in 2020"
+    },
+    {
+      "scene": 3,
+      "value": "2.88",
+      "source": "PMID 37777737",
+      "quote": "In current cigarettes smokers, the adjusted odds ratios (ORs) of HTPs use was 2.88 (95% CI [confidence interval], 1.86-4.47)"
+    },
+    {
+      "scene": 3,
+      "value": "19308",
+      "from": "19,308",
+      "derivation": "19,308 individuals",
+      "source": "PMID 37777737",
+      "quote": "A total of 19,308 individuals were included."
+    },
+    {
+      "scene": 3,
+      "value": "40",
+      "source": "PMID 37777737",
+      "quote": "Data on Japanese individuals ≥ 40 years old obtained from the Japan Society and New Tobacco Internet Survey were analyzed."
+    }
+  ],
+  "plainNumbers": [],
+  "japanStudies": [
+    {
+      "source": "PMID 33707176",
+      "reason": "JASTIS：日本の全国インターネット調査（日本の人口構成で重み付け）"
+    },
+    {
+      "source": "PMID 33408121",
+      "reason": "JASTIS：日本の元喫煙者・非喫煙者を1年間追跡したコホート"
+    },
+    {
+      "source": "PMID 37777737",
+      "reason": "JASTIS：日本の40歳以上19,308人の調査"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "ニコチン入り電子たばこ",
+      "status": "not-approved",
+      "scene": 0,
+      "note": "日本では承認されていません",
+      "evidence": "厚労省 報道発表（平成22年8月18日）：「ニコチンを含む電子タバコは、基本的に、薬事法に基づく承認（有効性や安全性などの確認）が必要ですが、これまで国内で承認された製品はありません。」 https://www.mhlw.go.jp/stf/houdou/2r9852000000lv0j-img/2r9852000000lv20.pdf （本文は sources/MHLW-ecig-2010.txt）"
+    },
+    {
+      "treatment": "加熱式たばこ",
+      "status": "not-applicable",
+      "evidence": "たばこ製品であり治療ではない（日本の喫煙・使用状況として紹介）"
+    },
+    {
+      "treatment": "ニコチン置換療法（ニコチンパッチ）",
+      "status": "approved",
+      "evidence": "厚労省通知「新医薬品として承認された医薬品について」（医薬発第1153号）：ニコチネルTTS 効能・効果「…喫煙者が、医師の指導の下に行う禁煙の補助」 https://www.mhlw.go.jp/web/t_doc?dataId=00ta7584&dataType=1&pageNo=1"
+    },
+    {
+      "treatment": "バレニクリン（飲み薬）",
+      "status": "approved",
+      "evidence": "PMDA 2007年度承認品目一覧：チャンピックス錠「ニコチン依存症の喫煙者に対する禁煙の補助」 https://www.pmda.go.jp/files/000160955.pdf"
+    }
+  ],
+  "youtube": {
+    "title": "日本の加熱式たばこの今【30秒エビデンス・日本のデータ】",
+    "summary": "日本の全国調査（JASTIS 2020）では、加熱式たばこの使用は10.9%、紙巻たばこは25.9%で、紙巻を吸う人の3人に1人が加熱式も使っていました。加熱式を使う人は1年後に紙巻を吸っている割合が12.7%（使わない人1.7%）でした。COPDで紙巻を吸う人は加熱式の併用が2.88倍でした。ニコチン入り電子たばこは日本では承認されていません。",
+    "tags": [
+      "加熱式たばこ",
+      "電子たばこ",
+      "禁煙",
+      "COPD",
+      "JASTIS",
+      "日本のデータ"
+    ],
+    "hashtags": [
+      "#禁煙"
+    ]
+  }
+}
