@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-29",
+  "topicId": "cap-steroids",
+  "edition": "world",
+  "number": 17,
+  "checks": [
+    "topic cap-steroids",
+    "15 claims verified against 3 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-11-29T13:43:15.579Z"
+}
