@@ -45,6 +45,11 @@ npm ci
   - ナレーションで未承認薬に触れる場合も、「日本では未承認ですが」のように一言添える
   - 承認状況は、Arca の `search_medical`（sourceTypes: `global_regulatory`。PMDA・厚労省の文書を含む）で探す。見つからなければ Web で探す
   - PMDA（www.pmda.go.jp）と厚労省（www.mhlw.go.jp）のサイトは、クラウド環境「home-cloud」のネットワークで許可済み。添付文書・審査報告書・承認通知・報道発表の本文を直接開いて確かめる。古いページは移転・削除されていることがあるので、URLが実際に開けることも確認し、本文の該当箇所を `sources/` に保存する
+  - 日本の統計にも次のサイトが許可済み（2026-11-29 追加）。日本のデータ（死亡数・患者数・感染症の発生動向など）はここから取り、PDF・表の本文を `sources/` に保存して数字を原文で確認する
+    - e-Stat 政府統計の総合窓口（www.e-stat.go.jp）
+    - JIHS 国立健康危機管理研究機構（jihs.go.jp・www.jihs.go.jp・id-info.jihs.go.jp）
+    - 結核予防会（jata.or.jp・www.jata.or.jp）と結核研究所 疫学情報センター（jata-ekigaku.jp）
+    - 厚労省の人口動態統計（例：令和7年 月報年計（概数） https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai25/index.html ）。PDF の文字は `pdftotext` で取り出せる
   - 承認状況を確認できない場合は、承認済みとは書かない。未承認として注釈を付けるか、その治療を外す
   - 同じ成分でも製品（規格）ごとに適応が違うことがある。画面・ナレーション・タグでは適応のある製品名を正確に書く（例：喘息の適応は「ビレーズトリ14.4」だけで、「ビレーズトリ」はCOPDのみ。ナレーションは「ビレーズトリ十四点四」）
 
