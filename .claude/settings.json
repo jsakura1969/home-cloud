@@ -3,7 +3,33 @@
     "allow": [
       "mcp__PubMed",
       "mcp__Clinical_Trials",
-      "mcp__Arca_FDA_Trials_PubMed"
+      "mcp__Arca_FDA_Trials_PubMed",
+      "WebSearch",
+      "Edit",
+      "Write",
+      "Bash(curl:*)",
+      "Bash(pdftotext:*)",
+      "Bash(node:*)",
+      "Bash(npm ci:*)",
+      "Bash(python3:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git fetch:*)",
+      "Bash(git merge:*)",
+      "Bash(git pull:*)",
+      "Bash(git push origin HEAD:claude/elegant-bohr-9674ux:*)",
+      "Bash(git push -q origin HEAD:claude/elegant-bohr-9674ux:*)",
+      "Bash(cd:*)",
+      "Bash(ls:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(sed:*)",
+      "Bash(grep:*)",
+      "Bash(wc:*)",
+      "Bash(file:*)"
     ]
   }
 }
