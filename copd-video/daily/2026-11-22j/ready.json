@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-22j",
+  "topicId": "asthma-mart",
+  "edition": "japan",
+  "number": 9,
+  "checks": [
+    "topic asthma-mart（日本版）",
+    "日本のデータ 8 件",
+    "8 claims verified against 2 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.3 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-11-29T14:09:07.216Z"
+}

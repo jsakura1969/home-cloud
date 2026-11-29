@@ -1,0 +1,173 @@
+{
+  "date": "2026-11-22j",
+  "topicId": "asthma-mart",
+  "edition": "japan",
+  "theme": "日本のSMART療法",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本のSMART療法",
+      "title": "発作時も<br>同じ1本で",
+      "sub": "日本の使い方と<br>日本人の研究",
+      "illustration": "inhaler-dpi"
+    },
+    {
+      "type": "stat",
+      "label": "最初の発作のリスク",
+      "count": 66,
+      "unit": "%減",
+      "sub": "日本人63人・48週間<br>（ランダム化試験）",
+      "note": "発作止めがサルブタモールの群と比べて",
+      "src": "Takeyama K, et al. Allergy Asthma Proc 2014｜PMID 24717791"
+    },
+    {
+      "type": "duo",
+      "label": "発作が起きたとき（日本の用法）",
+      "cards": [
+        {
+          "name": "まず",
+          "value": "1吸入",
+          "sub": "数分で治まらなければ追加",
+          "tone": "accent"
+        },
+        {
+          "name": "1回の発作で最大",
+          "value": "6吸入",
+          "sub": "くり返す場合も",
+          "tone": "accent"
+        }
+      ],
+      "src": "PMDA 添付文書（シムビコートタービュヘイラー）"
+    },
+    {
+      "type": "duo",
+      "label": "1日の上限（維持＋頓用の合計）",
+      "cards": [
+        {
+          "name": "通常",
+          "value": "8吸入",
+          "sub": "1日の合計"
+        },
+        {
+          "name": "一時的に",
+          "value": "12吸入",
+          "sub": "まで増量可"
+        }
+      ],
+      "src": "PMDA 添付文書（シムビコートタービュヘイラー）"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "1本で予防と発作",
+        "上限を守って"
+      ],
+      "take": "上限に近い日が続くときは<br>早めに受診を",
+      "src": "Takeyama K, et al. Allergy Asthma Proc 2014｜PMID 24717791 ／ PMDA 添付文書（シムビコートタービュヘイラー）"
+    }
+  ],
+  "narration": [
+    "日本のSMART療法、使い方と日本人の研究です。",
+    "日本人の試験で、最初の発作のリスクが六十六パーセント減りました。",
+    "発作時は一吸入。続けば追加し、一回の発作で最大六吸入まで。",
+    "一日の合計は通常八吸入、一時的に十二吸入までです。",
+    "上限に近い日が続くときは、早めに受診しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "66",
+      "source": "PMID 24717791",
+      "quote": "There was a 66% reduction in the hazard ratio for a first exacerbation with as-needed budesonide/formoterol (p = 0.0334)."
+    },
+    {
+      "scene": 1,
+      "value": "63",
+      "from": "n = 32",
+      "derivation": "32人＋31人＝63人",
+      "source": "PMID 24717791",
+      "quote": "plus either as-needed budesonide/formoterol (160/4.5 micrograms; n = 32) or salbutamol (100 micrograms; n = 31) up to 4 inhalation daily for 48 weeks."
+    },
+    {
+      "scene": 1,
+      "value": "48",
+      "source": "PMID 24717791",
+      "quote": "plus either as-needed budesonide/formoterol (160/4.5 micrograms; n = 32) or salbutamol (100 micrograms; n = 31) up to 4 inhalation daily for 48 weeks."
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "source": "PMDA-symbicort",
+      "quote": "本剤を維持療法に加えて頓用吸入する場合は、発作発現時に1吸入する。数分経過しても発作が持続する場合には、さらに追加で1吸入する。必要に応じてこれを繰り返すが、1回の発作発現につき、最大6吸入までとする。"
+    },
+    {
+      "scene": 2,
+      "value": "6",
+      "source": "PMDA-symbicort",
+      "quote": "本剤を維持療法に加えて頓用吸入する場合は、発作発現時に1吸入する。数分経過しても発作が持続する場合には、さらに追加で1吸入する。必要に応じてこれを繰り返すが、1回の発作発現につき、最大6吸入までとする。"
+    },
+    {
+      "scene": 3,
+      "value": "8",
+      "source": "PMDA-symbicort",
+      "quote": "維持療法と頓用吸入を合計した本剤の1日の最高量は、通常8吸入までとするが、一時的に1日合計12吸入（ブデソニドとして1920µg、ホルモテロールフマル酸塩水和物として54µg）まで増量可能である。"
+    },
+    {
+      "scene": 3,
+      "value": "12",
+      "source": "PMDA-symbicort",
+      "quote": "維持療法と頓用吸入を合計した本剤の1日の最高量は、通常8吸入までとするが、一時的に1日合計12吸入（ブデソニドとして1920µg、ホルモテロールフマル酸塩水和物として54µg）まで増量可能である。"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "source": "PMDA-symbicort",
+      "quote": "維持療法と頓用吸入を合計した本剤の1日の最高量は、通常8吸入までとするが、一時的に1日合計12吸入（ブデソニドとして1920µg、ホルモテロールフマル酸塩水和物として54µg）まで増量可能である。"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "1",
+      "reason": "「同じ1本」＝吸入器の本数"
+    },
+    {
+      "scene": 4,
+      "value": "1",
+      "reason": "「1本で」＝吸入器の本数"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 24717791",
+      "reason": "日本人の中等症〜重症喘息63人を対象にしたランダム化試験（東京女子医大）"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "ブデソニド／ホルモテロール（シムビコート）の維持＋頓用（SMART）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書：「維持療法として1回1吸入あるいは2吸入を1日2回投与している患者は、発作発現時に本剤の頓用吸入を追加で行うことができる」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/670227_2290801G1029_1_17"
+    },
+    {
+      "treatment": "サルブタモール（比較対象の発作止め）",
+      "status": "approved",
+      "evidence": "国内で喘息の発作治療薬として承認・汎用（PMDA 添付文書検索 https://www.pmda.go.jp/PmdaSearch/iyakuSearch/ ）"
+    }
+  ],
+  "youtube": {
+    "title": "日本のSMART療法、使い方と上限は？【30秒エビデンス・日本のデータ】",
+    "summary": "日本人63人のランダム化試験では、シムビコートを発作時にも使うSMART療法で、最初の発作のリスクが66%減りました（発作止めがサルブタモールの群と比べて）。日本の添付文書では、発作時は1吸入、治まらなければ追加し、1回の発作で最大6吸入、1日の合計は通常8吸入（一時的に12吸入）までです。",
+    "tags": [
+      "喘息",
+      "SMART療法",
+      "シムビコート",
+      "発作止め",
+      "日本のデータ"
+    ],
+    "hashtags": [
+      "#喘息"
+    ]
+  }
+}
