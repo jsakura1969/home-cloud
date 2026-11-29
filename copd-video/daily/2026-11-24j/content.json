@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-24j",
+  "topicId": "asthma-biologics",
+  "edition": "japan",
+  "theme": "日本の重症喘息の今",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本の重症喘息",
+      "title": "重症喘息の<br>タイプと負担",
+      "sub": "日本の医療データから",
+      "illustration": "injection"
+    },
+    {
+      "type": "stat",
+      "label": "好酸球やIgEが高いタイプ",
+      "count": 81.8,
+      "unit": "%",
+      "sub": "重症喘息の日本人732人のうち",
+      "note": "2型炎症（T2-high）",
+      "src": "Harada N, et al. J Asthma Allergy 2023｜PMID 36636701"
+    },
+    {
+      "type": "duo",
+      "label": "1年間に増悪があった人",
+      "cards": [
+        {
+          "name": "2型炎症が高い",
+          "value": "30.6%",
+          "sub": "T2-high",
+          "tone": "accent"
+        },
+        {
+          "name": "2型炎症が低い",
+          "value": "34.6%",
+          "sub": "T2-low",
+          "tone": "accent"
+        }
+      ],
+      "src": "Harada N, et al. J Asthma Allergy 2023｜PMID 36636701"
+    },
+    {
+      "type": "stat",
+      "label": "1年間の薬代（1人あたり）",
+      "count": 17.5,
+      "unit": "万円",
+      "sub": "2型炎症が高いタイプ",
+      "note": "低いタイプも約16.5万円",
+      "src": "Harada N, et al. J Asthma Allergy 2023｜PMID 36636701",
+      "prefix": "約"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "タイプを調べて",
+        "合う治療を"
+      ],
+      "take": "注射薬が合うかは<br>血液検査などで判断",
+      "src": "Harada N, et al. J Asthma Allergy 2023｜PMID 36636701"
+    }
+  ],
+  "narration": [
+    "日本の重症喘息、タイプと負担を見てみましょう。",
+    "重症喘息の約八割は、好酸球やIgEが高いタイプでした。",
+    "どちらのタイプでも、一年に三割以上が増悪していました。",
+    "薬代は、一年で一人あたり約十七万五千円でした。",
+    "注射薬が合うかは、血液検査などで主治医と判断しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "81.8",
+      "source": "PMID 36636701",
+      "quote": "Of the 732 severe asthma patients, 599 (81.8%) patients had T2-high type, and 133 (18.2%) had T2-low type."
+    },
+    {
+      "scene": 1,
+      "value": "732",
+      "source": "PMID 36636701",
+      "quote": "Of the 732 severe asthma patients, 599 (81.8%) patients had T2-high type, and 133 (18.2%) had T2-low type."
+    },
+    {
+      "scene": 2,
+      "value": "30.6",
+      "source": "PMID 36636701",
+      "quote": "Proportions of the T2-high patients (30.6%) with asthma exacerbations, defined as a composite outcome, including OCS burst, injectable steroid use, and hospitalization, were similar to those of T2-low type (34.6%)."
+    },
+    {
+      "scene": 2,
+      "value": "34.6",
+      "source": "PMID 36636701",
+      "quote": "Proportions of the T2-high patients (30.6%) with asthma exacerbations, defined as a composite outcome, including OCS burst, injectable steroid use, and hospitalization, were similar to those of T2-low type (34.6%)."
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "from": "annual",
+      "derivation": "1-year／annual → 1年間",
+      "source": "PMID 36636701",
+      "quote": "The annual drug cost was similar between T2-high (175,487 JPY) and T2-low (165,322 JPY) populations."
+    },
+    {
+      "scene": 3,
+      "value": "17.5",
+      "from": "175,487",
+      "derivation": "175,487円 → 約17.5万円",
+      "source": "PMID 36636701",
+      "quote": "The annual drug cost was similar between T2-high (175,487 JPY) and T2-low (165,322 JPY) populations."
+    },
+    {
+      "scene": 3,
+      "value": "16.5",
+      "from": "165,322",
+      "derivation": "165,322円 → 約16.5万円",
+      "source": "PMID 36636701",
+      "quote": "The annual drug cost was similar between T2-high (175,487 JPY) and T2-low (165,322 JPY) populations."
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "from": "annual",
+      "derivation": "annual → 1年間",
+      "source": "PMID 36636701",
+      "quote": "The annual drug cost was similar between T2-high (175,487 JPY) and T2-low (165,322 JPY) populations."
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 1,
+      "value": "2",
+      "reason": "「2型炎症」＝炎症のタイプ名（Type 2）"
+    },
+    {
+      "scene": 2,
+      "value": "2",
+      "reason": "「2型炎症」＝炎症のタイプ名（Type 2）"
+    },
+    {
+      "scene": 3,
+      "value": "2",
+      "reason": "「2型炎症」＝炎症のタイプ名（Type 2）"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 36636701",
+      "reason": "日本の医療機関の電子カルテデータベースを使った日本人の重症喘息732人の研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "メポリズマブ（ヌーカラ）",
+      "status": "approved",
+      "evidence": "PMDA 審査報告書（英語版）：Nucala for S.C. Injection 100 mg、効能 Bronchial asthma (only for patients with refractory asthma whose symptoms cannot be controlled by conventional treatment) https://www.pmda.go.jp/files/000221523.pdf （2026-11-24 に開けることを確認。sources/PMDA-mepolizumab.txt）"
+    },
+    {
+      "treatment": "ベンラリズマブ（ファセンラ）",
+      "status": "approved",
+      "evidence": "PMDA 審査報告書（英語版）：Fasenra Subcutaneous Injection 30 mg Syringe、効能 Bronchial asthma (only for patients with intractable bronchial asthma uncontrolled on conventional therapy) https://www.pmda.go.jp/files/000236124.pdf （2026-11-24 に開けることを確認。sources/PMDA-benralizumab.txt）"
+    },
+    {
+      "treatment": "デュピルマブ（デュピクセント）",
+      "status": "approved",
+      "evidence": "PMDA 審議結果報告書・審査報告書：デュピクセント皮下注300mgシリンジ、効能に「気管支喘息（既存治療によっても喘息症状をコントロールできない重症又は難治の患者に限る）」を追加 https://www.pmda.go.jp/drugs/2019/P20190314001/780069000_23000AMX00015_A100_2.pdf （2026-11-24 に開けることを確認。sources/PMDA-dupilumab.txt）"
+    },
+    {
+      "treatment": "テゼペルマブ（テゼスパイア）",
+      "status": "approved",
+      "evidence": "PMDA 審議結果報告書・審査報告書：テゼスパイア皮下注210mgシリンジ、効能「気管支喘息（既存治療によっても喘息症状をコントロールできない重症又は難治の患者に限る）」 https://www.pmda.go.jp/drugs/2022/P20220929001/670227000_30400AMX00402_A100_1.pdf （2026-11-24 に開けることを確認。sources/PMDA-tezepelumab.txt）"
+    }
+  ],
+  "youtube": {
+    "title": "日本の重症喘息、タイプと負担は？【30秒エビデンス・日本のデータ】",
+    "summary": "日本の医療データ（重症喘息732人）では、81.8%が好酸球やIgEが高い2型炎症タイプでした。1年間に増悪した人は2型炎症が高いタイプで30.6%、低いタイプで34.6%、1人あたりの年間の薬代は175,487円と165,322円でした。注射薬（生物学的製剤）が合うかは、血液検査などで判断します。",
+    "tags": [
+      "重症喘息",
+      "生物学的製剤",
+      "好酸球",
+      "2型炎症",
+      "日本のデータ"
+    ],
+    "hashtags": [
+      "#喘息"
+    ]
+  }
+}
