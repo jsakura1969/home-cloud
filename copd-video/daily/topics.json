@@ -219,7 +219,13 @@
       "hint": "RSVPreF3（AReSVi-006）・RSVpreF（RENOIR）の第3相、FDA 承認。※日本で承認されているか必ず確認する。未承認の薬を扱う場合は、画面に「日本では承認されていません」（または「○○のみ日本で承認」）の注釈を付ける 【日本：承認済み】RSVPreF3（アレックスビー）は2023年9月に60歳以上で承認、2024年に重症化リスクの高い50〜59歳へ拡大（https://nk.jiho.jp/article/184117 ）。RSVpreF（アブリスボ）は2024年3月に60歳以上の効能追加承認（https://www.pmda.go.jp/drugs/2024/P20240325002/672212000_30600AMX00014_A100_2.pdf ）。高齢者は定期接種ではなく任意接種（2026-11時点、定期接種化は未確認）。mRNA RSV ワクチン（mRESVIA）は国内承認未確認 → 扱う場合は「日本では承認されていません」と注釈を付ける",
       "date": "2026-11-28",
       "number": 16,
-      "video": "daily/2026-11-28/short.mp4"
+      "video": "daily/2026-11-28/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-11-28j",
+        "number": 16,
+        "video": "daily/2026-11-28j/short.mp4"
+      }
     },
     {
       "id": "cap-steroids",
