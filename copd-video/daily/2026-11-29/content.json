@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-29",
+  "topicId": "cap-steroids",
+  "theme": "重症肺炎とステロイド",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "肺の病気と治療",
+      "title": "重症肺炎に<br>ステロイド？",
+      "sub": "集中治療室の試験で<br>結果は分かれた"
+    },
+    {
+      "type": "compare",
+      "label": "28日以内の死亡（%）",
+      "bars": [
+        { "name": "プラセボ", "value": 11.9, "tone": "muted" },
+        { "name": "ヒドロコルチゾン", "value": 6.2, "tone": "accent" }
+      ],
+      "caption": "差は<b>5.6ポイント</b>（主要評価項目）",
+      "note": "集中治療室の重症肺炎 795人の二重盲検試験（CAPE COD）",
+      "src": "Dequin PF, et al. N Engl J Med 2023｜PMID 36942789"
+    },
+    {
+      "type": "compare",
+      "label": "人工呼吸（挿管）になった割合（%）",
+      "bars": [
+        { "name": "プラセボ", "value": 29.5, "tone": "muted" },
+        { "name": "ヒドロコルチゾン", "value": 18.0, "tone": "accent" }
+      ],
+      "caption": "挿管が<b>少なかった</b>（副次的な結果）",
+      "note": "開始時に人工呼吸をしていない人での比較。<br>インスリンの量は増えた",
+      "src": "Dequin PF, et al. N Engl J Med 2023｜PMID 36942789"
+    },
+    {
+      "type": "duo",
+      "label": "90日以内の死亡（REMAP-CAP）",
+      "cards": [
+        { "name": "ヒドロコルチゾン", "value": "15%", "sub": "521人中78人" },
+        { "name": "ステロイドなし", "value": "9.8%", "sub": "122人中12人", "tone": "muted" }
+      ],
+      "note": "大きな死亡の減少は見込みにくいと結論。<br>小さな効果や害の可能性も否定できない",
+      "src": "REMAP-CAP Investigators. Intensive Care Med 2025｜PMID 40261382"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["重症肺炎の", "ステロイドは", "試験で結果に差"],
+      "take": "使うかどうかは<br>集中治療の医師が判断します",
+      "src": "Dequin 2023｜PMID 36942789 ／ REMAP-CAP 2025｜PMID 40261382 ／ PMDA"
+    }
+  ],
+  "narration": [
+    "重症の肺炎に、ステロイドは効くのでしょうか？",
+    "ヒドロコルチゾンで、死亡が十一点九から六点二パーセントに減りました。",
+    "人工呼吸が必要になる人も、少なかったと報告されています。",
+    "一方、別の試験では、大きく死亡を減らす効果は見られませんでした。",
+    "使うかどうかは、集中治療の医師が判断します。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "28", "source": "PMID 36942789", "quote": "The primary outcome was death at 28 days." },
+    { "scene": 1, "value": "11.9", "source": "PMID 36942789", "quote": "in 47 of 395 patients (11.9%; 95% CI, 8.7 to 15.1) in the placebo group" },
+    { "scene": 1, "value": "6.2", "source": "PMID 36942789", "quote": "death had occurred in 25 of 400 patients (6.2%; 95% confidence interval [CI], 3.9 to 8.6) in the hydrocortisone group" },
+    { "scene": 1, "value": "5.6", "source": "PMID 36942789", "quote": "absolute difference, -5.6 percentage points; 95% CI, -9.6 to -1.7; P = 0.006" },
+    { "scene": 1, "value": "795", "source": "PMID 36942789", "quote": "Data from 795 patients were analyzed." },
+    { "scene": 2, "value": "29.5", "source": "PMID 36942789", "quote": "endotracheal intubation was performed in 40 of 222 (18.0%) in the hydrocortisone group and in 65 of 220 (29.5%) in the placebo group" },
+    { "scene": 2, "value": "18.0", "source": "PMID 36942789", "quote": "endotracheal intubation was performed in 40 of 222 (18.0%) in the hydrocortisone group and in 65 of 220 (29.5%) in the placebo group" },
+    { "scene": 2, "value": "18", "from": "18.0", "derivation": "棒グラフの値 18.0% は画面上「18」と表示される", "source": "PMID 36942789", "quote": "endotracheal intubation was performed in 40 of 222 (18.0%) in the hydrocortisone group and in 65 of 220 (29.5%) in the placebo group" },
+    { "scene": 3, "value": "90", "source": "PMID 40261382", "quote": "The primary end point was 90-day all-cause mortality" },
+    { "scene": 3, "value": "15", "source": "PMID 40261382", "quote": "Day 90 mortality was 15% (78/521) and 9.8% (12/122) for the hydrocortisone and control groups." },
+    { "scene": 3, "value": "9.8", "source": "PMID 40261382", "quote": "Day 90 mortality was 15% (78/521) and 9.8% (12/122) for the hydrocortisone and control groups." },
+    { "scene": 3, "value": "521", "source": "PMID 40261382", "quote": "Day 90 mortality was 15% (78/521) and 9.8% (12/122) for the hydrocortisone and control groups." },
+    { "scene": 3, "value": "78", "source": "PMID 40261382", "quote": "Day 90 mortality was 15% (78/521) and 9.8% (12/122) for the hydrocortisone and control groups." },
+    { "scene": 3, "value": "122", "source": "PMID 40261382", "quote": "Day 90 mortality was 15% (78/521) and 9.8% (12/122) for the hydrocortisone and control groups." },
+    { "scene": 3, "value": "12", "source": "PMID 40261382", "quote": "Day 90 mortality was 15% (78/521) and 9.8% (12/122) for the hydrocortisone and control groups." }
+  ],
+  "japan": [
+    {
+      "treatment": "ヒドロコルチゾン注射（ヒドロコルチゾンコハク酸エステルナトリウム。国内製品例：ソル・コーテフ注射用100mg）",
+      "status": "approved",
+      "evidence": "PMDA 医療用医薬品添付文書（ソル・コーテフ注射用100mg、2026年3月改訂 第6版）の効能又は効果に「重症感染症（化学療法と併用する）」（静脈内注射・点滴静脈内注射）があり、用法は成人1回50～100mgを1日1～4回（ https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_2452400D1084_3_08 、sources/PMDA-solucortef.txt）。添付文書に「重症市中肺炎」という病名そのものの記載はないため、動画では日本の承認範囲を細かく言わず、使うかどうかは医師の判断とした"
+    },
+    {
+      "treatment": "人工呼吸（挿管）",
+      "status": "not-applicable",
+      "evidence": "評価項目として出てくるだけで、紹介する治療ではない"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "重症肺炎にステロイドは効く？試験で結果が分かれた【30秒でわかるエビデンス】",
+    "summary": "集中治療室の重症市中肺炎795人の二重盲検試験（CAPE COD）では、ヒドロコルチゾンで28日以内の死亡がプラセボ11.9%に対し6.2%でした。一方、REMAP-CAP試験では90日以内の死亡がヒドロコルチゾン15%、ステロイドなし9.8%で、大きな死亡の減少は見込みにくいと結論されました。日本ではヒドロコルチゾン注に「重症感染症（化学療法と併用する）」の効能があります（PMDA 添付文書）。使うかどうかは集中治療の医師が判断します。",
+    "tags": ["肺炎", "重症肺炎", "ステロイド", "ヒドロコルチゾン", "集中治療"],
+    "hashtags": ["#肺炎", "#ステロイド"]
+  }
+}
