@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-18dj",
+  "topicId": "copd-biologics",
+  "edition": "japan",
+  "theme": "COPDの注射薬 日本の条件",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本のCOPD治療",
+      "title": "COPDの<br>注射薬",
+      "sub": "日本で使える<br>条件は？",
+      "illustration": "injection"
+    },
+    {
+      "type": "duo",
+      "label": "使える人の主な条件（厚労省）",
+      "cards": [
+        {
+          "name": "血中好酸球",
+          "value": "300以上",
+          "sub": "個/µL",
+          "tone": "accent"
+        },
+        {
+          "name": "3剤吸入でも増悪",
+          "value": "年2回〜",
+          "sub": "中等度の増悪の場合",
+          "tone": "accent"
+        }
+      ],
+      "src": "厚生労働省 最適使用推進ガイドライン（デュピルマブ・COPD）"
+    },
+    {
+      "type": "compare",
+      "label": "増悪（1年あたりの回数）",
+      "bars": [
+        {
+          "name": "プラセボ",
+          "value": 1.113,
+          "tone": "muted"
+        },
+        {
+          "name": "デュピルマブ",
+          "value": 0.788,
+          "tone": "accent"
+        }
+      ],
+      "caption": "増悪が<b>約3割減</b>",
+      "note": "試験931人のうち日本人は13人",
+      "src": "厚生労働省 最適使用推進ガイドライン（デュピルマブ・COPD）"
+    },
+    {
+      "type": "duo",
+      "label": "使い方（デュピルマブ）",
+      "cards": [
+        {
+          "name": "1回の量",
+          "value": "300mg",
+          "sub": "皮下注射"
+        },
+        {
+          "name": "間隔",
+          "value": "2週ごと",
+          "sub": "通常の用法"
+        }
+      ],
+      "src": "厚生労働省 最適使用推進ガイドライン（デュピルマブ・COPD）"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "条件を満たす人の",
+        "新しい選択肢"
+      ],
+      "take": "禁煙や呼吸リハビリも続けて<br>主治医と相談を",
+      "src": "厚生労働省 最適使用推進ガイドライン（デュピルマブ・COPD）"
+    }
+  ],
+  "narration": [
+    "COPDの注射薬、日本で使える条件は？",
+    "好酸球が多く、三剤の吸入でも増悪をくり返す人が対象です。",
+    "試験では増悪が約三割減りました。ただし日本人は十三人でした。",
+    "三百ミリグラムを、二週間ごとに皮下注射します。",
+    "禁煙や呼吸リハビリも続けながら、主治医と相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "300",
+      "source": "MHLW-dupilumab-copd",
+      "quote": "血中好酸球数が 300/µL 以上である。"
+    },
+    {
+      "scene": 1,
+      "value": "2",
+      "source": "MHLW-dupilumab-copd",
+      "quote": "中等度の増悪（注 1）（注 2）を年 2 回以上"
+    },
+    {
+      "scene": 2,
+      "value": "0.788",
+      "source": "MHLW-dupilumab-copd",
+      "quote": "年間発現率 0.788 1.113"
+    },
+    {
+      "scene": 2,
+      "value": "1.113",
+      "source": "MHLW-dupilumab-copd",
+      "quote": "年間発現率 0.788 1.113"
+    },
+    {
+      "scene": 2,
+      "value": "3",
+      "from": "0.708",
+      "derivation": "プラセボ群との比 0.708 → 約3割減",
+      "source": "MHLW-dupilumab-copd",
+      "quote": "プラセボ群との比［95.1%信頼区間］ 0.708 [0.583 0.861]"
+    },
+    {
+      "scene": 2,
+      "value": "931",
+      "source": "MHLW-dupilumab-copd",
+      "quote": "効果不十分な COPD 患者 931 例（日本 「ICS」 人 13 例を含む）"
+    },
+    {
+      "scene": 2,
+      "value": "13",
+      "source": "MHLW-dupilumab-copd",
+      "quote": "効果不十分な COPD 患者 931 例（日本 「ICS」 人 13 例を含む）"
+    },
+    {
+      "scene": 3,
+      "value": "300",
+      "source": "MHLW-dupilumab-copd",
+      "quote": "通常、成人にはデュピルマブ（遺伝子組換え）として 1 回 300 mg を 2週間隔で皮下投与する。"
+    },
+    {
+      "scene": 3,
+      "value": "2",
+      "source": "MHLW-dupilumab-copd",
+      "quote": "通常、成人にはデュピルマブ（遺伝子組換え）として 1 回 300 mg を 2週間隔で皮下投与する。"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 1,
+      "value": "3",
+      "reason": "「3剤吸入」＝LAMA・LABA・ICSの3剤（資料の条件「LAMA、LABA 及び ICS を 3 カ月以上併用」）"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "reason": "「1回の量」＝1回あたり"
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "reason": "「1年あたり」＝年間発現率の単位"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "デュピルマブ（デュピクセント）",
+      "status": "approved",
+      "evidence": "厚労省 最適使用推進ガイドライン：対象となる効能又は効果「慢性閉塞性肺疾患（既存治療で効果不十分な患者に限る）」、1回300mgを2週間隔で皮下投与 https://www.mhlw.go.jp/content/10808000/001505616.pdf ／ PMDA 添付文書 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/780069_4490405G1024_1_19"
+    },
+    {
+      "treatment": "3剤吸入（LAMA・LABA・ICS）",
+      "status": "approved",
+      "evidence": "テリルジー・ビレーズトリ等が国内でCOPDに承認（PMDA 添付文書 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/340278_2290804G1022_1_07 ）"
+    }
+  ],
+  "youtube": {
+    "title": "COPDの注射薬（デュピルマブ）日本で使える条件は？【30秒エビデンス・日本のデータ】",
+    "summary": "厚生労働省の最適使用推進ガイドラインでは、COPDへのデュピルマブは、血中好酸球300/µL以上で、3剤吸入でも増悪をくり返す人などが対象です。国際共同試験（931人）では増悪が約3割減りましたが、日本人は13人でした。1回300mgを2週間ごとに皮下注射します。",
+    "tags": [
+      "COPD",
+      "デュピルマブ",
+      "デュピクセント",
+      "生物学的製剤",
+      "最適使用推進ガイドライン",
+      "日本のデータ"
+    ],
+    "hashtags": [
+      "#COPD"
+    ]
+  }
+}
