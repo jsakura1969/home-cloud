@@ -39,7 +39,13 @@
       "number": 3,
       "date": "2026-11-18",
       "video": "out/copd-v3.mp4",
-      "hint": ""
+      "hint": "",
+      "jp": {
+        "status": "done",
+        "date": "2026-11-18cj",
+        "number": 3,
+        "video": "daily/2026-11-18cj/short.mp4"
+      }
     },
     {
       "id": "copd-biologics",

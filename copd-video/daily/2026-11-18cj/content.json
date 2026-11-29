@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-18cj",
+  "topicId": "copd-triple",
+  "edition": "japan",
+  "theme": "日本人での3剤吸入薬",
+  "scenes": [
+    { "type": "hook", "kicker": "日本のCOPD治療", "title": "3剤吸入薬<br>日本人では？", "sub": "日本人だけを取り出した<br>解析から", "illustration": "inhaler-flat" },
+    { "type": "compare", "label": "増悪の減少（%）日本人378人", "bars": [
+      { "name": "ICS/LABA（2剤）と比べて", "value": 15, "tone": "muted" },
+      { "name": "LAMA/LABA（2剤）と比べて", "value": 36, "tone": "accent" } ],
+      "caption": "テリルジーの<b>IMPACT試験</b>",
+      "note": "ICS/LABAとの差は統計的に不確か",
+      "src": "Kato M, et al. Int J COPD 2019｜PMID 31839705" },
+    { "type": "stat", "label": "増悪の頻度（LAMA/LABAと比べて）", "count": 60, "unit": "%減", "sub": "ビレーズトリのKRONOS試験<br>日本人416人", "note": "小規模な解析（参考値）", "src": "Ichinose M, et al. Int J COPD 2019｜PMID 31920295" },
+    { "type": "duo", "label": "日本でCOPDに使える1本3剤", "cards": [
+      { "name": "テリルジー100", "value": "1日1回", "sub": "粉を吸うタイプ" },
+      { "name": "ビレーズトリ", "value": "1日2回", "sub": "スプレー式" } ],
+      "src": "PMDA 添付文書（テリルジー・ビレーズトリ）" },
+    { "type": "close", "kicker": "まとめ", "lines": ["日本人でも", "同じ傾向"], "take": "肺炎などの副作用もあるので<br>主治医と相談を", "src": "Kato M, et al. Int J COPD 2019｜PMID 31839705 ／ Ichinose M, et al. Int J COPD 2019｜PMID 31920295" }
+  ],
+  "narration": [
+    "三剤の吸入薬、日本人ではどうでしょうか。",
+    "日本人の解析で、増悪が十五から三十六パーセント減りました。",
+    "別の試験の日本人では、増悪の頻度が約六割減りました。",
+    "日本では、テリルジーとビレーズトリがCOPDに使えます。",
+    "日本人でも同じ傾向。肺炎などの副作用もあり主治医と相談を。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "378", "source": "PMID 31839705", "quote": "The Japan subgroup accounted for only 4% (378/10,355) of the overall IMPACT intent-to-treat (ITT) population" },
+    { "scene": 1, "value": "15", "source": "PMID 31839705", "quote": "FF/UMEC/VI reduced the annual rate of on-treatment moderate/severe exacerbations by 15% (95% CI: -20, 40) versus FF/VI" },
+    { "scene": 1, "value": "36", "source": "PMID 31839705", "quote": "36% (95% CI: 6, 57) versus UMEC/VI" },
+    { "scene": 2, "value": "60", "from": "0.40", "derivation": "rate ratio 0.40 → 60%減", "source": "PMID 31920295", "quote": "Treatment with BGF MDI led to a nominally significant reduction in the rate of moderate/severe exacerbations vs GFF MDI (rate ratio 0.40, 95% CI 0.19, 0.83; P=0.0142)" },
+    { "scene": 2, "value": "416", "source": "PMID 31920295", "quote": "In total, 416 Japanese patients (21.9% of the global KRONOS population) were randomized" },
+    { "scene": 3, "value": "1", "source": "PMDA-trelegy", "quote": "通常、成人にはテリルジー100エリプタ1吸入（フルチカゾンフランカルボン酸エステルとして100μg、ウメクリジニウムとして62.5μg及びビランテロールとして25μg）を1日1回吸入投与する。" },
+    { "scene": 3, "value": "100", "source": "PMDA-trelegy", "quote": "通常、成人にはテリルジー100エリプタ1吸入（フルチカゾンフランカルボン酸エステルとして100μg、ウメクリジニウムとして62.5μg及びビランテロールとして25μg）を1日1回吸入投与する。" },
+    { "scene": 3, "value": "2", "source": "PMDA-breztri", "quote": "通常、成人には、1回2吸入（ブデソニドとして320µg、グリコピロニウムとして14.4µg、ホルモテロールフマル酸塩として9.6µg）を1日2回吸入投与する。" }
+  ],
+  "plainNumbers": [
+    { "scene": 0, "value": "3", "reason": "「3剤」＝配合されている薬の数（ICS/LAMA/LABA）" },
+    { "scene": 1, "value": "2", "reason": "「2剤」＝比較した薬の数" },
+    { "scene": 3, "value": "3", "reason": "「1本3剤」＝配合されている薬の数" }
+  ],
+  "japanStudies": [
+    { "source": "PMID 31839705", "reason": "IMPACT試験のうち日本で登録された378人だけを解析（Japan subgroup）" },
+    { "source": "PMID 31920295", "reason": "KRONOS試験のうち日本人416人だけを解析（Japanese subgroup）" }
+  ],
+  "japan": [
+    { "treatment": "テリルジー100エリプタ（フルチカゾンフランカルボン酸エステル／ウメクリジニウム／ビランテロール）", "status": "approved", "evidence": "PMDA 添付文書：効能又は効果「慢性閉塞性肺疾患（慢性気管支炎・肺気腫）の諸症状の緩解」、COPDは100エリプタ1吸入を1日1回 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/340278_2290804G1022_1_07" },
+    { "treatment": "ビレーズトリエアロスフィア（ブデソニド／グリコピロニウム／ホルモテロール）", "status": "approved", "evidence": "PMDA 添付文書：効能又は効果「慢性閉塞性肺疾患（慢性気管支炎、肺気腫）の諸症状の緩解」、1回2吸入を1日2回 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/670227_2290805G1027_1_09" },
+    { "treatment": "ICS/LABA・LAMA/LABA 配合剤（比較対象の2剤）", "status": "approved", "evidence": "比較に使われた FF/VI（レルベア）・UMEC/VI（アノーロ）はいずれも国内承認の COPD 治療薬。PMDA 添付文書検索 https://www.pmda.go.jp/PmdaSearch/iyakuSearch/" }
+  ],
+  "youtube": {
+    "title": "COPDの3剤吸入薬、日本人での効果は？【30秒エビデンス・日本のデータ】",
+    "summary": "IMPACT試験の日本人378人の解析では、テリルジー（3剤）で増悪が2剤と比べて15〜36%減りました（ICS/LABAとの差は統計的に不確か）。KRONOS試験の日本人416人では、ビレーズトリでLAMA/LABAより増悪の頻度が60%減りました（小規模な参考値）。日本ではテリルジー100（1日1回）とビレーズトリ（1日2回）がCOPDに使えます。",
+    "tags": ["COPD", "3剤配合", "テリルジー", "ビレーズトリ", "日本人", "日本のデータ"],
+    "hashtags": ["#COPD"]
+  }
+}
