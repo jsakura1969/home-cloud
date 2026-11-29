@@ -1,0 +1,94 @@
+{
+  "date": "2026-11-29j",
+  "topicId": "cap-steroids",
+  "edition": "japan",
+  "theme": "日本の重症肺炎とステロイド",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本のデータ",
+      "title": "重症肺炎と<br>ステロイド",
+      "sub": "日本の病院の<br>データでは？"
+    },
+    {
+      "type": "stat",
+      "label": "肺炎による死亡（2025年・日本）",
+      "count": 84013,
+      "unit": "人",
+      "sub": "1年間の死亡数（概数）・死因の第5位",
+      "note": "人口動態統計（厚生労働省）",
+      "src": "厚生労働省 令和7年 人口動態統計月報年計（概数）"
+    },
+    {
+      "type": "compare",
+      "label": "28日以内の死亡（%）ショックあり",
+      "bars": [
+        { "name": "ステロイドなし", "value": 32.6, "tone": "muted" },
+        { "name": "少量ステロイド", "value": 25.3, "tone": "accent" }
+      ],
+      "caption": "ステロイド群で<b>低かった</b>（観察研究）",
+      "note": "日本の983病院、人工呼吸を受けた重症肺炎。<br>背景をそろえて比較（因果関係は未確定）",
+      "src": "Tagami T, et al. Eur Respir J 2015｜PMID 25323232"
+    },
+    {
+      "type": "duo",
+      "label": "28日以内の死亡 ショックなし",
+      "cards": [
+        { "name": "少量ステロイド", "value": "17.7%", "sub": "背景をそろえた比較" },
+        { "name": "ステロイドなし", "value": "15.6%", "sub": "背景をそろえた比較", "tone": "muted" }
+      ],
+      "note": "統計的にはっきりした差はなかった",
+      "src": "Tagami T, et al. Eur Respir J 2015｜PMID 25323232"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["日本のデータでも", "結果は条件で差"],
+      "take": "ヒドロコルチゾン注は日本で<br>「重症感染症」の効能あり",
+      "src": "厚生労働省 人口動態統計 ／ Tagami 2015｜PMID 25323232 ／ PMDA 添付文書"
+    }
+  ],
+  "narration": [
+    "日本の重症肺炎とステロイドのデータです。",
+    "二〇二五年、日本では肺炎で約八万四千人が亡くなりました。",
+    "ショックのある人では、ステロイド群で死亡が低い傾向でした。",
+    "ショックのない人では、はっきりした差はありませんでした。",
+    "使うかどうかは、集中治療の医師が判断します。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "84013", "from": "84 013", "derivation": "表の数字は空白で桁区切り（84 013 → 84,013人）", "source": "MHLW-jinkou2025", "quote": "肺炎 5 84 013 70.4 5 48 727 84.0 5 35 286 57.5" },
+    { "scene": 1, "value": "5", "source": "MHLW-jinkou2025", "quote": "肺炎 5 84 013 70.4 5 48 727 84.0 5 35 286 57.5" },
+    { "scene": 2, "value": "28", "source": "PMID 25323232", "quote": "The main outcome measure was 28-day mortality." },
+    { "scene": 2, "value": "32.6", "source": "PMID 25323232", "quote": "propensity score-matched: 25.3% versus 32.6%, p=0.01" },
+    { "scene": 2, "value": "25.3", "source": "PMID 25323232", "quote": "propensity score-matched: 25.3% versus 32.6%, p=0.01" },
+    { "scene": 2, "value": "983", "source": "PMID 25323232", "quote": "6925 patients with severe CAP who received mechanical ventilation with or without shock (defined as use of catecholamines) at 983 hospitals were identified using a Japanese nationwide administrative database" },
+    { "scene": 3, "value": "28", "source": "PMID 25323232", "quote": "The main outcome measure was 28-day mortality." },
+    { "scene": 3, "value": "17.7", "source": "PMID 25323232", "quote": "The 28-day mortality was not significantly different between corticosteroid and control groups in propensity score-matched analyses (unmatched: 16.0% versus 19.4%, p=0.01; propensity score-matched: 17.7% versus 15.6%, p=0.22" },
+    { "scene": 3, "value": "15.6", "source": "PMID 25323232", "quote": "The 28-day mortality was not significantly different between corticosteroid and control groups in propensity score-matched analyses (unmatched: 16.0% versus 19.4%, p=0.01; propensity score-matched: 17.7% versus 15.6%, p=0.22" }
+  ],
+  "plainNumbers": [
+    { "scene": 1, "value": "2025", "reason": "統計の対象年（令和7年＝2025年）。資料の表題" },
+    { "scene": 1, "value": "1", "reason": "「1年間」＝集計期間（年間の死亡数）" }
+  ],
+  "japanStudies": [
+    { "source": "PMID 25323232", "reason": "日本の全国入院データベース（DPC、983病院）を使った重症市中肺炎6925人の研究（抄録に a Japanese nationwide administrative database と記載）" }
+  ],
+  "japan": [
+    {
+      "treatment": "ヒドロコルチゾン注射（ヒドロコルチゾンコハク酸エステルナトリウム。国内製品例：ソル・コーテフ注射用100mg）",
+      "status": "approved",
+      "evidence": "PMDA 医療用医薬品添付文書（ソル・コーテフ注射用100mg、2026年3月改訂 第6版）の効能又は効果に「重症感染症（化学療法と併用する）」がある（ https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_2452400D1084_3_08 、sources/PMDA-solucortef.txt）。「重症市中肺炎」という病名そのものの記載はない"
+    },
+    {
+      "treatment": "少量の副腎皮質ステロイド（Tagami 2015 の研究で日本の病院が実際に投与したもの。抄録に薬の種類の記載なし）",
+      "status": "approved",
+      "evidence": "日本の病院で実際に投与された治療の観察研究（PMID 25323232）。代表的な薬のヒドロコルチゾン注は PMDA 添付文書に「重症感染症（化学療法と併用する）」の効能がある（ https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_2452400D1084_3_08 ）。なお、メチルプレドニゾロン注（ソル・メドロール）の添付文書の効能には「重症感染症」は見当たらなかったため、動画では特定の薬の承認範囲として紹介しない"
+    }
+  ],
+  "youtube": {
+    "title": "日本の重症肺炎とステロイド【30秒エビデンス・日本のデータ】",
+    "summary": "厚生労働省の人口動態統計（令和7年・概数）では、肺炎で1年間に84,013人が亡くなり、死因の第5位でした。日本の983病院の全国データ（重症市中肺炎）では、ショックのある人の28日以内の死亡は少量ステロイド群25.3%、なし32.6%でした（観察研究）。ショックのない人でははっきりした差はありませんでした。ヒドロコルチゾン注は日本で「重症感染症（化学療法と併用する）」の効能があります（PMDA 添付文書）。",
+    "tags": ["肺炎", "重症肺炎", "ステロイド", "日本のデータ", "人口動態統計"],
+    "hashtags": ["#肺炎", "#ステロイド"]
+  }
+}
