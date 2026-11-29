@@ -19,6 +19,9 @@ const esc = (s) => String(s).replace(/&(?!\w+;)/g, "&amp;");
 const fmt = (n, d = 0) =>
   n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 
+// 小数の count は、小数点以下の桁数をそのまま表示する（10.9 が 11 に丸められないように）
+const countDecimals = (n) => (String(n).split(".")[1] ?? "").length;
+
 // ---------------------------------------------------------------- illustrations
 // 場面に添えるオリジナルの線画（自作。製品写真やロゴは使わない）。content の scene.illustration で指定する。
 export const ILLUSTRATIONS = {
@@ -82,7 +85,7 @@ function sceneBody(s, i, credit) {
     case "stat": {
       const big =
         s.count !== undefined
-          ? `<div class="big a"><span class="pre">${s.prefix ?? ""}</span><span class="num" data-count="${s.count}" data-decimals="${s.decimals ?? 0}">${fmt(0, s.decimals ?? 0)}</span><span class="unit">${s.unit}</span></div>`
+          ? `<div class="big a"><span class="pre">${s.prefix ?? ""}</span><span class="num" data-count="${s.count}" data-decimals="${s.decimals ?? countDecimals(s.count)}">${fmt(0, s.decimals ?? countDecimals(s.count))}</span><span class="unit">${s.unit}</span></div>`
           : `<div class="big big-text a">${s.big}</div>`;
       return `
         <div class="label a">${s.label}</div>

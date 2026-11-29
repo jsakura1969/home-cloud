@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-18aj",
+  "topicId": "copd-burden",
+  "edition": "japan",
+  "number": 1,
+  "checks": [
+    "topic copd-burden（日本版）",
+    "日本のデータ 12 件",
+    "12 claims verified against 2 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.2 LUFS peak -1.1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-11-29T12:37:30.344Z"
+}

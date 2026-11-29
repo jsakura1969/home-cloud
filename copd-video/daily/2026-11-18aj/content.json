@@ -1,0 +1,184 @@
+{
+  "date": "2026-11-18aj",
+  "topicId": "copd-burden",
+  "edition": "japan",
+  "theme": "日本のCOPDはどれくらい？",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本のCOPD",
+      "title": "40歳以上の<br>約1割",
+      "sub": "多くは<br>気づかれていない"
+    },
+    {
+      "type": "stat",
+      "label": "気流閉塞がある人（40歳以上）",
+      "count": 10.9,
+      "unit": "%",
+      "sub": "日本の疫学調査（NICE研究）<br>2343人に肺機能検査",
+      "note": "気流閉塞＝COPDの疑い",
+      "src": "Fukuchi Y, et al. Respirology 2004｜PMID 15612956"
+    },
+    {
+      "type": "duo",
+      "label": "気流閉塞がある人（男女別）",
+      "cards": [
+        {
+          "name": "男性",
+          "value": "16.4%",
+          "sub": "40歳以上",
+          "tone": "accent"
+        },
+        {
+          "name": "女性",
+          "value": "5.0%",
+          "sub": "40歳以上",
+          "tone": "muted"
+        }
+      ],
+      "src": "Fukuchi Y, et al. Respirology 2004｜PMID 15612956"
+    },
+    {
+      "type": "stat",
+      "label": "COPDによる死亡（2024年・日本）",
+      "count": 16629,
+      "unit": "人",
+      "sub": "男性 13,950人・女性 2,679人",
+      "note": "人口動態統計（厚生労働省）",
+      "src": "厚生労働省 令和6年 人口動態統計（確定数）"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "診断済みは",
+        "わずか9.4%"
+      ],
+      "take": "せきやたんが続く喫煙者は<br>肺機能検査を",
+      "src": "Fukuchi Y, et al. Respirology 2004｜PMID 15612956 ／ 厚生労働省 令和6年 人口動態統計（確定数）"
+    }
+  ],
+  "narration": [
+    "四十歳以上の約一割にCOPDの疑い。",
+    "日本の調査で、十・九パーセントに気流閉塞がありました。",
+    "男性は十六・四パーセント、女性は五パーセントでした。",
+    "二〇二四年には、COPDで約一万六千六百人が亡くなりました。",
+    "診断済みは一割未満。せきやたんが続けば検査を受けましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 0,
+      "value": "40",
+      "source": "PMID 15612956",
+      "quote": "collected on 2343 subjects aged > or = 40 years who were demographically similar to the Japanese population"
+    },
+    {
+      "scene": 0,
+      "value": "1",
+      "from": "10.9",
+      "derivation": "10.9% → 約1割",
+      "source": "PMID 15612956",
+      "quote": "Prevalence of airflow limitation was 10.9%"
+    },
+    {
+      "scene": 1,
+      "value": "10.9",
+      "source": "PMID 15612956",
+      "quote": "Prevalence of airflow limitation was 10.9%"
+    },
+    {
+      "scene": 1,
+      "value": "40",
+      "source": "PMID 15612956",
+      "quote": "collected on 2343 subjects aged > or = 40 years who were demographically similar to the Japanese population"
+    },
+    {
+      "scene": 1,
+      "value": "2343",
+      "source": "PMID 15612956",
+      "quote": "collected on 2343 subjects aged > or = 40 years who were demographically similar to the Japanese population"
+    },
+    {
+      "scene": 2,
+      "value": "16.4",
+      "source": "PMID 15612956",
+      "quote": "Airflow limitation was significantly more prevalent in males than females (16.4% vs. 5.0%"
+    },
+    {
+      "scene": 2,
+      "value": "5.0",
+      "source": "PMID 15612956",
+      "quote": "Airflow limitation was significantly more prevalent in males than females (16.4% vs. 5.0%"
+    },
+    {
+      "scene": 2,
+      "value": "40",
+      "source": "PMID 15612956",
+      "quote": "collected on 2343 subjects aged > or = 40 years who were demographically similar to the Japanese population"
+    },
+    {
+      "scene": 3,
+      "value": "16629",
+      "from": "16 629",
+      "derivation": "表の数字は空白で桁区切り（16 629 → 16,629人）",
+      "source": "MHLW-kakutei2024",
+      "quote": "10400 慢性閉塞性肺疾患 16 629 13 950 2 679 13.8 23.9 4.3"
+    },
+    {
+      "scene": 3,
+      "value": "13950",
+      "from": "13 950",
+      "derivation": "男の死亡数（13 950 → 13,950人）",
+      "source": "MHLW-kakutei2024",
+      "quote": "10400 慢性閉塞性肺疾患 16 629 13 950 2 679 13.8 23.9 4.3"
+    },
+    {
+      "scene": 3,
+      "value": "2679",
+      "from": "2 679",
+      "derivation": "女の死亡数（2 679 → 2,679人）",
+      "source": "MHLW-kakutei2024",
+      "quote": "10400 慢性閉塞性肺疾患 16 629 13 950 2 679 13.8 23.9 4.3"
+    },
+    {
+      "scene": 4,
+      "value": "9.4",
+      "source": "PMID 15612956",
+      "quote": "Only 9.4% of cases with airflow limitation reported a previous diagnosis of COPD"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 3,
+      "value": "2024",
+      "reason": "統計の対象年（令和6年＝2024年）。資料の表題"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 15612956",
+      "reason": "NICE研究：日本人口に近い構成の日本人2343人（40歳以上）に肺機能検査を行った全国疫学調査"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "なし（治療・薬は紹介しない。日本の疫学と死亡統計のみ）",
+      "status": "not-applicable",
+      "evidence": "まとめの「肺機能検査を」は一般的な検査の勧めで、特定の製品や治療ではない（肺機能検査は国内で保険診療として一般に実施されている）"
+    }
+  ],
+  "youtube": {
+    "title": "日本のCOPDはどれくらい？40歳以上の約1割【30秒エビデンス・日本のデータ】",
+    "summary": "日本の全国疫学調査（NICE研究、40歳以上2343人）では、10.9%に気流閉塞（COPDの疑い）がありました。男性16.4%、女性5.0%で、COPDと診断されていたのは9.4%だけでした。厚生労働省の人口動態統計では、2024年にCOPDで16,629人が亡くなっています。",
+    "tags": [
+      "COPD",
+      "慢性閉塞性肺疾患",
+      "NICE研究",
+      "人口動態統計",
+      "日本のデータ"
+    ],
+    "hashtags": [
+      "#COPD"
+    ]
+  }
+}

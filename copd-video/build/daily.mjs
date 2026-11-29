@@ -71,9 +71,11 @@ stop();
 // ---------------------------------------------------------------- 3. 関門: 出典と数値
 step("gate: sources and numbers");
 const norm = (s) => String(s).replace(/<[^>]+>/g, " ").replace(/[\s\u3000]+/g, " ").replace(/[，,]/g, "").replace(/[–—−]/g, "-").toLowerCase();
+// 出典の本文と引用文は HTML ではないので、「<」「>」（例: P < 0.001）を消さずに比べる
+const normText = (s) => String(s).replace(/[\s\u3000]+/g, " ").replace(/[，,]/g, "").replace(/[–—−]/g, "-").toLowerCase();
 const srcFiles = existsSync(join(DAY, "sources")) ? readdirSync(join(DAY, "sources")) : [];
 const sourceText = {};
-for (const f of srcFiles) sourceText[f.replace(/\.txt$/, "")] = norm(readFileSync(join(DAY, "sources", f), "utf8"));
+for (const f of srcFiles) sourceText[f.replace(/\.txt$/, "")] = normText(readFileSync(join(DAY, "sources", f), "utf8"));
 // "PMID 12345" → PMID-12345, "NCT01234567" → NCT01234567, "FDA ..." は sources/FDA-*.txt が1つ以上必要
 // 日本の公的資料：画面の出典にこの名前を書き、sources/<接頭辞>-*.txt に本文（1行目は URL: ...）を保存する
 const OFFICIAL = [
@@ -125,7 +127,7 @@ for (const [i, c] of claims.entries()) {
     fail(`claim ${i} (${c.value}): source "${c.source}" has no sources/*.txt`);
     continue;
   }
-  const q = norm(c.quote ?? "");
+  const q = normText(c.quote ?? "");
   if (q.length < 15) fail(`claim ${i} (${c.value}): quote is too short`);
   else if (!text.includes(q)) fail(`claim ${i} (${c.value}): quote not found verbatim in ${id}.txt`);
   else if (!q.includes(norm(c.from ?? c.value))) fail(`claim ${i}: "${c.from ?? c.value}" does not appear in its quote${c.from ? "" : " (use from + derivation for converted numbers)"}`);

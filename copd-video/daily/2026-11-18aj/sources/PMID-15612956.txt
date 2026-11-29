@@ -1,0 +1,11 @@
+PMID: 15612956
+Title: COPD in Japan: the Nippon COPD Epidemiology study.
+Authors: Fukuchi Y, Nishimura M, Ichinose M, Adachi M, Nagai A, Kuriyama T, Takahashi K, Nishimura K, Ishioka S, Aizawa H, Zaher C
+Journal: Respirology (2004)
+DOI: 10.1111/j.1440-1843.2004.00637.x
+Retrieved via: PubMed MCP (get_article_metadata), 2026-11-29
+
+OBJECTIVES: Despite high smoking rates, few prevalence studies of COPD have been performed in Asia. The Nippon COPD Epidemiology (NICE) Study used spirometry to measure prevalence of airflow limitation in Japanese adults.
+METHODOLOGY: Clinical, spirometric, and risk factor exposure data were collected on 2343 subjects aged > or = 40 years who were demographically similar to the Japanese population. Airflow limitation was defined according to Global Initiative for Chronic Obstructive Lung Disease (GOLD) criteria (FEV1/FVC < 70%).
+RESULTS: Prevalence of airflow limitation was 10.9%. Based upon GOLD severity criteria, 56% of these cases were found to be mild, 38% moderate, 5% severe, and 1% very severe. Airflow limitation was significantly more prevalent in males than females (16.4% vs. 5.0%; P < 0.001), in male ever-smokers than female ever-smokers (17.1% vs. 7.5%; P < 0.001), and in older subjects (3.5% in 40-49 years olds vs. 24.4% in those > 70 years; P < 0.001). Of note, airflow limitation was also found in 5.8% of non-smokers and 4.6% of those younger than age 60 years. Only 9.4% of cases with airflow limitation reported a previous diagnosis of COPD.
+CONCLUSIONS: Prevalence of airflow limitation in Japan is higher than previously reported, suggesting a high degree of under-recognition of COPD. The high prevalence of smoking coupled with an aging population threatens to further increase the burden of COPD, highlighting the need for enhanced screening efforts and interventions of prevention and treatment.

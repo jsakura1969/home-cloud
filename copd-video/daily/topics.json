@@ -9,7 +9,13 @@
       "number": 1,
       "date": "2026-11-18",
       "video": "out/copd-v1.mp4",
-      "hint": ""
+      "hint": "",
+      "jp": {
+        "status": "done",
+        "date": "2026-11-18aj",
+        "number": 1,
+        "video": "daily/2026-11-18aj/short.mp4"
+      }
     },
     {
       "id": "copd-smoking",
