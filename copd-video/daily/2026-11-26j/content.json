@@ -1,0 +1,239 @@
+{
+  "date": "2026-11-26j",
+  "topicId": "pneumococcal-vaccine",
+  "edition": "japan",
+  "theme": "日本の肺炎球菌ワクチン",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本の肺炎球菌ワクチン",
+      "title": "65歳で<br>定期接種",
+      "sub": "2026年度から<br>PCV20に変更",
+      "illustration": "injection"
+    },
+    {
+      "type": "stat",
+      "label": "PPSV23の予防効果（肺炎球菌肺炎）",
+      "count": 27.4,
+      "unit": "%",
+      "sub": "日本の65歳以上・4病院の研究",
+      "note": "ワクチンの型の肺炎には33.5%",
+      "src": "Suzuki M, et al. Lancet Infect Dis 2017｜PMID 28126327"
+    },
+    {
+      "type": "duo",
+      "label": "新しい定期接種ワクチン PCV20",
+      "cards": [
+        {
+          "name": "20種類の型で",
+          "value": "5〜6割",
+          "sub": "重い感染症の原因",
+          "tone": "accent"
+        },
+        {
+          "name": "重い感染症全体の",
+          "value": "3〜4割",
+          "sub": "を予防（研究結果）",
+          "tone": "accent"
+        }
+      ],
+      "src": "厚生労働省「高齢者の肺炎球菌ワクチン」"
+    },
+    {
+      "type": "duo",
+      "label": "定期接種の対象",
+      "cards": [
+        {
+          "name": "65歳の人",
+          "value": "1回",
+          "sub": "筋肉内に接種"
+        },
+        {
+          "name": "60〜64歳",
+          "value": "一部",
+          "sub": "基礎疾患のある人"
+        }
+      ],
+      "src": "厚生労働省「高齢者の肺炎球菌ワクチン」"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "65歳になったら",
+        "定期接種を確認"
+      ],
+      "take": "対象や費用は<br>お住まいの市区町村へ",
+      "src": "厚生労働省「高齢者の肺炎球菌ワクチン」 ／ Suzuki M, et al. Lancet Infect Dis 2017｜PMID 28126327"
+    }
+  ],
+  "narration": [
+    "肺炎球菌ワクチンは、六十五歳で定期接種。",
+    "以前のワクチンの予防効果は、日本の研究で約二十七パーセントでした。",
+    "新しいPCV20は、重い感染症の三から四割を防ぐとされます。",
+    "対象は六十五歳と、基礎疾患のある六十から六十四歳です。",
+    "六十五歳になったら、市区町村で定期接種を確認しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 0,
+      "value": "65",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "65歳の方と、60～64歳で一定の基礎疾患がある方は1回接種ができます。"
+    },
+    {
+      "scene": 0,
+      "value": "2026",
+      "from": "令和８年度",
+      "derivation": "令和8年度＝2026年度",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "なお、令和８年度より、定期接種で用いるワクチンが23価肺炎球菌莢膜ポリサッカライドワクチン（PPSV23）から、沈降20価肺炎球菌結合型ワクチン（PCV20）に変更になりました。"
+    },
+    {
+      "scene": 0,
+      "value": "20",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "なお、令和８年度より、定期接種で用いるワクチンが23価肺炎球菌莢膜ポリサッカライドワクチン（PPSV23）から、沈降20価肺炎球菌結合型ワクチン（PCV20）に変更になりました。"
+    },
+    {
+      "scene": 1,
+      "value": "27.4",
+      "from": "27·4",
+      "derivation": "27·4%（中点表記）→ 27.4%",
+      "source": "PMID 28126327",
+      "quote": "Effectiveness of PPV23 was 27·4% (95% CI 3·2 to 45·6) against all pneumococcal pneumonia, 33·5% (5·6 to 53·1) against PPV23 serotypes"
+    },
+    {
+      "scene": 1,
+      "value": "33.5",
+      "from": "33·5",
+      "derivation": "33·5%（中点表記）→ 33.5%",
+      "source": "PMID 28126327",
+      "quote": "Effectiveness of PPV23 was 27·4% (95% CI 3·2 to 45·6) against all pneumococcal pneumonia, 33·5% (5·6 to 53·1) against PPV23 serotypes"
+    },
+    {
+      "scene": 1,
+      "value": "65",
+      "source": "PMID 28126327",
+      "quote": "we enrolled all individuals aged 65 years or older with community-onset pneumonia who visited four study hospitals in Japan"
+    },
+    {
+      "scene": 1,
+      "value": "4",
+      "from": "four",
+      "derivation": "four study hospitals → 4病院",
+      "source": "PMID 28126327",
+      "quote": "we enrolled all individuals aged 65 years or older with community-onset pneumonia who visited four study hospitals in Japan"
+    },
+    {
+      "scene": 1,
+      "value": "23",
+      "from": "PPV23",
+      "derivation": "PPV23＝PPSV23（23価）",
+      "source": "PMID 28126327",
+      "quote": "Effectiveness of PPV23 was 27·4% (95% CI 3·2 to 45·6) against all pneumococcal pneumonia, 33·5% (5·6 to 53·1) against PPV23 serotypes"
+    },
+    {
+      "scene": 2,
+      "value": "20",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "この20種類の血清型は、成人侵襲性肺炎球菌感染症(※)の原因の約５～６割を占める"
+    },
+    {
+      "scene": 2,
+      "value": "5",
+      "from": "５",
+      "derivation": "全角５～６割 → 5〜6割",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "この20種類の血清型は、成人侵襲性肺炎球菌感染症(※)の原因の約５～６割を占める"
+    },
+    {
+      "scene": 2,
+      "value": "6",
+      "from": "６",
+      "derivation": "全角５～６割 → 5〜6割",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "この20種類の血清型は、成人侵襲性肺炎球菌感染症(※)の原因の約５～６割を占める"
+    },
+    {
+      "scene": 2,
+      "value": "3",
+      "from": "３",
+      "derivation": "全角３～４割 → 3〜4割",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "沈降20価肺炎球菌結合型ワクチン（PCV20）は、血清型に依らない侵襲性肺炎球菌感染症全体の３～４割程度を予防する効果"
+    },
+    {
+      "scene": 2,
+      "value": "4",
+      "from": "４",
+      "derivation": "全角３～４割 → 3〜4割",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "沈降20価肺炎球菌結合型ワクチン（PCV20）は、血清型に依らない侵襲性肺炎球菌感染症全体の３～４割程度を予防する効果"
+    },
+    {
+      "scene": 3,
+      "value": "65",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "65歳の方と、60～64歳で一定の基礎疾患がある方は1回接種ができます。"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "65歳の方と、60～64歳で一定の基礎疾患がある方は1回接種ができます。"
+    },
+    {
+      "scene": 3,
+      "value": "60",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "65歳の方と、60～64歳で一定の基礎疾患がある方は1回接種ができます。"
+    },
+    {
+      "scene": 3,
+      "value": "64",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "65歳の方と、60～64歳で一定の基礎疾患がある方は1回接種ができます。"
+    },
+    {
+      "scene": 4,
+      "value": "65",
+      "source": "MHLW-pneumococcus-senior",
+      "quote": "65歳の方と、60～64歳で一定の基礎疾患がある方は1回接種ができます。"
+    }
+  ],
+  "plainNumbers": [],
+  "japanStudies": [
+    {
+      "source": "PMID 28126327",
+      "reason": "日本の4病院（APSG-J）で65歳以上の市中肺炎患者2036人を調べた研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "PPSV23（ニューモバックスNP）",
+      "status": "approved",
+      "evidence": "国内で販売中（厚労省 医療用医薬品供給状況報告 2026-11-26版に「ニューモバックスＮＰシリンジ」掲載 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html ）。2026年3月まで高齢者の定期接種ワクチンで、2026年4月以降は定期接種としては使えない（厚労省 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/vaccine/pneumococcus-senior ）"
+    },
+    {
+      "treatment": "PCV20（プレベナー20水性懸濁注）",
+      "status": "approved",
+      "evidence": "2024年8月28日に高齢者及び肺炎球菌による疾患に罹患するリスクが高いと考えられる者の効能追加（PMDA 承認品目一覧 2024年度 https://www.pmda.go.jp/files/000270227.pdf ）。2026年4月から高齢者の定期接種ワクチン（厚労省 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/vaccine/pneumococcus-senior ）"
+    }
+  ],
+  "youtube": {
+    "title": "日本の肺炎球菌ワクチン、65歳で定期接種【30秒エビデンス・日本のデータ】",
+    "summary": "日本では65歳（と基礎疾患のある60〜64歳）で肺炎球菌ワクチンの定期接種があり、2026年度から使うワクチンがPPSV23からPCV20に変わりました。日本の研究では、PPSV23の肺炎球菌肺炎の予防効果は27.4%でした。厚生労働省によると、PCV20は重い肺炎球菌感染症全体の3〜4割程度を予防する効果があるとされています。",
+    "tags": [
+      "肺炎球菌ワクチン",
+      "定期接種",
+      "PCV20",
+      "PPSV23",
+      "高齢者",
+      "日本のデータ"
+    ],
+    "hashtags": [
+      "#肺炎"
+    ]
+  }
+}

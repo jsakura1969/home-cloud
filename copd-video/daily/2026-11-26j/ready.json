@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-26j",
+  "topicId": "pneumococcal-vaccine",
+  "edition": "japan",
+  "number": 14,
+  "checks": [
+    "topic pneumococcal-vaccine（日本版）",
+    "日本のデータ 18 件",
+    "18 claims verified against 2 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.9 LUFS peak -3",
+    "metadata.json"
+  ],
+  "createdAt": "2026-11-29T14:35:57.158Z"
+}
