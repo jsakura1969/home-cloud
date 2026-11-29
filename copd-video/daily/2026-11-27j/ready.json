@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-27j",
+  "topicId": "influenza-vaccine",
+  "edition": "japan",
+  "number": 15,
+  "checks": [
+    "topic influenza-vaccine（日本版）",
+    "日本のデータ 13 件",
+    "13 claims verified against 3 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.4 LUFS peak -1.1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-11-29T14:41:32.739Z"
+}
