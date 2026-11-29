@@ -69,7 +69,13 @@
       "number": 5,
       "date": "2026-11-18",
       "video": "out/copd-v5.mp4",
-      "hint": ""
+      "hint": "",
+      "jp": {
+        "status": "done",
+        "date": "2026-11-18ej",
+        "number": 5,
+        "video": "daily/2026-11-18ej/short.mp4"
+      }
     },
     {
       "id": "asthma-burden",

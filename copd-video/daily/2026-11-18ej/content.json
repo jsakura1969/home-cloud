@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-18ej",
+  "topicId": "copd-nonpharm",
+  "edition": "japan",
+  "theme": "日本のCOPDとリハビリ",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本のCOPD治療",
+      "title": "入院中も<br>リハビリ",
+      "sub": "日本の全国データから"
+    },
+    {
+      "type": "stat",
+      "label": "入院中の死亡（リハビリあり）",
+      "count": 20,
+      "unit": "%少ない",
+      "sub": "全国1,055病院のCOPD入院<br>18,037人の解析",
+      "note": "観察研究（因果は断定できない）",
+      "src": "Nakahara Y, et al. Respir Care 2016｜PMID 27247432"
+    },
+    {
+      "type": "duo",
+      "label": "入院48時間以内に始めると",
+      "cards": [
+        {
+          "name": "入院日数",
+          "value": "9.8日",
+          "sub": "短い",
+          "tone": "accent"
+        },
+        {
+          "name": "90日以内の再入院",
+          "value": "3.4%",
+          "sub": "少ない（差）",
+          "tone": "accent"
+        }
+      ],
+      "src": "Matsui H, et al. Respir Res 2017｜PMID 28431501"
+    },
+    {
+      "type": "stat",
+      "label": "48時間以内に始めた人",
+      "count": 4113,
+      "unit": "人",
+      "sub": "増悪で入院した12,572人のうち<br>約3割",
+      "note": "早く始められる人はまだ少ない",
+      "src": "Matsui H, et al. Respir Res 2017｜PMID 28431501"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "リハビリは",
+        "早めに始める"
+      ],
+      "take": "入院したら<br>主治医に相談を",
+      "src": "Nakahara Y, et al. Respir Care 2016｜PMID 27247432 ／ Matsui H, et al. Respir Res 2017｜PMID 28431501"
+    }
+  ],
+  "narration": [
+    "COPDの入院中のリハビリ、日本のデータです。",
+    "リハビリをした人は、入院中の死亡が約二割少なくなっていました。",
+    "四十八時間以内に始めると、入院が九・八日短くなりました。",
+    "ただ、早く始めた人は全体の約三割でした。",
+    "リハビリは早めに。入院したら主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "20",
+      "from": "0.80",
+      "derivation": "odds ratio 0.80 → 約20%少ない（オッズ）",
+      "source": "PMID 27247432",
+      "quote": "Subjects in the rehabilitation program showed a reduction in the odds of mortality (odds ratio = 0.80, 95% CI 0.65-1.00, P = .045)"
+    },
+    {
+      "scene": 1,
+      "value": "1055",
+      "from": "1,055",
+      "derivation": "1,055 hospitals",
+      "source": "PMID 27247432",
+      "quote": "there were 18,037 eligible subjects with COPD from 1,055 hospitals"
+    },
+    {
+      "scene": 1,
+      "value": "18037",
+      "from": "18,037",
+      "derivation": "18,037 subjects",
+      "source": "PMID 27247432",
+      "quote": "there were 18,037 eligible subjects with COPD from 1,055 hospitals"
+    },
+    {
+      "scene": 2,
+      "value": "48",
+      "source": "PMID 28431501",
+      "quote": "those who received early PR (defined as PR starting within 48 h of admission)"
+    },
+    {
+      "scene": 2,
+      "value": "9.8",
+      "source": "PMID 28431501",
+      "quote": "shorter LOS (-9.8 days; 95% CI, -10.8 days to -8.7 days) than the delayed PR group"
+    },
+    {
+      "scene": 2,
+      "value": "90",
+      "source": "PMID 28431501",
+      "quote": "the early PR group had lower proportion of 90-day readmission (risk difference, -3.4%"
+    },
+    {
+      "scene": 2,
+      "value": "3.4",
+      "source": "PMID 28431501",
+      "quote": "the early PR group had lower proportion of 90-day readmission (risk difference, -3.4%"
+    },
+    {
+      "scene": 3,
+      "value": "48",
+      "source": "PMID 28431501",
+      "quote": "those who received early PR (defined as PR starting within 48 h of admission)"
+    },
+    {
+      "scene": 3,
+      "value": "4113",
+      "source": "PMID 28431501",
+      "quote": "We identified 12,572 eligible patients, including 8459 patients with delayed PR and 4113 with early PR"
+    },
+    {
+      "scene": 3,
+      "value": "12572",
+      "from": "12,572",
+      "derivation": "12,572 patients",
+      "source": "PMID 28431501",
+      "quote": "We identified 12,572 eligible patients, including 8459 patients with delayed PR and 4113 with early PR"
+    },
+    {
+      "scene": 3,
+      "value": "3",
+      "from": "4113",
+      "derivation": "4113 ÷ 12,572 ＝ 32.7% → 約3割",
+      "source": "PMID 28431501",
+      "quote": "We identified 12,572 eligible patients, including 8459 patients with delayed PR and 4113 with early PR"
+    }
+  ],
+  "plainNumbers": [],
+  "japanStudies": [
+    {
+      "source": "PMID 27247432",
+      "reason": "日本のDPC（全国の入院データベース）を使った、国内1,055病院のCOPD入院患者の研究"
+    },
+    {
+      "source": "PMID 28431501",
+      "reason": "日本のDPC（全国の入院データベース）を使った、国内のCOPD増悪入院患者の研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "呼吸リハビリテーション（入院中）",
+      "status": "approved",
+      "evidence": "国内の病院で保険診療として実施され、全国入院データベース（DPC）に記録されている（Matsui 2017 https://pubmed.ncbi.nlm.nih.gov/28431501/ ／ Nakahara 2016 https://pubmed.ncbi.nlm.nih.gov/27247432/ ）"
+    }
+  ],
+  "youtube": {
+    "title": "COPDの入院中リハビリ、日本のデータでは？【30秒エビデンス・日本のデータ】",
+    "summary": "日本の全国入院データベース（DPC）の研究では、COPDで入院中にリハビリをした人は院内死亡のオッズが約20%低くなっていました（観察研究）。増悪で入院した12,572人では、48時間以内にリハビリを始めると入院日数が9.8日短く、90日以内の再入院が3.4%少なかった一方、早く始めた人は約3割でした。",
+    "tags": [
+      "COPD",
+      "呼吸リハビリ",
+      "DPC",
+      "入院",
+      "日本のデータ"
+    ],
+    "hashtags": [
+      "#COPD"
+    ]
+  }
+}
