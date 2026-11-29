@@ -129,7 +129,13 @@
       "hint": "吸入手技エラーの頻度と喘息・COPDのコントロール悪化のメタ解析 【日本：該当製品なし】特定の未承認製品は不要。例示する吸入器は国内販売品に限る",
       "date": "2026-11-23",
       "number": 10,
-      "video": "daily/2026-11-23/short.mp4"
+      "video": "daily/2026-11-23/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-11-23j",
+        "number": 10,
+        "video": "daily/2026-11-23j/short.mp4"
+      }
     },
     {
       "id": "asthma-triple",

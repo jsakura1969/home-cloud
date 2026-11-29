@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-23j",
+  "topicId": "inhaler-technique",
+  "edition": "japan",
+  "number": 10,
+  "checks": [
+    "topic inhaler-technique（日本版）",
+    "日本のデータ 6 件",
+    "6 claims verified against 2 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.3 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-11-29T14:12:56.294Z"
+}

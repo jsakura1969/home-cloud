@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-23j",
+  "topicId": "inhaler-technique",
+  "edition": "japan",
+  "theme": "日本の吸入指導の今",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本の吸入指導",
+      "title": "説明1回で<br>足りる？",
+      "sub": "日本の研究から",
+      "illustration": "inhaler-mdi"
+    },
+    {
+      "type": "stat",
+      "label": "最初の指導のあとも誤りがあった",
+      "count": 59,
+      "unit": "%",
+      "sub": "喘息・COPDの245件",
+      "note": "効き目に影響しうる誤り",
+      "src": "Takaku Y, et al. Respir Med 2017｜PMID 28137486"
+    },
+    {
+      "type": "stat",
+      "label": "誤りをほぼなくすのに必要な指導",
+      "count": 3,
+      "unit": "回以上",
+      "sub": "どの種類の吸入器でも",
+      "note": "日本の呼吸器専門病院の研究",
+      "src": "Takaku Y, et al. Respir Med 2017｜PMID 28137486"
+    },
+    {
+      "type": "duo",
+      "label": "薬局での吸入チェック（170個）",
+      "cards": [
+        {
+          "name": "何らかの誤り",
+          "value": "37.1%",
+          "sub": "吸入器あたり",
+          "tone": "accent"
+        },
+        {
+          "name": "重大な誤り",
+          "value": "10.6%",
+          "sub": "吸入器あたり",
+          "tone": "accent"
+        }
+      ],
+      "src": "Tamiya H, et al. Biol Pharm Bull 2022｜PMID 36450529"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "吸入は",
+        "くり返し確認"
+      ],
+      "take": "薬局や外来で<br>実際に見てもらおう",
+      "src": "Takaku Y, et al. Respir Med 2017｜PMID 28137486 ／ Tamiya H, et al. Biol Pharm Bull 2022｜PMID 36450529"
+    }
+  ],
+  "narration": [
+    "吸入薬の使い方、一回の説明で足りるでしょうか。",
+    "日本の研究では、指導後も約六割に誤りがありました。",
+    "誤りをほぼなくすには、三回以上の指導が必要でした。",
+    "薬局の確認でも、吸入器の約四割に誤りがありました。",
+    "吸入は、薬局や外来でくり返し確認してもらいましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "59",
+      "source": "PMID 28137486",
+      "quote": "After initial guidance, 145 of 245 cases (59%) made at least one error that could affect efficacy."
+    },
+    {
+      "scene": 1,
+      "value": "245",
+      "source": "PMID 28137486",
+      "quote": "After initial guidance, 145 of 245 cases (59%) made at least one error that could affect efficacy."
+    },
+    {
+      "scene": 2,
+      "value": "3",
+      "from": "three",
+      "derivation": "at least three instructions → 3回以上",
+      "source": "PMID 28137486",
+      "quote": "For every device, at least three instructions were required to achieve entirely no errors or less than 10% errors in total."
+    },
+    {
+      "scene": 3,
+      "value": "37.1",
+      "source": "PMID 36450529",
+      "quote": "In a device-based analysis, 63 (37.1%) of 170 devices had at least one technical error and 18 (10.6%) of the devices had critical errors."
+    },
+    {
+      "scene": 3,
+      "value": "10.6",
+      "source": "PMID 36450529",
+      "quote": "In a device-based analysis, 63 (37.1%) of 170 devices had at least one technical error and 18 (10.6%) of the devices had critical errors."
+    },
+    {
+      "scene": 3,
+      "value": "170",
+      "source": "PMID 36450529",
+      "quote": "In a device-based analysis, 63 (37.1%) of 170 devices had at least one technical error and 18 (10.6%) of the devices had critical errors."
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "1",
+      "reason": "「説明1回」＝回数の問いかけ（データではない）"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 28137486",
+      "reason": "埼玉県立循環器・呼吸器病センターの日本人の喘息・COPD患者の研究"
+    },
+    {
+      "source": "PMID 36450529",
+      "reason": "東京大学病院に紹介された日本人患者と国内の保険薬局の吸入指導の研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "なし（特定の吸入薬は紹介しない。吸入指導の研究のみ）",
+      "status": "not-applicable",
+      "evidence": "イラストは一般的な吸入器の形で、特定の製品ではない"
+    }
+  ],
+  "youtube": {
+    "title": "吸入薬の説明、1回で足りる？日本の研究【30秒エビデンス・日本のデータ】",
+    "summary": "日本の呼吸器専門病院の研究では、最初の指導のあとも59%に効き目に影響しうる誤りがあり、誤りをほぼなくすには3回以上の指導が必要でした。保険薬局の吸入チェックでも、170個の吸入器のうち37.1%に何らかの誤り、10.6%に重大な誤りがありました。",
+    "tags": [
+      "吸入薬",
+      "吸入指導",
+      "喘息",
+      "COPD",
+      "薬局",
+      "日本のデータ"
+    ],
+    "hashtags": [
+      "#吸入薬"
+    ]
+  }
+}
