@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "topicId": "rsv-vaccine",
+  "number": 16,
+  "checks": [
+    "topic rsv-vaccine",
+    "22 claims verified against 5 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.8 LUFS peak -2.9",
+    "metadata.json"
+  ],
+  "createdAt": "2026-11-28T13:46:11.784Z"
+}
