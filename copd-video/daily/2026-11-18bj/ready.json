@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-18bj",
+  "topicId": "copd-smoking",
+  "edition": "japan",
+  "number": 2,
+  "checks": [
+    "topic copd-smoking（日本版）",
+    "日本のデータ 10 件",
+    "10 claims verified against 1 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.4 LUFS peak -1.1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-11-29T12:40:22.312Z"
+}

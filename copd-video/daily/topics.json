@@ -24,7 +24,13 @@
       "number": 2,
       "date": "2026-11-18",
       "video": "out/copd-v2.mp4",
-      "hint": ""
+      "hint": "",
+      "jp": {
+        "status": "done",
+        "date": "2026-11-18bj",
+        "number": 2,
+        "video": "daily/2026-11-18bj/short.mp4"
+      }
     },
     {
       "id": "copd-triple",
