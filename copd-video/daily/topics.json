@@ -84,7 +84,13 @@
       "hint": "GBD の喘息有病率・死亡、喘息死の多くは予防可能という報告",
       "date": "2026-11-18",
       "number": 6,
-      "video": "daily/2026-11-18/short.mp4"
+      "video": "daily/2026-11-18/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-11-18fj",
+        "number": 6,
+        "video": "daily/2026-11-18fj/short.mp4"
+      }
     },
     {
       "id": "asthma-ics",

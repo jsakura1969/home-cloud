@@ -1,0 +1,200 @@
+{
+  "date": "2026-11-18fj",
+  "topicId": "asthma-burden",
+  "edition": "japan",
+  "theme": "日本の喘息死の今",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本の喘息",
+      "title": "喘息死は<br>大きく減った",
+      "sub": "それでも<br>年に約1,000人"
+    },
+    {
+      "type": "compare",
+      "label": "喘息による死亡（人）",
+      "bars": [
+        {
+          "name": "1980年",
+          "value": 6370,
+          "tone": "muted"
+        },
+        {
+          "name": "2024年",
+          "value": 1088,
+          "tone": "accent"
+        }
+      ],
+      "caption": "<b>約6分の1</b>に減少",
+      "note": "2024年は人口動態統計（確定数）",
+      "src": "Iwanaga T, et al. 日本臨床 2016｜PMID 30551268 ／ 厚生労働省 令和6年 人口動態統計（確定数）"
+    },
+    {
+      "type": "compare",
+      "label": "喘息で入院している人（人）",
+      "bars": [
+        {
+          "name": "1999年",
+          "value": 19100,
+          "tone": "muted"
+        },
+        {
+          "name": "2014年",
+          "value": 5300,
+          "tone": "accent"
+        }
+      ],
+      "caption": "<b>約7割</b>減少",
+      "note": "日本の患者調査にもとづく報告",
+      "src": "Iwanaga T, et al. 日本臨床 2016｜PMID 30551268"
+    },
+    {
+      "type": "stat",
+      "label": "喘息で亡くなる人のうち高齢者",
+      "prefix": "約",
+      "count": 90,
+      "unit": "%",
+      "sub": "日本の喘息死の特徴",
+      "note": "高齢者の喘息が課題",
+      "src": "Iwanaga T, et al. 日本臨床 2016｜PMID 30551268"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "高齢者の喘息こそ",
+        "治療を続ける"
+      ],
+      "take": "吸入薬を自己判断でやめず<br>主治医と相談を",
+      "src": "Iwanaga T, et al. 日本臨床 2016｜PMID 30551268 ／ 厚生労働省 令和6年 人口動態統計（確定数）"
+    }
+  ],
+  "narration": [
+    "日本の喘息死は、大きく減りました。",
+    "一九八〇年の約六千四百人から、二〇二四年は約千九十人に。",
+    "喘息で入院している人も、十五年で約七割減りました。",
+    "ただ、喘息で亡くなる人の約九割は高齢者です。",
+    "高齢でも吸入薬は自己判断でやめず、主治医と相談を。"
+  ],
+  "claims": [
+    {
+      "scene": 0,
+      "value": "1000",
+      "from": "1 088",
+      "derivation": "2024年の喘息死 1,088人 → 約1,000人",
+      "source": "MHLW-kakutei2024",
+      "quote": "10500 喘息 1 088 417 671 0.9 0.7 1.1"
+    },
+    {
+      "scene": 1,
+      "value": "6370",
+      "from": "6,370",
+      "derivation": "6,370 patients in 1980",
+      "source": "PMID 30551268",
+      "quote": "Asthma mortality also decreased from 6,370 patients in 1980 to 1,550 patients in 2014 dramatically."
+    },
+    {
+      "scene": 1,
+      "value": "1980",
+      "source": "PMID 30551268",
+      "quote": "Asthma mortality also decreased from 6,370 patients in 1980 to 1,550 patients in 2014 dramatically."
+    },
+    {
+      "scene": 1,
+      "value": "1088",
+      "from": "1 088",
+      "derivation": "表の数字は空白で桁区切り（1 088 → 1,088人）",
+      "source": "MHLW-kakutei2024",
+      "quote": "10500 喘息 1 088 417 671 0.9 0.7 1.1"
+    },
+    {
+      "scene": 1,
+      "value": "6",
+      "from": "6,370",
+      "derivation": "6,370 ÷ 1,088 ＝ 5.9 → 約6分の1",
+      "source": "PMID 30551268",
+      "quote": "Asthma mortality also decreased from 6,370 patients in 1980 to 1,550 patients in 2014 dramatically."
+    },
+    {
+      "scene": 2,
+      "value": "1999",
+      "source": "PMID 30551268",
+      "quote": "The number of inpatients with asthma decreased from 19,100 patients in 1999 to 5,300 patients in 2014."
+    },
+    {
+      "scene": 2,
+      "value": "2014",
+      "source": "PMID 30551268",
+      "quote": "The number of inpatients with asthma decreased from 19,100 patients in 1999 to 5,300 patients in 2014."
+    },
+    {
+      "scene": 2,
+      "value": "19100",
+      "from": "19,100",
+      "derivation": "19,100 patients in 1999",
+      "source": "PMID 30551268",
+      "quote": "The number of inpatients with asthma decreased from 19,100 patients in 1999 to 5,300 patients in 2014."
+    },
+    {
+      "scene": 2,
+      "value": "5300",
+      "from": "5,300",
+      "derivation": "5,300 patients in 2014",
+      "source": "PMID 30551268",
+      "quote": "The number of inpatients with asthma decreased from 19,100 patients in 1999 to 5,300 patients in 2014."
+    },
+    {
+      "scene": 2,
+      "value": "7",
+      "from": "5,300",
+      "derivation": "(19,100−5,300) ÷ 19,100 ＝ 72% → 約7割減少",
+      "source": "PMID 30551268",
+      "quote": "The number of inpatients with asthma decreased from 19,100 patients in 1999 to 5,300 patients in 2014."
+    },
+    {
+      "scene": 3,
+      "value": "90",
+      "source": "PMID 30551268",
+      "quote": "the per- centage of the elderly patients in asthma death occupies about 90 %."
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 1,
+      "value": "2024",
+      "reason": "人口動態統計の対象年（令和6年＝2024年）"
+    },
+    {
+      "scene": 1,
+      "value": "1",
+      "reason": "「6分の1」の分子（割合の表現）"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 30551268",
+      "reason": "日本の喘息の疫学（患者調査・人口動態統計）をまとめた日本語の総説"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "なし（特定の薬は紹介しない。日本の喘息の疫学のみ）",
+      "status": "not-applicable",
+      "evidence": "まとめの「吸入薬を自己判断でやめず」は一般的な服薬の勧めで、特定の製品ではない"
+    }
+  ],
+  "youtube": {
+    "title": "日本の喘息死は減った？それでも年に約1,000人【30秒エビデンス・日本のデータ】",
+    "summary": "日本の喘息死は1980年の6,370人から大きく減り、厚生労働省の人口動態統計では2024年に1,088人でした。喘息で入院している人も1999年の19,100人から2014年の5,300人へ約7割減りました。一方、喘息で亡くなる人の約90%は高齢者です。",
+    "tags": [
+      "喘息",
+      "喘息死",
+      "高齢者",
+      "人口動態統計",
+      "日本のデータ"
+    ],
+    "hashtags": [
+      "#喘息"
+    ]
+  }
+}

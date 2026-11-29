@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-18fj",
+  "topicId": "asthma-burden",
+  "edition": "japan",
+  "number": 6,
+  "checks": [
+    "topic asthma-burden（日本版）",
+    "日本のデータ 11 件",
+    "11 claims verified against 2 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.4 LUFS peak -1.3",
+    "metadata.json"
+  ],
+  "createdAt": "2026-11-29T13:54:32.038Z"
+}
