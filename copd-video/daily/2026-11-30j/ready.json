@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-30j",
+  "topicId": "tb-basics",
+  "edition": "japan",
+  "number": 18,
+  "checks": [
+    "topic tb-basics（日本版）",
+    "日本のデータ 16 件",
+    "16 claims verified against 2 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.4 LUFS peak -1.1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-11-30T13:53:03.695Z"
+}

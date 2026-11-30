@@ -249,7 +249,13 @@
       "hint": "WHO Global TB Report の患者数（PubMed の要約論文で確認）、短期レジメンの RCT 【日本：一部未承認】標準の6か月治療（INH・RFP・PZA・EB）は国内で使用可。リファペンチンを使う4か月レジメン（Study 31/A5349）や3HP は国内承認を確認できず（厚労省 未承認薬・適応外薬検討会議資料 https://www.mhlw.go.jp/content/11120000/001509462.pdf で言及）、プレトマニド（BPaL/BPaLM）は国内未承認で開発要望段階（https://www.mhlw.go.jp/content/11120000/001509459.pdf ）→ これらの短期レジメンを扱う場合は「日本では承認されていません」と注釈を付ける。疫学と国内標準治療に絞る",
       "date": "2026-11-30",
       "number": 18,
-      "video": "daily/2026-11-30/short.mp4"
+      "video": "daily/2026-11-30/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-11-30j",
+        "number": 18,
+        "video": "daily/2026-11-30j/short.mp4"
+      }
     },
     {
       "id": "ipf-basics",
