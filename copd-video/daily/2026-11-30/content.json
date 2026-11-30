@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-30",
+  "topicId": "tb-basics",
+  "theme": "結核は今も身近な感染症",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "肺の病気と治療",
+      "title": "結核は<br>過去の病気？",
+      "sub": "いまも世界で<br>多くの人が発症している"
+    },
+    {
+      "type": "stat",
+      "label": "結核を発症した人（2023年・世界）",
+      "count": 1080,
+      "unit": "万人",
+      "sub": "同じ年の死亡は約125万人",
+      "note": "WHO 世界結核報告書2024の推計",
+      "src": "Lee H, et al. Public Health Wkly Rep 2025｜PMID 41333077"
+    },
+    {
+      "type": "icons",
+      "label": "結核菌に感染している人（推計）",
+      "big": "約4人に1人",
+      "total": 4,
+      "note": "世界の人口のうち<br>結核菌に感染している割合の推計",
+      "src": "Lee H, et al. Public Health Wkly Rep 2025｜PMID 41333077"
+    },
+    {
+      "type": "compare",
+      "label": "12か月時点の不良な転帰（%）",
+      "bars": [
+        { "name": "6か月の標準治療", "value": 14.6, "tone": "muted" },
+        { "name": "4か月の新しい治療", "value": 15.5, "tone": "accent" }
+      ],
+      "caption": "4か月治療は<b>劣らない</b>と判定<br>（主要評価項目・非劣性試験）",
+      "note": "13か国の試験（Study 31）。<br>※この4か月治療は日本では承認されていません",
+      "src": "Dorman SE, et al. N Engl J Med 2021｜PMID 33951360"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["結核は今も", "世界で多い", "感染症"],
+      "take": "咳や微熱が長引くときは<br>医療機関に相談を",
+      "src": "Lee 2025｜PMID 41333077 ／ Dorman 2021｜PMID 33951360 ／ PMDA 添付文書"
+    }
+  ],
+  "narration": [
+    "結核は、もう過去の病気だと思っていませんか？",
+    "二〇二三年、世界で約千八十万人が結核を発症しました。",
+    "世界の約四人に一人が、結核菌に感染していると推計されます。",
+    "日本では未承認ですが、四か月の治療は六か月に劣りませんでした。",
+    "咳や微熱が長引くときは、医療機関に相談しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "2023", "source": "PMID 41333077", "quote": "In 2023, the global TB incidence reached 10.8 million (134 cases per 100,000)" },
+    { "scene": 1, "value": "1080", "from": "10.8", "derivation": "10.8 million（1080万）を「1080万人」と表示", "source": "PMID 41333077", "quote": "In 2023, the global TB incidence reached 10.8 million (134 cases per 100,000)" },
+    { "scene": 1, "value": "125", "from": "1.25", "derivation": "1.25 million（125万）を「約125万人」と表示", "source": "PMID 41333077", "quote": "TB deaths decreased by 5.3%, falling to 1.25 million from 1.32 million the previous year." },
+    { "scene": 1, "value": "2024", "source": "PMID 41333077", "quote": "based on the Global Tuberculosis Report 2024" },
+    { "scene": 2, "value": "4", "from": "a quarter", "derivation": "a quarter（4分の1）を「約4人に1人」と表示", "source": "PMID 41333077", "quote": "About a quarter of the world’s population is infected with Mtb." },
+    { "scene": 2, "value": "1", "from": "a quarter", "derivation": "a quarter（4分の1）を「約4人に1人」と表示", "source": "PMID 41333077", "quote": "About a quarter of the world’s population is infected with Mtb." },
+    { "scene": 3, "value": "12", "source": "PMID 33951360", "quote": "The primary efficacy outcome was survival free of tuberculosis at 12 months." },
+    { "scene": 3, "value": "14.6", "source": "PMID 33951360", "quote": "Rifapentine with moxifloxacin was noninferior to the control in the microbiologically eligible population (15.5% vs. 14.6% had an unfavorable outcome" },
+    { "scene": 3, "value": "15.5", "source": "PMID 33951360", "quote": "Rifapentine with moxifloxacin was noninferior to the control in the microbiologically eligible population (15.5% vs. 14.6% had an unfavorable outcome" },
+    { "scene": 3, "value": "6", "source": "PMID 33951360", "quote": "we compared two 4-month rifapentine-based regimens with a standard 6-month regimen consisting of rifampin, isoniazid, pyrazinamide, and ethambutol (control)" },
+    { "scene": 3, "value": "4", "source": "PMID 33951360", "quote": "we compared two 4-month rifapentine-based regimens with a standard 6-month regimen consisting of rifampin, isoniazid, pyrazinamide, and ethambutol (control)" },
+    { "scene": 3, "value": "13", "source": "PMID 33951360", "quote": "involving persons with newly diagnosed pulmonary tuberculosis from 13 countries" },
+    { "scene": 3, "value": "31", "source": "PMID 33951360", "quote": "Study 31/A5349 ClinicalTrials.gov number, NCT02410772." }
+  ],
+  "japan": [
+    {
+      "treatment": "6か月の標準治療（イソニアジド・リファンピシン・ピラジナミド・エタンブトール）",
+      "status": "approved",
+      "evidence": "PMDA 電子添文で4剤とも「肺結核及びその他の結核症」の効能を確認：イスコチン錠100mg https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530258_6222001F3037_3_03 、ピラマイド原末 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530258_6223001X1037_2_02 、リファジンカプセル150mg https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/430574_6164001M1216_1_18 、エブトール125mg錠／250mg錠 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/200022_6225001F1036_1_19 （本文は sources/PMDA-isoniazid.txt・PMDA-pyrazinamide.txt・PMDA-rifampicin.txt・PMDA-ethambutol.txt）"
+    },
+    {
+      "treatment": "4か月の治療（リファペンチン＋モキシフロキサシン＋イソニアジド＋ピラジナミド、Study 31）",
+      "status": "not-approved",
+      "scene": 3,
+      "note": "※この4か月治療は日本では承認されていません",
+      "evidence": "厚労省 未承認薬・適応外薬検討会議資料（企業見解 IV-203 モキシフロキサシン）に、結核診療ガイドラインの引用として「これらの薬剤で RPT とプレトマニドは本邦未承認薬であり、MFLX は結核に対する保険適応が今のところ認められていない」 https://www.mhlw.go.jp/content/11120000/001509462.pdf （sources/MHLW-moxifloxacin-tb-view.txt）。2026-11-30 に PMDA 医療用医薬品添付文書検索で「リファペンチン」を検索し、該当製品なし。モキシフロキサシン（アベロックス錠400mg）は2026年8月の改訂で効能に「多剤耐性肺結核」が加わったが、薬剤感受性の結核の4か月治療の効能はない（ https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/630004_6241016F1028_1_23 、sources/PMDA-avelox.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "結核は過去の病気？世界で年1080万人が発症【30秒でわかるエビデンス】",
+    "summary": "WHO 世界結核報告書2024をまとめた論文によると、2023年に世界で約1080万人が結核を発症し、約125万人が亡くなりました。世界の人口の約4分の1が結核菌に感染していると推計されています。13か国の試験（Study 31）では、リファペンチンとモキシフロキサシンを使う4か月治療が、6か月の標準治療に劣らないと判定されました（この4か月治療は日本では承認されていません）。咳や微熱が長引くときは医療機関に相談しましょう。",
+    "tags": ["結核", "感染症", "WHO", "結核の治療", "呼吸器"],
+    "hashtags": ["#結核", "#感染症"]
+  }
+}

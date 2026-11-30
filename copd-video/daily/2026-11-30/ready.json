@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-30",
+  "topicId": "tb-basics",
+  "edition": "world",
+  "number": 18,
+  "checks": [
+    "topic tb-basics",
+    "13 claims verified against 8 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.7 LUFS peak -2.9",
+    "metadata.json"
+  ],
+  "createdAt": "2026-11-30T13:47:59.203Z"
+}
