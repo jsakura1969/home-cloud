@@ -260,8 +260,11 @@
     {
       "id": "ipf-basics",
       "title": "特発性肺線維症（IPF）とは",
-      "status": "todo",
-      "hint": "IPF の疫学・予後のレビュー 【日本：治療の紹介なし】疫学・予後のみ（治療に触れる場合は ipf-antifibrotic と同じ国内承認薬に限る）"
+      "status": "done",
+      "hint": "IPF の疫学・予後のレビュー 【日本：治療の紹介なし】疫学・予後のみ（治療に触れる場合は ipf-antifibrotic と同じ国内承認薬に限る）",
+      "date": "2026-12-01",
+      "number": 19,
+      "video": "daily/2026-12-01/short.mp4"
     },
     {
       "id": "ipf-antifibrotic",

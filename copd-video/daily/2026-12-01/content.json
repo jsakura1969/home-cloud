@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-01",
+  "topicId": "ipf-basics",
+  "theme": "特発性肺線維症（IPF）とは",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "肺の病気と治療",
+      "title": "肺が<br>硬くなる病気",
+      "sub": "特発性肺線維症（IPF）を<br>知っていますか？"
+    },
+    {
+      "type": "stat",
+      "label": "IPFの患者（人口10万人あたり・世界）",
+      "count": 17.7,
+      "unit": "人",
+      "sub": "新たな発症は年5.8人（10万人あたり）",
+      "note": "26研究のメタ解析。地域や研究で差が大きい",
+      "src": "Golchin N, et al. BMC Pulm Med 2025｜PMID 40775309"
+    },
+    {
+      "type": "compare",
+      "label": "IPFと診断された人の生存率（%）",
+      "bars": [
+        {
+          "name": "3年後",
+          "value": 61.8,
+          "tone": "muted"
+        },
+        {
+          "name": "5年後",
+          "value": 45.6,
+          "tone": "accent"
+        }
+      ],
+      "caption": "5年後の生存率は<b>45.6%</b>",
+      "note": "20か国・62研究のメタ解析",
+      "src": "Zheng Q, et al. ERJ Open Res 2022｜PMID 35295232"
+    },
+    {
+      "type": "duo",
+      "label": "症状が出てから診断まで",
+      "cards": [
+        {
+          "name": "診断まで",
+          "value": "6〜25か月",
+          "sub": "研究ごとの中央値"
+        },
+        {
+          "name": "1年以上",
+          "value": "30〜77%",
+          "sub": "かかった人の割合",
+          "tone": "muted"
+        },
+        {
+          "name": "誤診",
+          "value": "21〜87%",
+          "sub": "別の病気とされた割合",
+          "tone": "muted"
+        }
+      ],
+      "note": "IPFを含む線維化する間質性肺疾患の<br>34研究の系統的レビュー",
+      "src": "Deng Z, et al. BMJ Open Respir Res 2026｜PMID 42760140"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "IPFは",
+        "まれだが",
+        "重い病気"
+      ],
+      "take": "息切れやせきが長引くときは<br>医療機関に相談を",
+      "src": "Golchin 2025｜PMID 40775309 ／ Zheng 2022｜PMID 35295232 ／ Deng 2026｜PMID 42760140"
+    }
+  ],
+  "narration": [
+    "肺が硬くなる、特発性肺線維症を知っていますか？",
+    "患者は世界で、人口十万人あたり約十七点七人と推計されます。",
+    "診断から五年後の生存率は、四十五点六パーセントでした。",
+    "症状から診断まで、一年以上かかる人も多いと報告されています。",
+    "息切れやせきが長引くときは、医療機関に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "10",
+      "from": "100,000",
+      "derivation": "per 100,000 を「人口10万人あたり」と表示",
+      "source": "PMID 40775309",
+      "quote": "Pooled prevalence (per 100,000) was 17.7 (14.0, 21.5; 20 studies) globally"
+    },
+    {
+      "scene": 1,
+      "value": "17.7",
+      "source": "PMID 40775309",
+      "quote": "Pooled prevalence (per 100,000) was 17.7 (14.0, 21.5; 20 studies) globally"
+    },
+    {
+      "scene": 1,
+      "value": "5.8",
+      "source": "PMID 40775309",
+      "quote": "Pooled global incidence per 100,000 (95% confidence interval) was 5.8 (4.8, 6.8; 23 studies)."
+    },
+    {
+      "scene": 1,
+      "value": "26",
+      "source": "PMID 40775309",
+      "quote": "26 studies were included in the meta-analysis"
+    },
+    {
+      "scene": 2,
+      "value": "3",
+      "source": "PMID 35295232",
+      "quote": "The overall 3-year and 5-year cumulative survival rates (CSRs) were 61.8% (95% CI 58.7-64.9; I^2^=97.1%) and 45.6%"
+    },
+    {
+      "scene": 2,
+      "value": "5",
+      "source": "PMID 35295232",
+      "quote": "The overall 3-year and 5-year cumulative survival rates (CSRs) were 61.8% (95% CI 58.7-64.9; I^2^=97.1%) and 45.6%"
+    },
+    {
+      "scene": 2,
+      "value": "61.8",
+      "source": "PMID 35295232",
+      "quote": "The overall 3-year and 5-year cumulative survival rates (CSRs) were 61.8% (95% CI 58.7-64.9; I^2^=97.1%) and 45.6%"
+    },
+    {
+      "scene": 2,
+      "value": "45.6",
+      "source": "PMID 35295232",
+      "quote": "The overall 3-year and 5-year cumulative survival rates (CSRs) were 61.8% (95% CI 58.7-64.9; I^2^=97.1%) and 45.6%"
+    },
+    {
+      "scene": 2,
+      "value": "20",
+      "source": "PMID 35295232",
+      "quote": "62 studies (covering 63 307 patients from 20 countries) reported survival data for IPF"
+    },
+    {
+      "scene": 2,
+      "value": "62",
+      "source": "PMID 35295232",
+      "quote": "62 studies (covering 63 307 patients from 20 countries) reported survival data for IPF"
+    },
+    {
+      "scene": 3,
+      "value": "6",
+      "from": "6.0",
+      "derivation": "中央値 6.0〜25.2 か月を「6〜25か月」と表示",
+      "source": "PMID 42760140",
+      "quote": "Median time from symptom onset to diagnosis ranged between 6.0 and 25.2 months"
+    },
+    {
+      "scene": 3,
+      "value": "25",
+      "from": "25.2",
+      "derivation": "中央値 6.0〜25.2 か月を「6〜25か月」と表示",
+      "source": "PMID 42760140",
+      "quote": "Median time from symptom onset to diagnosis ranged between 6.0 and 25.2 months"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "from": "12.0",
+      "derivation": "delays >12.0 months を「1年以上」と表示",
+      "source": "PMID 42760140",
+      "quote": "Between 30% and 77% of patients experienced delays >12.0 months."
+    },
+    {
+      "scene": 3,
+      "value": "30",
+      "source": "PMID 42760140",
+      "quote": "Between 30% and 77% of patients experienced delays >12.0 months."
+    },
+    {
+      "scene": 3,
+      "value": "77",
+      "source": "PMID 42760140",
+      "quote": "Between 30% and 77% of patients experienced delays >12.0 months."
+    },
+    {
+      "scene": 3,
+      "value": "21",
+      "source": "PMID 42760140",
+      "quote": "Across included studies, between 21% and 87% of patients were misdiagnosed"
+    },
+    {
+      "scene": 3,
+      "value": "87",
+      "source": "PMID 42760140",
+      "quote": "Across included studies, between 21% and 87% of patients were misdiagnosed"
+    },
+    {
+      "scene": 3,
+      "value": "34",
+      "source": "PMID 42760140",
+      "quote": "34 studies representing 36 621 patients from 41 countries met the inclusion criteria."
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "なし（治療・薬・機器は紹介しない。IPF の疫学・予後のみ）",
+      "status": "not-applicable",
+      "evidence": "動画に治療・薬・ワクチン・機器は登場しない。まとめの「医療機関に相談を」は一般的な受診の勧め"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "特発性肺線維症（IPF）とは？5年生存率は45.6%【30秒でわかるエビデンス】",
+    "summary": "特発性肺線維症（IPF）は肺が硬くなる病気です。26研究のメタ解析では、患者は人口10万人あたり17.7人、新たな発症は年5.8人と推計されました（地域差が大きい）。20か国・62研究のメタ解析では、診断後の3年生存率は61.8%、5年生存率は45.6%でした。症状から診断までの期間は研究ごとの中央値で6〜25か月で、1年以上かかった人は研究により30〜77%、別の病気と誤診された人は21〜87%でした（IPFを含む線維化する間質性肺疾患の系統的レビュー）。息切れやせきが長引くときは医療機関に相談しましょう。",
+    "tags": [
+      "特発性肺線維症",
+      "IPF",
+      "間質性肺炎",
+      "肺線維症",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#特発性肺線維症",
+      "#間質性肺炎"
+    ]
+  }
+}

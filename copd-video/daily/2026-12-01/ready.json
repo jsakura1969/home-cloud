@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01",
+  "topicId": "ipf-basics",
+  "edition": "world",
+  "number": 19,
+  "checks": [
+    "topic ipf-basics",
+    "18 claims verified against 3 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.4 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-01T13:45:01.246Z"
+}
