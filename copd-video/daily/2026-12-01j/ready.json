@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-01j",
+  "topicId": "ipf-basics",
+  "edition": "japan",
+  "number": 19,
+  "checks": [
+    "topic ipf-basics（日本版）",
+    "日本のデータ 13 件",
+    "13 claims verified against 4 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.3 LUFS peak -1.1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-01T13:50:12.680Z"
+}
