@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "topicId": "ipf-antifibrotic",
+  "edition": "world",
+  "number": 20,
+  "checks": [
+    "topic ipf-antifibrotic",
+    "14 claims verified against 5 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.3 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-02T13:45:51.449Z"
+}

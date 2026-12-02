@@ -1,0 +1,41 @@
+URL: https://www.pmda.go.jp/files/000214531.pdf
+Title: PMDA Review Report (English version): Ofev Capsules 100 mg/150 mg (Nintedanib Ethanesulfonate) 2015
+Retrieved: 2026-12-02（pdftotext -layout で抽出・該当部分）
+
+                                            Report on the Deliberation Results
+
+
+                                                                                                               June 3, 2015
+                                Evaluation and Licensing Division, Pharmaceutical and Food Safety Bureau
+                                                                   Ministry of Health, Labour and Welfare
+
+
+[Brand name]                           Ofev Capsules 100 mg, Ofev Capsules 150 mg
+[Non-proprietary name]                 Nintedanib Ethanesulfonate (JAN*)
+[Applicant]                            Nippon Boehringer Ingelheim Co., Ltd.
+[Date of application]                  October 14, 2014
+
+[Results of review]
+In the meeting held on May 28, 2015, the Second Committee on New Drugs concluded that the product
+may be approved and that this result should be presented to the Pharmaceutical Affairs Department of
+the Pharmaceutical Affairs and Food Sanitation Council.
+
+The re-examination period is 10 years, the drug substance and the drug product are both classified as
+powerful drugs, and the product is not classified as a biological product or a specified biological product.
+...
+gastrointestinal perforation, and myocardial infarction, the safety and efficacy of the product should be
+further investigated through post-marketing surveillance that involves all patients treated with the
+product until data of a specified number of the patients are gathered, so that sufficient information can
+be accumulated as early as possible.
+
+As a result of its regulatory review, PMDA has concluded that the product may be approved for the
+indication and the dosage and administration as shown below, with the following conditions.
+
+[Indication]                    Idiopathic pulmonary fibrosis
+
+[Dosage and administration]     The usual adult dosage is 150 mg of nintedanib administered orally
+                                twice daily, after breakfast and evening meal. The dose may be reduced
+                                to 100 mg of nintedanib twice daily according to the patient’s condition.
+
+[Conditions for approval]       The applicant is required to:
+                                1. Develop a risk management plan and ensure that the plan is

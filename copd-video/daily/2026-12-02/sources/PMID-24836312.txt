@@ -1,0 +1,16 @@
+PMID: 24836312
+Title: A phase 3 trial of pirfenidone in patients with idiopathic pulmonary fibrosis.
+Authors: King TE Jr, Bradford WZ, Castro-Bernardini S, Fagan EA, Glaspole I, Glassberg MK, Gorina E, Hopkins PM, Kardatzke D, Lancaster L, Lederer DJ, Nathan SD, Pereira CA, Sahn SA, Sussman R, Swigris JJ, Noble PW; ASCEND Study Group
+Journal: N Engl J Med (2014 May)
+Citation: 370(22):2083-92
+DOI: 10.1056/NEJMoa1402582
+Retrieved: 2026-12-02 via PubMed MCP (get_article_metadata)
+
+Abstract:
+BACKGROUND: In two of three phase 3 trials, pirfenidone, an oral antifibrotic therapy, reduced disease progression, as measured by the decline in forced vital capacity (FVC) or vital capacity, in patients with idiopathic pulmonary fibrosis; in the third trial, this end point was not achieved. We sought to confirm the beneficial effect of pirfenidone on disease progression in such patients.
+
+METHODS: In this phase 3 study, we randomly assigned 555 patients with idiopathic pulmonary fibrosis to receive either oral pirfenidone (2403 mg per day) or placebo for 52 weeks. The primary end point was the change in FVC or death at week 52. Secondary end points were the 6-minute walk distance, progression-free survival, dyspnea, and death from any cause or from idiopathic pulmonary fibrosis.
+
+RESULTS: In the pirfenidone group, as compared with the placebo group, there was a relative reduction of 47.9% in the proportion of patients who had an absolute decline of 10 percentage points or more in the percentage of the predicted FVC or who died; there was also a relative increase of 132.5% in the proportion of patients with no decline in FVC (P<0.001). Pirfenidone reduced the decline in the 6-minute walk distance (P=0.04) and improved progression-free survival (P<0.001). There was no significant between-group difference in dyspnea scores (P=0.16) or in rates of death from any cause (P=0.10) or from idiopathic pulmonary fibrosis (P=0.23). However, in a prespecified pooled analysis incorporating results from two previous phase 3 trials, the between-group difference favoring pirfenidone was significant for death from any cause (P=0.01) and from idiopathic pulmonary fibrosis (P=0.006). Gastrointestinal and skin-related adverse events were more common in the pirfenidone group than in the placebo group but rarely led to treatment discontinuation.
+
+CONCLUSIONS: Pirfenidone, as compared with placebo, reduced disease progression, as reflected by lung function, exercise tolerance, and progression-free survival, in patients with idiopathic pulmonary fibrosis. Treatment was associated with an acceptable side-effect profile and fewer deaths. (Funded by InterMune; ASCEND ClinicalTrials.gov number, NCT01366209.).

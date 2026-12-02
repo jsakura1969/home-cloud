@@ -275,8 +275,11 @@
     {
       "id": "ipf-antifibrotic",
       "title": "IPFの抗線維化薬",
-      "status": "todo",
-      "hint": "INPULSIS（ニンテダニブ）・ASCEND/CAPACITY（ピルフェニドン）の FVC 低下抑制 【日本：承認済み】ピルフェニドン（ピレスパ）は2008年10月に IPF で世界初承認（https://www.pmda.go.jp/drugs_reexam/2019/P20191218001/34001800_22000AMX02373_A100_1.pdf ）、ニンテダニブ（オフェブ）も IPF で承認済み"
+      "status": "done",
+      "hint": "INPULSIS（ニンテダニブ）・ASCEND/CAPACITY（ピルフェニドン）の FVC 低下抑制 【日本：承認済み】ピルフェニドン（ピレスパ）は2008年10月に IPF で世界初承認（https://www.pmda.go.jp/drugs_reexam/2019/P20191218001/34001800_22000AMX02373_A100_1.pdf ）、ニンテダニブ（オフェブ）も IPF で承認済み",
+      "date": "2026-12-02",
+      "number": 20,
+      "video": "daily/2026-12-02/short.mp4"
     },
     {
       "id": "ppf",
