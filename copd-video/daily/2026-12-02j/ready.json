@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02j",
+  "topicId": "ipf-antifibrotic",
+  "edition": "japan",
+  "number": 20,
+  "checks": [
+    "topic ipf-antifibrotic（日本版）",
+    "日本のデータ 14 件",
+    "14 claims verified against 4 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.3 LUFS peak -1.1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-02T13:50:54.379Z"
+}

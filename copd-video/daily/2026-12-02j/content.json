@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-02j",
+  "edition": "japan",
+  "topicId": "ipf-antifibrotic",
+  "theme": "日本のIPF抗線維化薬",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "肺の病気と治療",
+      "title": "日本の<br>抗線維化薬",
+      "sub": "特発性肺線維症（IPF）の<br>ピルフェニドンとニンテダニブ"
+    },
+    {
+      "type": "compare",
+      "label": "肺活量（VC）の52週での低下（L）",
+      "bars": [
+        {
+          "name": "プラセボ",
+          "value": 0.16,
+          "tone": "muted"
+        },
+        {
+          "name": "ピルフェニドン",
+          "value": 0.09,
+          "tone": "accent"
+        }
+      ],
+      "caption": "低下が<b>小さかった</b>（主要評価項目）",
+      "note": "日本人275人の比較試験。<br>主要評価項目は盲検解除前に変更",
+      "illustration": "pill",
+      "src": "Taniguchi H, et al. Eur Respir J 2010｜PMID 19996196"
+    },
+    {
+      "type": "compare",
+      "label": "日本人のFVCの1年あたり低下（mL）",
+      "bars": [
+        {
+          "name": "プラセボ",
+          "value": 267.7,
+          "tone": "muted"
+        },
+        {
+          "name": "ニンテダニブ",
+          "value": 135.9,
+          "tone": "accent"
+        }
+      ],
+      "caption": "低下の差は<b>131.9mL</b>",
+      "note": "INPULSIS試験の日本人の<br>サブグループ解析（事前に規定）",
+      "illustration": "pill",
+      "src": "Azuma A, et al. Respirology 2017｜PMID 27997064"
+    },
+    {
+      "type": "duo",
+      "label": "ピルフェニドンの全例調査（日本）",
+      "cards": [
+        {
+          "name": "副作用あり",
+          "value": "66.7%",
+          "sub": "915人／1,371人"
+        },
+        {
+          "name": "食欲減退",
+          "value": "29.1%",
+          "sub": "最も多い副作用",
+          "tone": "muted"
+        },
+        {
+          "name": "光線過敏",
+          "value": "15.0%",
+          "sub": "日光で皮膚に症状",
+          "tone": "muted"
+        }
+      ],
+      "note": "669施設の特定使用成績調査",
+      "src": "PMDA ピレスパ錠 再審査報告書 2019"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "日本人の試験で",
+        "肺機能の低下が",
+        "小さかった"
+      ],
+      "take": "副作用も含めて<br>治療は主治医とよく相談を",
+      "src": "Taniguchi 2010｜PMID 19996196 ／ Azuma 2017｜PMID 27997064 ／ PMDA 再審査報告書（ピレスパ錠）"
+    }
+  ],
+  "narration": [
+    "ニホンで使われる、抗線維化薬を知っていますか？",
+    "ニホン人の試験で、ピルフェニドンは肺活量の低下が小さくなりました。",
+    "ニンテダニブも、ニホン人の解析で低下が小さいと報告されています。",
+    "全例調査では、食欲減退や光線過敏が多く報告されました。",
+    "副作用も含めて、治療は主治医とよく相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "52",
+      "source": "PMID 19996196",
+      "quote": "Prior to unblinding, the primary end-point was revised; the change in vital capacity (VC) was assessed at week 52."
+    },
+    {
+      "scene": 1,
+      "value": "0.16",
+      "source": "PMID 19996196",
+      "quote": "Significant differences were observed in VC decline (primary end-point) between the placebo group (-0.16 L) and the high-dose group (-0.09 L) (p = 0.0416)"
+    },
+    {
+      "scene": 1,
+      "value": "0.09",
+      "source": "PMID 19996196",
+      "quote": "Significant differences were observed in VC decline (primary end-point) between the placebo group (-0.16 L) and the high-dose group (-0.09 L) (p = 0.0416)"
+    },
+    {
+      "scene": 1,
+      "value": "275",
+      "source": "PMID 19996196",
+      "quote": "Of 275 patients randomised (high-dose, 1,800 mg x day(-1); low-dose, 1,200 mg x day(-1); or placebo groups in the ratio 2:1:2)"
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "from": "mL/year",
+      "derivation": "mL/year を「1年あたり（mL）」と表示",
+      "source": "PMID 27997064",
+      "quote": "the adjusted annual rate of decline in FVC was -135.9 mL/year in the nintedanib group and -267.7 mL/year in the placebo group"
+    },
+    {
+      "scene": 2,
+      "value": "267.7",
+      "source": "PMID 27997064",
+      "quote": "the adjusted annual rate of decline in FVC was -135.9 mL/year in the nintedanib group and -267.7 mL/year in the placebo group"
+    },
+    {
+      "scene": 2,
+      "value": "135.9",
+      "source": "PMID 27997064",
+      "quote": "the adjusted annual rate of decline in FVC was -135.9 mL/year in the nintedanib group and -267.7 mL/year in the placebo group"
+    },
+    {
+      "scene": 2,
+      "value": "131.9",
+      "source": "PMID 27997064",
+      "quote": "(difference (95% CI): 131.9 (50.7, 213.1) mL/year)"
+    },
+    {
+      "scene": 3,
+      "value": "66.7",
+      "source": "PMDA-pirespa-reexam",
+      "quote": "副作用発現割合は 66.7%（915/1,371 例）"
+    },
+    {
+      "scene": 3,
+      "value": "915",
+      "source": "PMDA-pirespa-reexam",
+      "quote": "副作用発現割合は 66.7%（915/1,371 例）"
+    },
+    {
+      "scene": 3,
+      "value": "1,371",
+      "source": "PMDA-pirespa-reexam",
+      "quote": "副作用発現割合は 66.7%（915/1,371 例）"
+    },
+    {
+      "scene": 3,
+      "value": "29.1",
+      "source": "PMDA-pirespa-reexam",
+      "quote": "食欲減退                         399             ( 29.1 )"
+    },
+    {
+      "scene": 3,
+      "value": "15.0",
+      "source": "PMDA-pirespa-reexam",
+      "quote": "光線過敏性反応                      206             ( 15.0 )"
+    },
+    {
+      "scene": 3,
+      "value": "669",
+      "source": "PMDA-pirespa-reexam",
+      "quote": "実施期間 平成 20 年 11 月～平成 23 年 10 月 目標症例数 1,000 例 本剤投与開始日から 1 年間。1 年以上投与されている症例は、更に 1 年間追跡調 観察期間 査を行う。 実施施設数 669 施設"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 19996196",
+      "reason": "日本人のIPF患者275人を対象にした多施設二重盲検ランダム化第3相試験（Pirfenidone Clinical Study Group in Japan）"
+    },
+    {
+      "source": "PMID 27997064",
+      "reason": "INPULSIS試験の日本人患者（事前規定のサブグループ解析）"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "ピルフェニドン（ピレスパ）",
+      "status": "approved",
+      "evidence": "PMDA 再審査報告書（令和元年11月8日）：ピレスパ錠200mg、承認の効能・効果「特発性肺線維症」、承認年月日 平成20年10月16日、用法・用量は1日最大1800mg（日本の第3相試験の高用量群と同じ） https://www.pmda.go.jp/drugs_reexam/2019/P20191218001/34001800_22000AMX02373_A100_1.pdf （sources/PMDA-pirespa-reexam.txt）"
+    },
+    {
+      "treatment": "ニンテダニブ（オフェブ）",
+      "status": "approved",
+      "evidence": "PMDA 審査報告書（英語版、2015年）で効能・効果「特発性肺線維症（Idiopathic pulmonary fibrosis）」として承認可と結論 https://www.pmda.go.jp/files/000214531.pdf （sources/PMDA-ofev.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本のIPF抗線維化薬、日本人での効果は？【30秒でわかるエビデンス】",
+    "summary": "日本で承認されている特発性肺線維症（IPF）の抗線維化薬を、日本人のデータで紹介します。日本人275人の試験では、ピルフェニドン（高用量群）で52週の肺活量の低下が0.09L（プラセボ0.16L）でした（主要評価項目は盲検解除前に変更）。INPULSIS試験の日本人のサブグループ解析では、ニンテダニブでFVCの1年あたりの低下が135.9mL（プラセボ267.7mL）でした。ピレスパの全例調査（1,371人）では副作用が66.7%に見られ、食欲減退29.1%、光線過敏性反応15.0%でした。治療は主治医とよく相談しましょう。",
+    "tags": [
+      "特発性肺線維症",
+      "IPF",
+      "抗線維化薬",
+      "ピルフェニドン",
+      "ニンテダニブ",
+      "日本"
+    ],
+    "hashtags": [
+      "#特発性肺線維症",
+      "#抗線維化薬"
+    ]
+  }
+}
