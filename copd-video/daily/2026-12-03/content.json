@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-03",
+  "topicId": "ppf",
+  "theme": "IPF以外でも進む肺線維症",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "肺の病気と治療",
+      "title": "IPF以外も<br>進む線維化",
+      "sub": "進行性線維化を伴う<br>間質性肺疾患とは？"
+    },
+    {
+      "type": "duo",
+      "label": "INBUILD試験の参加者の病気（663人）",
+      "cards": [
+        { "name": "過敏性肺炎", "value": "26%", "sub": "慢性・173人" },
+        { "name": "自己免疫疾患に伴うもの", "value": "26%", "sub": "170人", "tone": "muted" },
+        { "name": "特発性NSIP", "value": "19%", "sub": "125人", "tone": "muted" }
+      ],
+      "note": "IPF以外で、治療しても<br>線維化が進んだ人が対象",
+      "src": "Wells AU, et al. Lancet Respir Med 2020｜PMID 32145830"
+    },
+    {
+      "type": "compare",
+      "label": "肺活量（FVC）の1年あたりの低下（mL）",
+      "bars": [
+        { "name": "プラセボ", "value": 187.8, "tone": "muted" },
+        { "name": "ニンテダニブ", "value": 80.8, "tone": "accent" }
+      ],
+      "caption": "低下の差は<b>107.0mL</b>（主要評価項目）",
+      "note": "INBUILD試験（52週）",
+      "illustration": "pill",
+      "src": "Flaherty KR, et al. N Engl J Med 2019｜PMID 31566307"
+    },
+    {
+      "type": "duo",
+      "label": "下痢が出た人（INBUILD試験）",
+      "cards": [
+        { "name": "ニンテダニブ", "value": "66.9%", "sub": "最も多い有害事象" },
+        { "name": "プラセボ", "value": "23.9%", "sub": "比較の偽薬", "tone": "muted" }
+      ],
+      "note": "肝機能検査の異常も<br>ニンテダニブで多かった",
+      "src": "Flaherty KR, et al. N Engl J Med 2019｜PMID 31566307"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["IPF以外でも", "肺機能の低下を", "遅らせた"],
+      "take": "ニンテダニブは日本で承認済み<br>治療は主治医とよく相談を",
+      "src": "Flaherty 2019｜PMID 31566307 ／ Wells 2020｜PMID 32145830"
+    }
+  ],
+  "narration": [
+    "アイピーエフ以外でも、肺の線維化が進む病気があります。",
+    "試験には、過敏性肺炎や自己免疫の病気の人が参加しました。",
+    "ニンテダニブでは、肺活量の一年の低下が小さくなりました。",
+    "一方で、下痢が六十六点九パーセントの人に出ました。",
+    "肺機能の低下を遅らせた薬です。治療は主治医とよく相談しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "663", "source": "PMID 32145830", "quote": "Of 663 participants who received at least one dose of nintedanib or placebo, 173 (26%) had chronic hypersensitivity pneumonitis, 170 (26%) an autoimmune ILD, 125 (19%) idiopathic non-specific interstitial pneumonia" },
+    { "scene": 1, "value": "26", "source": "PMID 32145830", "quote": "173 (26%) had chronic hypersensitivity pneumonitis, 170 (26%) an autoimmune ILD" },
+    { "scene": 1, "value": "173", "source": "PMID 32145830", "quote": "173 (26%) had chronic hypersensitivity pneumonitis" },
+    { "scene": 1, "value": "170", "source": "PMID 32145830", "quote": "170 (26%) an autoimmune ILD" },
+    { "scene": 1, "value": "19", "source": "PMID 32145830", "quote": "125 (19%) idiopathic non-specific interstitial pneumonia" },
+    { "scene": 1, "value": "125", "source": "PMID 32145830", "quote": "125 (19%) idiopathic non-specific interstitial pneumonia" },
+    { "scene": 2, "value": "1", "from": "per year", "derivation": "ml per year を「1年あたり（mL）」と表示", "source": "PMID 31566307", "quote": "the adjusted rate of decline in the FVC was -80.8 ml per year with nintedanib and -187.8 ml per year with placebo" },
+    { "scene": 2, "value": "187.8", "source": "PMID 31566307", "quote": "the adjusted rate of decline in the FVC was -80.8 ml per year with nintedanib and -187.8 ml per year with placebo, for a between-group difference of 107.0 ml per year (95% confidence interval [CI], 65.4 to 148.5; P<0.001)" },
+    { "scene": 2, "value": "80.8", "source": "PMID 31566307", "quote": "the adjusted rate of decline in the FVC was -80.8 ml per year with nintedanib and -187.8 ml per year with placebo, for a between-group difference of 107.0 ml per year (95% confidence interval [CI], 65.4 to 148.5; P<0.001)" },
+    { "scene": 2, "value": "107.0", "source": "PMID 31566307", "quote": "the adjusted rate of decline in the FVC was -80.8 ml per year with nintedanib and -187.8 ml per year with placebo, for a between-group difference of 107.0 ml per year (95% confidence interval [CI], 65.4 to 148.5; P<0.001)" },
+    { "scene": 2, "value": "52", "source": "PMID 31566307", "quote": "The primary end point was the annual rate of decline in the FVC, as assessed over a 52-week period." },
+    { "scene": 3, "value": "66.9", "source": "PMID 31566307", "quote": "Diarrhea was the most common adverse event, as reported in 66.9% and 23.9% of patients treated with nintedanib and placebo, respectively." },
+    { "scene": 3, "value": "23.9", "source": "PMID 31566307", "quote": "Diarrhea was the most common adverse event, as reported in 66.9% and 23.9% of patients treated with nintedanib and placebo, respectively." }
+  ],
+  "japan": [
+    {
+      "treatment": "ニンテダニブ（オフェブ）",
+      "status": "approved",
+      "evidence": "PMDA 審議結果報告書（令和2年5月22日）・審査報告書（令和2年4月13日）：オフェブカプセル100mg/150mg の効能又は効果に「進行性線維化を伴う間質性肺疾患」を追加する一部変更承認申請を承認して差し支えないと結論（特発性肺線維症・全身性強皮症に伴う間質性肺疾患は既承認） https://www.pmda.go.jp/drugs/2020/P20200601001/530353000_22700AMX00693_A100_1.pdf （sources/PMDA-ofev-pfild.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "IPF以外でも進む肺線維症、薬は効く？【30秒でわかるエビデンス】",
+    "summary": "特発性肺線維症（IPF）以外でも、治療しても線維化が進む間質性肺疾患があります。INBUILD試験（663人）には、慢性過敏性肺炎26%、自己免疫疾患に伴う間質性肺疾患26%、特発性NSIP19%などの人が参加しました。ニンテダニブでは肺活量（FVC）の1年あたりの低下が80.8mL（プラセボ187.8mL）でした（主要評価項目）。下痢は66.9%（プラセボ23.9%）に見られました。ニンテダニブは日本で「進行性線維化を伴う間質性肺疾患」の治療薬として承認されています。治療は主治医とよく相談しましょう。",
+    "tags": ["進行性線維化を伴う間質性肺疾患", "肺線維症", "間質性肺炎", "ニンテダニブ", "INBUILD", "呼吸器"],
+    "hashtags": ["#肺線維症", "#間質性肺炎"]
+  }
+}

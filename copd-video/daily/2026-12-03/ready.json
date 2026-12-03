@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-03",
+  "topicId": "ppf",
+  "edition": "world",
+  "number": 21,
+  "checks": [
+    "topic ppf",
+    "13 claims verified against 3 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.5 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-03T13:44:00.739Z"
+}
