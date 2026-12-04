@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-04",
+  "topicId": "osa-burden",
+  "theme": "睡眠時無呼吸はどれくらい多い？",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "睡眠と呼吸",
+      "title": "睡眠時<br>無呼吸症候群",
+      "sub": "眠っている間に<br>呼吸が止まる病気は多い？"
+    },
+    {
+      "type": "stat",
+      "label": "世界の閉塞性睡眠時無呼吸（推計）",
+      "prefix": "約",
+      "count": 9.4,
+      "unit": "億人",
+      "sub": "30〜69歳の大人・軽症以上",
+      "note": "16か国・17研究のデータから推計",
+      "src": "Benjafield AV, et al. Lancet Respir Med 2019｜PMID 31300334"
+    },
+    {
+      "type": "compare",
+      "label": "30〜69歳の推計患者数（億人）",
+      "bars": [
+        {
+          "name": "軽症以上",
+          "value": 9.36,
+          "tone": "muted"
+        },
+        {
+          "name": "中等症以上",
+          "value": 4.25,
+          "tone": "accent"
+        }
+      ],
+      "caption": "中等症以上は<b>約4.3億人</b>",
+      "note": "AHI（1時間あたりの無呼吸・低呼吸）<br>5以上を軽症以上、15以上を中等症以上",
+      "src": "Benjafield AV, et al. Lancet Respir Med 2019｜PMID 31300334"
+    },
+    {
+      "type": "duo",
+      "label": "一般の大人で軽症以上の割合",
+      "cards": [
+        {
+          "name": "一般の大人",
+          "value": "9〜38%",
+          "sub": "研究によって幅がある"
+        },
+        {
+          "name": "一部の高齢男性",
+          "value": "90%",
+          "sub": "最大で。高齢女性は最大78%",
+          "tone": "muted"
+        }
+      ],
+      "note": "年齢・男性・肥満で<br>多くなると報告",
+      "src": "Senaratna CV, et al. Sleep Med Rev 2017｜PMID 27568340"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "世界で約9億人",
+        "年齢・肥満で",
+        "多くなる"
+      ],
+      "take": "いびきや日中の強い眠気は<br>医師に相談を",
+      "src": "Benjafield 2019｜PMID 31300334 ／ Senaratna 2017｜PMID 27568340"
+    }
+  ],
+  "narration": [
+    "睡眠中に呼吸が止まる病気は、どれほど多い？",
+    "世界の三十から六十九歳で、約九億四千万人と推計されました。",
+    "中等症以上に限っても、約四億三千万人です。",
+    "年齢が高い人や男性、肥満の人で多いと報告されています。",
+    "いびきや日中の強い眠気が気になる人は、医師に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "9.4",
+      "from": "936",
+      "derivation": "936 million（9億3600万）→ 約9.4億人",
+      "source": "PMID 31300334",
+      "quote": "we estimated that 936 million (95% CI 903-970) adults aged 30-69 years (men and women) have mild to severe obstructive sleep apnoea"
+    },
+    {
+      "scene": 1,
+      "value": "30",
+      "source": "PMID 31300334",
+      "quote": "936 million (95% CI 903-970) adults aged 30-69 years (men and women) have mild to severe obstructive sleep apnoea"
+    },
+    {
+      "scene": 1,
+      "value": "69",
+      "source": "PMID 31300334",
+      "quote": "936 million (95% CI 903-970) adults aged 30-69 years (men and women) have mild to severe obstructive sleep apnoea"
+    },
+    {
+      "scene": 1,
+      "value": "16",
+      "source": "PMID 31300334",
+      "quote": "Reliable prevalence data for obstructive sleep apnoea were available for 16 countries, from 17 studies."
+    },
+    {
+      "scene": 1,
+      "value": "17",
+      "source": "PMID 31300334",
+      "quote": "Reliable prevalence data for obstructive sleep apnoea were available for 16 countries, from 17 studies."
+    },
+    {
+      "scene": 2,
+      "value": "30",
+      "source": "PMID 31300334",
+      "quote": "425 million (399-450) adults aged 30-69 years have moderate to severe obstructive sleep apnoea globally"
+    },
+    {
+      "scene": 2,
+      "value": "69",
+      "source": "PMID 31300334",
+      "quote": "425 million (399-450) adults aged 30-69 years have moderate to severe obstructive sleep apnoea globally"
+    },
+    {
+      "scene": 2,
+      "value": "9.36",
+      "from": "936",
+      "derivation": "936 million → 9.36億人",
+      "source": "PMID 31300334",
+      "quote": "we estimated that 936 million (95% CI 903-970) adults aged 30-69 years (men and women) have mild to severe obstructive sleep apnoea"
+    },
+    {
+      "scene": 2,
+      "value": "4.25",
+      "from": "425",
+      "derivation": "425 million → 4.25億人",
+      "source": "PMID 31300334",
+      "quote": "425 million (399-450) adults aged 30-69 years have moderate to severe obstructive sleep apnoea globally"
+    },
+    {
+      "scene": 2,
+      "value": "4.3",
+      "from": "425",
+      "derivation": "425 million（4億2500万）→ 約4.3億人",
+      "source": "PMID 31300334",
+      "quote": "425 million (399-450) adults aged 30-69 years have moderate to severe obstructive sleep apnoea globally"
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "from": "per h",
+      "derivation": "events per h を「1時間あたり」と表示",
+      "source": "PMID 31300334",
+      "quote": "AHI threshold values of five or more events per h and 15 or more events per h"
+    },
+    {
+      "scene": 2,
+      "value": "5",
+      "from": "five",
+      "derivation": "five or more events per h → 5以上",
+      "source": "PMID 31300334",
+      "quote": "AHI threshold values of five or more events per h and 15 or more events per h"
+    },
+    {
+      "scene": 2,
+      "value": "15",
+      "source": "PMID 31300334",
+      "quote": "AHI threshold values of five or more events per h and 15 or more events per h"
+    },
+    {
+      "scene": 3,
+      "value": "9",
+      "source": "PMID 27568340",
+      "quote": "At ≥5 events/h apnea-hypopnea index (AHI), the overall population prevalence ranged from 9% to 38% and was higher in men."
+    },
+    {
+      "scene": 3,
+      "value": "38",
+      "source": "PMID 27568340",
+      "quote": "At ≥5 events/h apnea-hypopnea index (AHI), the overall population prevalence ranged from 9% to 38% and was higher in men."
+    },
+    {
+      "scene": 3,
+      "value": "90",
+      "source": "PMID 27568340",
+      "quote": "in some elderly groups, was as high as 90% in men and 78% in women"
+    },
+    {
+      "scene": 3,
+      "value": "78",
+      "source": "PMID 27568340",
+      "quote": "in some elderly groups, was as high as 90% in men and 78% in women"
+    },
+    {
+      "scene": 4,
+      "value": "9",
+      "from": "936",
+      "derivation": "936 million（9億3600万）→「約9億人」",
+      "source": "PMID 31300334",
+      "quote": "we estimated that 936 million (95% CI 903-970) adults aged 30-69 years (men and women) have mild to severe obstructive sleep apnoea"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "なし（治療・薬・機器は紹介しない。疫学のみ）",
+      "status": "not-applicable",
+      "evidence": "動画に治療・薬・ワクチン・機器は登場しない（topics.json の hint「治療の紹介なし・疫学のみ」に従った）。まとめの「医師に相談を」は一般的な受診の勧めで、特定の治療ではない"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "睡眠時無呼吸は世界で約9億人？【30秒でわかるエビデンス】",
+    "summary": "眠っている間に呼吸が止まる閉塞性睡眠時無呼吸。2019年の推計では、世界の30〜69歳の大人のうち約9.4億人（936百万人）が軽症以上、約4.3億人（425百万人）が中等症以上とされました。一般の大人で軽症以上の割合は研究により9〜38%と幅があり、年齢・男性・肥満で多くなると報告されています。いびきや日中の強い眠気が気になる人は医師に相談しましょう。",
+    "tags": [
+      "睡眠時無呼吸症候群",
+      "閉塞性睡眠時無呼吸",
+      "いびき",
+      "眠気",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#睡眠時無呼吸症候群",
+      "#いびき"
+    ]
+  }
+}

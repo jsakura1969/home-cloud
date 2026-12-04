@@ -305,8 +305,11 @@
     {
       "id": "osa-burden",
       "title": "睡眠時無呼吸症候群はどれくらい多い？",
-      "status": "todo",
-      "hint": "Benjafield 2019 の世界推計（約10億人） 【日本：治療の紹介なし】疫学のみ"
+      "status": "done",
+      "hint": "Benjafield 2019 の世界推計（約10億人） 【日本：治療の紹介なし】疫学のみ",
+      "date": "2026-12-04",
+      "number": 22,
+      "video": "daily/2026-12-04/short.mp4"
     },
     {
       "id": "osa-cpap",

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-04",
+  "topicId": "osa-burden",
+  "edition": "world",
+  "number": 22,
+  "checks": [
+    "topic osa-burden",
+    "18 claims verified against 2 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.2 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-04T13:43:29.756Z"
+}
