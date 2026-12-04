@@ -309,7 +309,13 @@
       "hint": "Benjafield 2019 の世界推計（約10億人） 【日本：治療の紹介なし】疫学のみ",
       "date": "2026-12-04",
       "number": 22,
-      "video": "daily/2026-12-04/short.mp4"
+      "video": "daily/2026-12-04/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-12-04j",
+        "number": 22,
+        "video": "daily/2026-12-04j/short.mp4"
+      }
     },
     {
       "id": "osa-cpap",

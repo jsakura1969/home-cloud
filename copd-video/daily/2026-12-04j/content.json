@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-04j",
+  "edition": "japan",
+  "topicId": "osa-burden",
+  "theme": "日本人の睡眠時無呼吸",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "睡眠と呼吸",
+      "title": "日本人の<br>睡眠時無呼吸",
+      "sub": "眠っている間に<br>呼吸が止まる病気は多い？"
+    },
+    {
+      "type": "duo",
+      "label": "ながはま研究の住民7713人",
+      "cards": [
+        { "name": "軽症", "value": "46.9%", "sub": "睡眠時の呼吸の乱れ" },
+        { "name": "中等症", "value": "10.1%", "sub": "睡眠時の呼吸の乱れ", "tone": "muted" },
+        { "name": "重症", "value": "2.0%", "sub": "睡眠時の呼吸の乱れ", "tone": "muted" }
+      ],
+      "note": "睡眠中の酸素の低下を2晩以上測定。<br>男性で多かった",
+      "src": "Matsumoto T, et al. Eur Respir J 2020｜PMID 32409572"
+    },
+    {
+      "type": "compare",
+      "label": "大阪の会社員男性322人（23〜59歳）",
+      "bars": [
+        { "name": "中等症", "value": 15.7, "tone": "accent" },
+        { "name": "重症", "value": 6.6, "tone": "accent2" }
+      ],
+      "caption": "中等症以上は<b>22.3%</b>",
+      "note": "自宅で2晩測定（%）",
+      "src": "Nakayama-Ashida Y, et al. Sleep 2008｜PMID 18363319"
+    },
+    {
+      "type": "stat",
+      "label": "日中の強い眠気もある人（同じ322人）",
+      "count": 17.6,
+      "unit": "%",
+      "sub": "閉塞性睡眠時無呼吸症候群",
+      "note": "呼吸の乱れ（軽症以上）と<br>眠気の点数（10点超）の両方がある人",
+      "src": "Nakayama-Ashida Y, et al. Sleep 2008｜PMID 18363319"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["日本人にも", "珍しくない", "病気"],
+      "take": "いびきや日中の強い眠気は<br>医師に相談を",
+      "src": "Matsumoto 2020｜PMID 32409572 ／ Nakayama-Ashida 2008｜PMID 18363319"
+    }
+  ],
+  "narration": [
+    "ニホン人の、睡眠時無呼吸のデータを見てみましょう。",
+    "住民の調査では、中等症が十点一パーセントでした。",
+    "会社員の男性では、中等症以上が二十二点三パーセントでした。",
+    "日中の強い眠気もある人は、十七点六パーセントでした。",
+    "いびきや日中の強い眠気が気になる人は、医師に相談しましょう。"
+  ],
+  "japanStudies": [
+    { "source": "PMID 32409572", "reason": "日本の地域住民コホート（ながはま研究、京都大学）7713人の横断研究" },
+    { "source": "PMID 18363319", "reason": "大阪の日本人男性会社員322人を自宅で測定した横断研究" }
+  ],
+  "claims": [
+    { "scene": 1, "value": "7713", "source": "PMID 32409572", "quote": "This cross-sectional study evaluated 7713 community participants using nocturnal oximetry ≥2 nights." },
+    { "scene": 1, "value": "46.9", "source": "PMID 32409572", "quote": "The prevalence of SDB was 41.0% (95% CI 39.9-42.1%), 46.9% (45.8-48.0%), 10.1% (9.5-10.8%) and 2.0% (1.7-2.3%) in normal, mild, moderate and severe SDB, respectively" },
+    { "scene": 1, "value": "10.1", "source": "PMID 32409572", "quote": "The prevalence of SDB was 41.0% (95% CI 39.9-42.1%), 46.9% (45.8-48.0%), 10.1% (9.5-10.8%) and 2.0% (1.7-2.3%) in normal, mild, moderate and severe SDB, respectively" },
+    { "scene": 1, "value": "2.0", "source": "PMID 32409572", "quote": "The prevalence of SDB was 41.0% (95% CI 39.9-42.1%), 46.9% (45.8-48.0%), 10.1% (9.5-10.8%) and 2.0% (1.7-2.3%) in normal, mild, moderate and severe SDB, respectively" },
+    { "scene": 1, "value": "2", "source": "PMID 32409572", "quote": "This cross-sectional study evaluated 7713 community participants using nocturnal oximetry ≥2 nights." },
+    { "scene": 2, "value": "322", "source": "PMID 18363319", "quote": "Results from 322 male employees aged 23 to 59 (43.8 +/- 8.4 years) were analyzed." },
+    { "scene": 2, "value": "23", "source": "PMID 18363319", "quote": "Results from 322 male employees aged 23 to 59 (43.8 +/- 8.4 years) were analyzed." },
+    { "scene": 2, "value": "59", "source": "PMID 18363319", "quote": "Results from 322 male employees aged 23 to 59 (43.8 +/- 8.4 years) were analyzed." },
+    { "scene": 2, "value": "15.7", "source": "PMID 18363319", "quote": "Prevalence of mild (5 < or = RDI < 15), moderate (15 < or = RDI < 30) and severe (RDI < or = 30) SDB in this population were 37.4%, 15.7%, and 6.6%, respectively." },
+    { "scene": 2, "value": "6.6", "source": "PMID 18363319", "quote": "Prevalence of mild (5 < or = RDI < 15), moderate (15 < or = RDI < 30) and severe (RDI < or = 30) SDB in this population were 37.4%, 15.7%, and 6.6%, respectively." },
+    { "scene": 2, "value": "22.3", "source": "PMID 18363319", "quote": "The prevalence of moderate to severe SDB (RDI > or = 15) was 22.3% in this Japanese male working population aged 23 to 59" },
+    { "scene": 2, "value": "2", "source": "PMID 18363319", "quote": "Unattended home cardiorespiratory (type 3) sleep studies with actigraphy were conducted for 2 nights to diagnose SDB in 322 subjects." },
+    { "scene": 3, "value": "322", "source": "PMID 18363319", "quote": "Results from 322 male employees aged 23 to 59 (43.8 +/- 8.4 years) were analyzed." },
+    { "scene": 3, "value": "17.6", "source": "PMID 18363319", "quote": "The prevalence of obstructive sleep apnea syndrome (RDI > or = 5 and Epworth Sleepiness Scale score > 10) was 17.6%." },
+    { "scene": 3, "value": "10", "source": "PMID 18363319", "quote": "The prevalence of obstructive sleep apnea syndrome (RDI > or = 5 and Epworth Sleepiness Scale score > 10) was 17.6%." }
+  ],
+  "japan": [
+    { "treatment": "なし（治療・薬・機器は紹介しない。疫学のみ）", "status": "not-applicable", "evidence": "動画に治療・薬・ワクチン・機器は登場しない（topics.json の hint「治療の紹介なし・疫学のみ」に従った）。まとめの「医師に相談を」は一般的な受診の勧めで、特定の治療ではない" }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本人の睡眠時無呼吸、どれくらい多い？【30秒でわかるエビデンス】",
+    "summary": "日本人を対象にした研究から、睡眠時無呼吸の多さを紹介します。ながはま研究の住民7713人（睡眠中の酸素の低下を2晩以上測定）では、軽症46.9%、中等症10.1%、重症2.0%で、男性で多くみられました。大阪の会社員男性322人（23〜59歳、自宅で2晩測定）では中等症以上が22.3%、日中の強い眠気もある閉塞性睡眠時無呼吸症候群は17.6%でした。いびきや日中の強い眠気が気になる人は医師に相談しましょう。",
+    "tags": ["睡眠時無呼吸症候群", "閉塞性睡眠時無呼吸", "いびき", "眠気", "日本"],
+    "hashtags": ["#睡眠時無呼吸症候群", "#いびき"]
+  }
+}
