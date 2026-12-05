@@ -320,8 +320,11 @@
     {
       "id": "osa-cpap",
       "title": "CPAPで何が良くなる？",
-      "status": "todo",
-      "hint": "眠気・QOL の改善、SAVE 試験（心血管イベントは減らず）を正確に 【日本：承認済み】CPAP は国内で保険診療として使用可（適用条件は作成時に確認）"
+      "status": "done",
+      "hint": "眠気・QOL の改善、SAVE 試験（心血管イベントは減らず）を正確に 【日本：承認済み】CPAP は国内で保険診療として使用可（適用条件は作成時に確認）",
+      "date": "2026-12-05",
+      "number": 23,
+      "video": "daily/2026-12-05/short.mp4"
     },
     {
       "id": "osa-tirzepatide",

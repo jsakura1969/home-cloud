@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-05",
+  "topicId": "osa-cpap",
+  "theme": "CPAPで何が良くなる？",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "睡眠時無呼吸の治療",
+      "title": "CPAPで<br>何が変わる？",
+      "sub": "寝ている間に鼻マスクから<br>空気を送る治療"
+    },
+    {
+      "type": "stat",
+      "label": "日中の眠気の点数（ESS）",
+      "count": 3.8,
+      "unit": "点低下",
+      "sub": "36試験・1718人のまとめ",
+      "note": "対照と比べた差（並行群間の試験）。<br>生活の質（QOL）の改善も報告",
+      "src": "Giles TL, et al. Cochrane Database Syst Rev 2006｜PMID 16437429"
+    },
+    {
+      "type": "compare",
+      "label": "1時間あたりの無呼吸・低呼吸（回）",
+      "bars": [
+        {
+          "name": "開始前",
+          "value": 29.0,
+          "tone": "muted"
+        },
+        {
+          "name": "CPAP使用中",
+          "value": 3.7,
+          "tone": "accent"
+        }
+      ],
+      "caption": "使用時間は<b>平均3.3時間/夜</b>",
+      "note": "SAVE試験（2717人）",
+      "src": "McEvoy RD, et al. N Engl J Med 2016｜PMID 27571048"
+    },
+    {
+      "type": "duo",
+      "label": "心臓・脳の病気の発生（平均3.7年）",
+      "cards": [
+        {
+          "name": "CPAP＋通常治療",
+          "value": "17.0%",
+          "sub": "229人"
+        },
+        {
+          "name": "通常治療のみ",
+          "value": "15.4%",
+          "sub": "207人",
+          "tone": "muted"
+        }
+      ],
+      "note": "対象は心臓・脳の病気がある人。<br>有意な差はなく、減少は示されず",
+      "src": "McEvoy RD, et al. N Engl J Med 2016｜PMID 27571048"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "眠気・QOLは改善",
+        "心臓・脳の病気は",
+        "減らなかった"
+      ],
+      "take": "いびきや日中の眠気は<br>医師に相談を",
+      "src": "Giles 2006｜PMID 16437429 ／ McEvoy 2016｜PMID 27571048"
+    }
+  ],
+  "narration": [
+    "無呼吸の治療シーパップで、何が良くなる？",
+    "三十六の試験のまとめで、眠気の点数が三点八下がりました。",
+    "大規模試験では、無呼吸などが一時間に二十九回から三点七回に減少。",
+    "一方、心臓や脳の病気の発生は減りませんでした。",
+    "いびきや日中の眠気が気になる人は、医師に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "3.8",
+      "from": "3.83",
+      "derivation": "ESS -3.83 units → 3.8点低下",
+      "source": "PMID 16437429",
+      "quote": "parallel-group studies: Epworth sleepiness scale (ESS) -3.83 units, 95% CI -4.57 to -3.09"
+    },
+    {
+      "scene": 1,
+      "value": "36",
+      "from": "Thirty-six",
+      "derivation": "Thirty-six trials → 36試験",
+      "source": "PMID 16437429",
+      "quote": "Thirty-six trials involving 1718 people met the inclusion criteria."
+    },
+    {
+      "scene": 1,
+      "value": "1718",
+      "source": "PMID 16437429",
+      "quote": "Thirty-six trials involving 1718 people met the inclusion criteria."
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "from": "per hour",
+      "derivation": "events per hour → 1時間あたり",
+      "source": "PMID 27571048",
+      "quote": "the mean apnea-hypopnea index (the number of apnea or hypopnea events per hour of recording) decreased from 29.0 events per hour at baseline to 3.7 events per hour during follow-up"
+    },
+    {
+      "scene": 2,
+      "value": "29.0",
+      "source": "PMID 27571048",
+      "quote": "decreased from 29.0 events per hour at baseline to 3.7 events per hour during follow-up"
+    },
+    {
+      "scene": 2,
+      "value": "29",
+      "from": "29.0",
+      "derivation": "29.0 events per hour → 棒グラフで29と表示",
+      "source": "PMID 27571048",
+      "quote": "decreased from 29.0 events per hour at baseline to 3.7 events per hour during follow-up"
+    },
+    {
+      "scene": 2,
+      "value": "3.7",
+      "source": "PMID 27571048",
+      "quote": "decreased from 29.0 events per hour at baseline to 3.7 events per hour during follow-up"
+    },
+    {
+      "scene": 2,
+      "value": "3.3",
+      "source": "PMID 27571048",
+      "quote": "In the CPAP group, the mean duration of adherence to CPAP therapy was 3.3 hours per night"
+    },
+    {
+      "scene": 2,
+      "value": "2717",
+      "source": "PMID 27571048",
+      "quote": "we randomly assigned 2717 eligible adults between 45 and 75 years of age who had moderate-to-severe obstructive sleep apnea and coronary or cerebrovascular disease"
+    },
+    {
+      "scene": 3,
+      "value": "3.7",
+      "source": "PMID 27571048",
+      "quote": "After a mean follow-up of 3.7 years"
+    },
+    {
+      "scene": 3,
+      "value": "17.0",
+      "source": "PMID 27571048",
+      "quote": "a primary end-point event had occurred in 229 participants in the CPAP group (17.0%) and in 207 participants in the usual-care group (15.4%)"
+    },
+    {
+      "scene": 3,
+      "value": "15.4",
+      "source": "PMID 27571048",
+      "quote": "a primary end-point event had occurred in 229 participants in the CPAP group (17.0%) and in 207 participants in the usual-care group (15.4%)"
+    },
+    {
+      "scene": 3,
+      "value": "229",
+      "source": "PMID 27571048",
+      "quote": "a primary end-point event had occurred in 229 participants in the CPAP group (17.0%)"
+    },
+    {
+      "scene": 3,
+      "value": "207",
+      "source": "PMID 27571048",
+      "quote": "in 207 participants in the usual-care group (15.4%)"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "CPAP（持続的気道陽圧ユニット）",
+      "status": "approved",
+      "evidence": "日本では「持続的気道陽圧ユニット」「持続的自動気道陽圧ユニット」が高度管理医療機器として告示に規定され、認証基準が定められている（厚生労働省「高度管理医療機器の認証基準に関する取扱いについて（その５）」平成27年12月24日 https://www.mhlw.go.jp/web/t_doc?dataId=00tc1504&dataType=1&pageNo=1 。抜粋は sources/MHLW-cpap-device.txt）。国内で医療機器として使用されている"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "CPAPで何が良くなる？【30秒でわかるエビデンス】",
+    "summary": "睡眠時無呼吸の代表的な治療CPAP（シーパップ）。36試験・1718人をまとめたコクランレビューでは、日中の眠気の点数（ESS）が対照より3.83点低く、生活の質の改善も報告されました。一方、心臓や脳の病気がある2717人のSAVE試験では、無呼吸・低呼吸は1時間あたり29.0回から3.7回に減ったものの、心血管イベントは減りませんでした（17.0%対15.4%、有意差なし）。いびきや日中の眠気が気になる人は医師に相談しましょう。",
+    "tags": [
+      "睡眠時無呼吸症候群",
+      "CPAP",
+      "いびき",
+      "眠気",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#睡眠時無呼吸症候群",
+      "#CPAP"
+    ]
+  }
+}
