@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-05j",
+  "edition": "japan",
+  "topicId": "osa-cpap",
+  "theme": "日本のCPAP治療",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "睡眠時無呼吸の治療",
+      "title": "日本の<br>CPAP治療",
+      "sub": "寝ている間に鼻マスクから<br>空気を送る治療"
+    },
+    {
+      "type": "stat",
+      "label": "在宅の持続陽圧呼吸療法（1か月）",
+      "prefix": "約",
+      "count": 65.8,
+      "unit": "万回",
+      "sub": "指導管理料と治療器・材料の加算",
+      "note": "NDBデータ 令和6年10月診療分の<br>算定回数（657,591回）",
+      "src": "厚生労働省 中医協資料（NDB 令和6年10月診療分）"
+    },
+    {
+      "type": "duo",
+      "label": "保険で使う目安（無呼吸低呼吸指数）",
+      "cards": [
+        {
+          "name": "1時間あたり",
+          "value": "20以上",
+          "sub": "症状・検査の条件あり"
+        },
+        {
+          "name": "1時間あたり",
+          "value": "40以上",
+          "sub": "強い眠気などがあれば",
+          "tone": "muted"
+        }
+      ],
+      "note": "令和5年の中医協資料に示された<br>対象患者の基準（要点）",
+      "src": "厚生労働省 中医協資料（令和5年11月8日）"
+    },
+    {
+      "type": "duo",
+      "label": "日本人男性497人の使用状況",
+      "cards": [
+        {
+          "name": "平均の使用時間",
+          "value": "5.18",
+          "sub": "時間（1晩あたり）"
+        },
+        {
+          "name": "よく使えている人",
+          "value": "53.5%",
+          "sub": "下の基準を満たす人",
+          "tone": "muted"
+        }
+      ],
+      "note": "よく使えている＝4時間以上を<br>7割以上の夜。1施設の過去の記録",
+      "src": "Kojima S, et al. Fujita Med J 2023｜PMID 37234396"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "日本で多くの人が",
+        "CPAPを使用"
+      ],
+      "take": "いびきや日中の眠気は<br>医師に相談を",
+      "src": "厚生労働省 中医協資料 ／ Kojima 2023｜PMID 37234396"
+    }
+  ],
+  "narration": [
+    "ニホンでの、シーパップ治療のデータを見てみましょう。",
+    "在宅の持続陽圧呼吸療法は、ひと月に約六十五万八千回算定されています。",
+    "保険では、無呼吸などが一時間に二十回以上が目安です。",
+    "日本人男性の研究では、平均の使用時間は一晩ゴテンイチハチ時間でした。",
+    "いびきや日中の眠気が気になる人は、医師に相談しましょう。"
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 37234396",
+      "reason": "CPAP治療中の日本人男性497人の後ろ向き研究（愛知県の医療機関）"
+    }
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "1",
+      "from": "月",
+      "derivation": "NDB 令和6年10月診療分（1か月分）の算定回数 → 1か月",
+      "source": "MHLW-chuikyo-zaitaku2025",
+      "quote": "出典：ＮＤＢデータ（令和６年10月診療分）"
+    },
+    {
+      "scene": 1,
+      "value": "65.8",
+      "from": "657,591",
+      "derivation": "657,591回 → 約65.8万回",
+      "source": "MHLW-chuikyo-zaitaku2025",
+      "quote": "在宅持続陽圧呼吸 在宅持続陽圧呼吸療 在宅持続陽圧呼吸 療法指導管理料 法用治療器加算 療法材料加算 657,591"
+    },
+    {
+      "scene": 1,
+      "value": "657,591",
+      "source": "MHLW-chuikyo-zaitaku2025",
+      "quote": "在宅持続陽圧呼吸 在宅持続陽圧呼吸療 在宅持続陽圧呼吸 療法指導管理料 法用治療器加算 療法材料加算 657,591"
+    },
+    {
+      "scene": 1,
+      "value": "6",
+      "from": "６",
+      "derivation": "令和６年（全角）→ 令和6年",
+      "source": "MHLW-chuikyo-zaitaku2025",
+      "quote": "出典：ＮＤＢデータ（令和６年10月診療分）"
+    },
+    {
+      "scene": 1,
+      "value": "10",
+      "source": "MHLW-chuikyo-zaitaku2025",
+      "quote": "出典：ＮＤＢデータ（令和６年10月診療分）"
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "from": "１",
+      "derivation": "１時間当たり（全角）→ 1時間あたり",
+      "source": "MHLW-chuikyo-gairai2023",
+      "quote": "(イ) 無呼吸低呼吸指数（１時間当たりの無呼吸数及び低呼吸数をいう。）が20以上"
+    },
+    {
+      "scene": 2,
+      "value": "20",
+      "source": "MHLW-chuikyo-gairai2023",
+      "quote": "(イ) 無呼吸低呼吸指数（１時間当たりの無呼吸数及び低呼吸数をいう。）が20以上"
+    },
+    {
+      "scene": 2,
+      "value": "40",
+      "source": "MHLW-chuikyo-gairai2023",
+      "quote": "※ただし、無呼吸低呼吸指数が40以上である患者については、(ロ)の要件を満たせば対象患者となる。"
+    },
+    {
+      "scene": 2,
+      "value": "5",
+      "from": "５",
+      "derivation": "中医協 総－４ ５．１１．８ → 令和5年11月8日",
+      "source": "MHLW-chuikyo-gairai2023",
+      "quote": "中医協 総－４ ５． １１． ８"
+    },
+    {
+      "scene": 2,
+      "value": "11",
+      "from": "１１",
+      "derivation": "５．１１．８ → 令和5年11月8日",
+      "source": "MHLW-chuikyo-gairai2023",
+      "quote": "中医協 総－４ ５． １１． ８"
+    },
+    {
+      "scene": 2,
+      "value": "8",
+      "from": "８",
+      "derivation": "５．１１．８ → 令和5年11月8日",
+      "source": "MHLW-chuikyo-gairai2023",
+      "quote": "中医協 総－４ ５． １１． ８"
+    },
+    {
+      "scene": 3,
+      "value": "497",
+      "source": "PMID 37234396",
+      "quote": "We conducted a retrospective study of 497 Japanese men with OSA who were receiving CPAP therapy."
+    },
+    {
+      "scene": 3,
+      "value": "5.18",
+      "source": "PMID 37234396",
+      "quote": "The mean CPAP use was 5.18±1.53 hours/night."
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "from": "night",
+      "derivation": "hours/night → 1晩あたり",
+      "source": "PMID 37234396",
+      "quote": "The mean CPAP use was 5.18±1.53 hours/night."
+    },
+    {
+      "scene": 3,
+      "value": "53.5",
+      "source": "PMID 37234396",
+      "quote": "In total, 53.5% of participants had good adherence to CPAP therapy."
+    },
+    {
+      "scene": 3,
+      "value": "4",
+      "source": "PMID 37234396",
+      "quote": "Good adherence was defined as CPAP use of ≥4 hours per night for ≥70% of nights."
+    },
+    {
+      "scene": 3,
+      "value": "7",
+      "from": "70",
+      "derivation": "≥70% of nights → 7割以上の夜",
+      "source": "PMID 37234396",
+      "quote": "Good adherence was defined as CPAP use of ≥4 hours per night for ≥70% of nights."
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "CPAP（持続的気道陽圧ユニット）",
+      "status": "approved",
+      "evidence": "「持続的気道陽圧ユニット」「持続的自動気道陽圧ユニット」は高度管理医療機器として告示に規定され、認証基準が定められている（厚生労働省 https://www.mhlw.go.jp/web/t_doc?dataId=00tc1504&dataType=1&pageNo=1 、sources/MHLW-cpap-device.txt）。保険では C107-2 在宅持続陽圧呼吸療法指導管理料の対象（中医協 総－４ 令和5年11月8日 https://www.mhlw.go.jp/content/12404000/001165066.pdf ）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本のCPAP治療は月約66万回？【30秒でわかるエビデンス】",
+    "summary": "睡眠時無呼吸の治療CPAP（シーパップ）。厚生労働省の中医協資料によると、NDBデータ（令和6年10月診療分）で在宅持続陽圧呼吸療法の指導管理料と治療器・材料加算の組み合わせは1か月に657,591回算定されていました。令和5年の中医協資料では、保険の対象は無呼吸低呼吸指数が1時間あたり20以上（症状・睡眠検査の条件あり）、40以上なら強い自覚症状があれば対象とされています。日本人男性497人の研究では、平均使用時間は1晩5.18時間、よく使えている人は53.5%でした。いびきや日中の眠気が気になる人は医師に相談しましょう。",
+    "tags": [
+      "睡眠時無呼吸症候群",
+      "CPAP",
+      "いびき",
+      "眠気",
+      "日本"
+    ],
+    "hashtags": [
+      "#睡眠時無呼吸症候群",
+      "#CPAP"
+    ]
+  }
+}
