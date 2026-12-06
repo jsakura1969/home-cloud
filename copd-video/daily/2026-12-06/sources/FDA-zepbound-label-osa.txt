@@ -1,0 +1,84 @@
+URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217806s013lbl.pdf
+Drugs@FDA Label: ZEPBOUND (tirzepatide) application 217806 SUPPL 13 — section 14.2 excerpt (retrieved 2026-12-06 via Arca MCP fetch_source_record)
+
+14.2 Obstructive Sleep Apnea Studies in Adults with Obesity
+
+Overview of Study 5 and Study 6
+
+The efficacy of ZEPBOUND for moderate to severe obstructive sleep apnea (OSA) (apnea-hypopnea index [AHI] ≥15) in patients with obesity (BMI ≥30 kg/m 2) was evaluated in a master protocol clinical trial (NCT05412004) that included two randomized, double-blind, placebo-controlled trials (Study 5 and Study 6) of 52 weeks duration. The two trials enrolled a total of 469 adult patients.
+
+In Studies 5 and 6, patients were randomized in a 1:1 ratio to receive ZEPBOUND or placebo for 52 weeks. ZEPBOUND dosages were escalated over a period of up to 20 weeks to maximum tolerated dosage (MTD) of 10 mg or 15 mg subcutaneous once weekly [see Dosage and Administration (2.1, 2.2)]. Patients with type 2 diabetes mellitus were excluded and all patients received instruction on a reduced-calorie diet and increased physical activity counseling throughout the study.
+
+Study 5 enrolled 234 adult patients with moderate to severe OSA and obesity who were unable or unwilling to use Positive Airway Pressure (PAP) therapy. Patients had a mean age of 48 years (range: 20 to 76 years), 67% were male, 66% were White, 20% were Asian, 8% were American Indian/Alaska Native, and 6% were Black or African American. A total of 42% were Hispanic or Latino ethnicity.
+
+Study 6 enrolled 235 adult patients with moderate to severe OSA and obesity who were on PAP therapy. Patients had a mean age of 52 years (range: 26 to 79 years), 72% were male, 73% were White, 14% were Asian, 8% were American Indian/Alaska Native, and 5% were Black or African American. A total of 32% were Hispanic or Latino ethnicity.
+
+Results for Study 5 and Study 6
+
+The primary endpoint for Studies 5 and 6 was the change from baseline in the apnea-hypopnea index (AHI) at Week 52.
+
+In Studies 5 and 6, treatment with ZEPBOUND for 52 weeks resulted in a statistically significant reduction in AHI compared with placebo, and greater proportions of patients treated with ZEPBOUND achieved remission or mild non-symptomatic OSA compared to placebo. Table 9 provides the efficacy results for Studies 5 and 6.
+
+Table 9: Changes in Apnea-Hypopnea Index (AHI), Hypoxic Burden, and Body Weight at Week 52 in Study 5 and Study 6
+
+Modified Intent-to-Treat (mITT) Populationa Study 5 Study 6
+
+Placebo ZEPBOUND MTD Placebo ZEPBOUND MTD
+
+N = 120 (10 mg or 15 mg) N = 114 (10 mg or 15 mg)
+
+N = 114 N = 119
+
+AHI (events/hr)
+
+Baseline mean 50.1 52.9 53.1 46.1
+
+Change from baseline b -5.3 -25.3 -5.5 -29.3
+
+Difference from placebo b (95% CI) -20 (-25.8, -14.2)e -23.8 (-29.6, -17.9)e
+
+% change in AHI
+
+% change from baseline b -3 -50.7 -2.5 -58.7
+
+% difference from placebo b (95% CI) -47.7 (-65.8, -29.6)e -56.2 (-73.7, -38.7)e
+
+% of patients with ≥50% reduction in AHI d 19 61.2 23.3 72.4
+
+% difference from placebo (95% CI) 42.8 (30.8, 54.8) e 48.6 (36.6, 60.7) e
+
+Remission or mild non-symptomatic OSA
+
+% of Patients with AHI <5 or AHI 5-14 and ESS≤10 d 15.9 42.2 14.3 50.2
+
+% difference from placebo (95% CI) 28.7 (18.3, 39.2) e 33.2 (22.1, 44.3) e
+
+Sleep apnea-specific hypoxic burden (% min/h)
+
+Baseline mean f 137.8 153.6 142.1 132.2
+
+Change from baseline b -25.1 -95.2 -41.7 -103
+
+Difference from placebo b (95% CI) -70.1 (-90.9, -49.3)c,e -61.3 (-84.7, -37.9)c,e
+
+Body weight (kg)
+
+Baseline mean 112.8 116.7 115.1 115.8
+
+% change from baseline b -1.6 -17.7 -2.3 -19.6
+
+% difference from placebo b (95% CI) -16.1 (-18, -14.2)e -17.3 (-19.3, -15.3)e
+
+Abbreviations: AHI = Apnea-Hypopnea Index; ANCOVA = analysis of covariance; CI = confidence interval; ESS = Epworth Sleepiness Scale; h = hour; MTD = maximum tolerated dose; N = number of participants randomly assigned and received at least 1 dose of study drug.
+
+a Analyses were based on the modified intent-to-treat population which was defined as randomly assigned participants who were exposed to at least 1 dose of study intervention; two participants in Study 6 were randomized but did not receive study drug.
+
+b Least-squares mean from ANCOVA adjusted for baseline values and stratification factors, with multiple imputation for missing data at Week 52.
+
+c Analyzed using log transformed data.
+
+d Calculated by combining proportion of participants achieving target in imputed datasets.
+
+e p-value <0.001 (unadjusted 2-sided) for superiority, controlled for multiplicity.
+
+f Baseline value is the geometric mean.

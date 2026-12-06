@@ -1,0 +1,35 @@
+NCT ID: NCT05412004
+URL: https://clinicaltrials.gov/study/NCT05412004
+Retrieved: 2026-12-06 via Clinical Trials MCP (get_trial_details) — excerpt
+
+Title: A Master Protocol to Investigate the Efficacy and Safety of Tirzepatide Once Weekly in Participants Who Have Obstructive Sleep Apnea and Obesity: A Randomized, Double-Blind, Placebo-Controlled Trial
+Brief title: Obstructive Sleep Apnea Master Protocol GPIF: A Study of Tirzepatide (LY3298176) in Participants With Obstructive Sleep Apnea
+Acronym: SURMOUNT-OSA
+Status: COMPLETED
+Phase: PHASE3
+Study type: INTERVENTIONAL
+Conditions: Obstructive Sleep Apnea; Obesity
+Interventions: Tirzepatide; Placebo
+Sponsor: Eli Lilly and Company
+Enrollment: 469
+Start date: 2022-06-21
+Primary completion date: 2024-03-12
+Completion date: 2024-03-29
+Has results: true
+
+Brief summary: The purpose of this study is to evaluate the effect and safety of tirzepatide in participants with moderate to severe obstructive sleep apnea and obesity who are both unwilling or unable to use Positive Airway Pressure (PAP) therapy in GPI1 and those who are and plan to stay on PAP therapy in GPI2.
+
+Eligibility (excerpt):
+For Both GPI1 and GPI2 Participants:
+* Have an AHI ≥15 on PSG as part of the trial at screening
+* Have a body mass index (BMI) ≥30 kilogram/square meter (kg/m²)
+* Have a history of at least 1 self-reported unsuccessful dietary effort to lose body weight
+Exclusion (excerpt):
+* Have type 1 diabetes mellitus (T1DM) or type 2 diabetes mellitus (T2DM), history of ketoacidosis, or hyperosmolar state/coma.
+
+Primary outcome: Change From Baseline in Apnea-Hypopnea Index (AHI) — Time frame: Baseline, Week 52
+Secondary outcomes (excerpt):
+- Percent Change From Baseline in Apnea-Hypopnea Index (AHI) — Baseline, Week 52
+- Percentage of Participants With ≥50% AHI Reduction From Baseline — Week 52
+- Percentage of Participants With AHI <5 or With AHI 5-14 With Epworth Sleepiness Scale (ESS) ≤10 — Week 52
+- Percent Change From Baseline in Body Weight — Baseline, Week 52

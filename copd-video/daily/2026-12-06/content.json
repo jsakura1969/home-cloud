@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-06",
+  "topicId": "osa-tirzepatide",
+  "theme": "睡眠時無呼吸と体重減少の薬",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "肥満を伴う睡眠時無呼吸",
+      "title": "体重を減らす<br>注射で改善？",
+      "sub": "週1回の注射薬<br>チルゼパチドの試験"
+    },
+    {
+      "type": "compare",
+      "label": "52週で減った無呼吸・低呼吸（回/時）",
+      "bars": [
+        {
+          "name": "プラセボ",
+          "value": 5.3,
+          "tone": "muted"
+        },
+        {
+          "name": "チルゼパチド",
+          "value": 25.3,
+          "tone": "accent"
+        }
+      ],
+      "caption": "開始時は<b>平均51.5回/時</b>",
+      "note": "CPAPを使っていない人の試験",
+      "src": "Malhotra A, et al. N Engl J Med 2024｜PMID 38912654",
+      "illustration": "injection"
+    },
+    {
+      "type": "duo",
+      "label": "52週で減った体重の割合",
+      "cards": [
+        {
+          "name": "チルゼパチド",
+          "value": "17.7%",
+          "sub": "開始時 平均116.7kg"
+        },
+        {
+          "name": "プラセボ",
+          "value": "1.6%",
+          "sub": "開始時 平均112.8kg",
+          "tone": "muted"
+        }
+      ],
+      "note": "全員に食事・運動の指導あり",
+      "src": "FDA 添付文書 ZEPBOUND（SURMOUNT-OSA）｜NCT05412004"
+    },
+    {
+      "type": "compare",
+      "label": "無呼吸が軽くなり眠気も少ない人（%）",
+      "bars": [
+        {
+          "name": "プラセボ",
+          "value": 15.9,
+          "tone": "muted"
+        },
+        {
+          "name": "チルゼパチド",
+          "value": 42.2,
+          "tone": "accent"
+        }
+      ],
+      "caption": "主な副作用は<b>吐き気などの胃腸症状</b>",
+      "note": "1時間5回未満、または5〜14回で眠気が少ない状態",
+      "src": "FDA 添付文書 ZEPBOUND／Malhotra 2024｜PMID 38912654"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "チルゼパチドで",
+        "無呼吸が減った",
+        "（52週の試験）"
+      ],
+      "take": "日本の対象はBMI27以上など<br>まずは主治医に相談を",
+      "src": "Malhotra 2024｜PMID 38912654 ／ FDA 添付文書 ／ PMDA 掲載 最適使用推進GL"
+    }
+  ],
+  "narration": [
+    "体重を減らす注射薬で、睡眠時無呼吸は良くなる？",
+    "チルゼパチドで、無呼吸などが一時間に二十五点三回減少。",
+    "体重は五十二週で、十七点七パーセント減少。",
+    "無呼吸が軽く、眠気も少ない人は四割ほどに。",
+    "気になる人は、まず主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "52",
+      "source": "PMID 38912654",
+      "quote": "In trial 1, the mean change in AHI at week 52 was -25.3 events per hour"
+    },
+    {
+      "scene": 1,
+      "value": "5.3",
+      "source": "PMID 38912654",
+      "quote": "-25.3 events per hour (95% confidence interval [CI], -29.3 to -21.2) with tirzepatide and -5.3 events per hour (95% CI, -9.4 to -1.1) with placebo"
+    },
+    {
+      "scene": 1,
+      "value": "25.3",
+      "source": "PMID 38912654",
+      "quote": "In trial 1, the mean change in AHI at week 52 was -25.3 events per hour"
+    },
+    {
+      "scene": 1,
+      "value": "51.5",
+      "source": "PMID 38912654",
+      "quote": "At baseline, the mean AHI was 51.5 events per hour in trial 1"
+    },
+    {
+      "scene": 2,
+      "value": "52",
+      "source": "FDA-zepbound-label-osa",
+      "quote": "Table 9: Changes in Apnea-Hypopnea Index (AHI), Hypoxic Burden, and Body Weight at Week 52 in Study 5 and Study 6"
+    },
+    {
+      "scene": 2,
+      "value": "17.7",
+      "source": "FDA-zepbound-label-osa",
+      "quote": "% change from baseline b -1.6 -17.7 -2.3 -19.6"
+    },
+    {
+      "scene": 2,
+      "value": "1.6",
+      "source": "FDA-zepbound-label-osa",
+      "quote": "% change from baseline b -1.6 -17.7 -2.3 -19.6"
+    },
+    {
+      "scene": 2,
+      "value": "116.7",
+      "source": "FDA-zepbound-label-osa",
+      "quote": "Baseline mean 112.8 116.7 115.1 115.8"
+    },
+    {
+      "scene": 2,
+      "value": "112.8",
+      "source": "FDA-zepbound-label-osa",
+      "quote": "Baseline mean 112.8 116.7 115.1 115.8"
+    },
+    {
+      "scene": 2,
+      "value": "05412004",
+      "from": "NCT05412004",
+      "derivation": "試験登録番号（出典表記）",
+      "source": "FDA-zepbound-label-osa",
+      "quote": "was evaluated in a master protocol clinical trial (NCT05412004)"
+    },
+    {
+      "scene": 3,
+      "value": "15.9",
+      "source": "FDA-zepbound-label-osa",
+      "quote": "% of Patients with AHI <5 or AHI 5-14 and ESS≤10 d 15.9 42.2 14.3 50.2"
+    },
+    {
+      "scene": 3,
+      "value": "42.2",
+      "source": "FDA-zepbound-label-osa",
+      "quote": "% of Patients with AHI <5 or AHI 5-14 and ESS≤10 d 15.9 42.2 14.3 50.2"
+    },
+    {
+      "scene": 3,
+      "value": "5",
+      "from": "AHI <5",
+      "derivation": "AHI <5 → 1時間5回未満",
+      "source": "FDA-zepbound-label-osa",
+      "quote": "% of Patients with AHI <5 or AHI 5-14 and ESS≤10 d 15.9 42.2 14.3 50.2"
+    },
+    {
+      "scene": 3,
+      "value": "14",
+      "from": "5-14",
+      "derivation": "AHI 5-14 and ESS≤10 → 5〜14回で眠気が少ない",
+      "source": "FDA-zepbound-label-osa",
+      "quote": "% of Patients with AHI <5 or AHI 5-14 and ESS≤10 d 15.9 42.2 14.3 50.2"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "from": "per hour",
+      "derivation": "events per hour → 1時間あたり",
+      "source": "PMID 38912654",
+      "quote": "the mean change in AHI at week 52 was -25.3 events per hour"
+    },
+    {
+      "scene": 4,
+      "value": "52",
+      "source": "FDA-zepbound-label-osa",
+      "quote": "two randomized, double-blind, placebo-controlled trials (Study 5 and Study 6) of 52 weeks duration"
+    },
+    {
+      "scene": 4,
+      "value": "27",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "対象となる効能又は効果：中等症以上の閉塞性睡眠時無呼吸症候群 ただし、BMI が 27 kg/m2 以上に該当する場合に限る。"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "チルゼパチド（ゼップバウンド皮下注）",
+      "status": "approved",
+      "evidence": "日本では「中等症以上の閉塞性睡眠時無呼吸症候群（BMI 27 kg/m2以上に該当する場合に限る）」の効能で承認。厚生労働省 医薬局医薬品審査管理課長通知「チルゼパチド製剤の最適使用推進ガイドライン（閉塞性睡眠時無呼吸症候群）の作成…」令和8年5月18日 医薬薬審発0518第2号（PMDA 掲載 https://www.pmda.go.jp/files/000280609.pdf 、通知本文 https://www.mhlw.go.jp/web/t_doc?dataId=00td0100&dataType=1&pageNo=1 ）。本文は sources/PMDA-tirzepatide-osa-guideline.txt"
+    },
+    {
+      "treatment": "CPAP（持続的気道陽圧ユニット）",
+      "status": "approved",
+      "evidence": "日本では「持続的気道陽圧ユニット」が高度管理医療機器として告示・認証基準に規定（厚生労働省 平成27年12月24日 薬生発1224第4号 https://www.mhlw.go.jp/web/t_doc?dataId=00tc1504&dataType=1&pageNo=1 。daily/2026-12-05/sources/MHLW-cpap-device.txt で確認済み）。本動画では試験の対象条件として名前のみ表示"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "1",
+      "reason": "「週1回」は用法の回数（データではない）"
+    }
+  ],
+  "youtube": {
+    "title": "体重を減らす注射で睡眠時無呼吸は改善？【30秒でわかるエビデンス】",
+    "summary": "肥満を伴う中等症〜重症の睡眠時無呼吸の人を対象にした、週1回の注射薬チルゼパチドの試験（SURMOUNT-OSA）。CPAPを使っていない人の試験では、52週で無呼吸・低呼吸が1時間あたり25.3回減り（プラセボは5.3回）、体重は17.7%減りました（プラセボ1.6%）。主な副作用は吐き気などの胃腸症状です。日本では中等症以上でBMI27以上の人が対象として承認されています。いびきや眠気が気になる人は主治医に相談しましょう。",
+    "tags": [
+      "睡眠時無呼吸症候群",
+      "チルゼパチド",
+      "ゼップバウンド",
+      "肥満",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#睡眠時無呼吸症候群",
+      "#チルゼパチド"
+    ]
+  }
+}
