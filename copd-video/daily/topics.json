@@ -339,7 +339,13 @@
       "hint": "SURMOUNT-OSA（チルゼパチド）の AHI 減少、FDA 承認。※日本で承認されているか必ず確認する。未承認の薬を扱う場合は、画面に「日本では承認されていません」（または「○○のみ日本で承認」）の注釈を付ける 【日本：承認済み】チルゼパチド（ゼップバウンド）は2026年5月18日に「中等症以上の閉塞性睡眠時無呼吸症候群（BMI 27以上に限る）」の効能追加承認（4月24日 医薬品第一部会了承、横浜市 薬務通知 https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/kenko-iryo/iryo/anzenshien/tsuchi-renraku/yakumu-jouhou/yakumu-tsuuchi2026.files/20260518_02.pdf ）。最適使用推進ガイドラインの対象条件（BMI 27以上、維持量15mg）を正確に。「FDA 承認」ではなく国内承認を使う",
       "date": "2026-12-06",
       "number": 24,
-      "video": "daily/2026-12-06/short.mp4"
+      "video": "daily/2026-12-06/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-12-06j",
+        "number": 24,
+        "video": "daily/2026-12-06j/short.mp4"
+      }
     },
     {
       "id": "lung-cancer-screening",

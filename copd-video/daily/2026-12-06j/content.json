@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-06j",
+  "edition": "japan",
+  "topicId": "osa-tirzepatide",
+  "theme": "日本の無呼吸と新しい注射薬",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "睡眠時無呼吸（日本）",
+      "title": "注射薬を<br>使える人は？",
+      "sub": "厚労省の使用ガイドライン<br>チルゼパチド（ゼップバウンド）"
+    },
+    {
+      "type": "stat",
+      "label": "日本の中等症以上の睡眠時無呼吸（推定）",
+      "count": 940,
+      "unit": "万人",
+      "sub": "AHI 15以上の人",
+      "note": "CPAPなどの治療を受けているのは<br>50万人超とされる",
+      "src": "厚生労働省 最適使用推進ガイドライン（PMDA 掲載）"
+    },
+    {
+      "type": "duo",
+      "label": "日本で使える主な条件",
+      "cards": [
+        {
+          "name": "重症度",
+          "value": "中等症以上",
+          "sub": "AHI 15以上"
+        },
+        {
+          "name": "体格",
+          "value": "BMI27以上",
+          "sub": "原則は30以上"
+        },
+        {
+          "name": "減量",
+          "value": "食事・運動3ヵ月",
+          "sub": "でも十分に減らない人",
+          "tone": "muted"
+        }
+      ],
+      "note": "投与する施設で管理栄養士の指導も",
+      "src": "厚生労働省 最適使用推進ガイドライン（PMDA 掲載）"
+    },
+    {
+      "type": "compare",
+      "label": "1時間あたりの無呼吸・低呼吸（回）",
+      "bars": [
+        {
+          "name": "開始時",
+          "value": 54.3,
+          "tone": "muted"
+        },
+        {
+          "name": "52週後",
+          "value": 25.2,
+          "tone": "accent"
+        }
+      ],
+      "caption": "体重は<b>平均18.7%減</b>",
+      "note": "承認時の国際共同試験（CPAPなし）",
+      "src": "厚生労働省 最適使用推進ガイドライン（PMDA 掲載）",
+      "illustration": "injection"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "使えるのは",
+        "条件を満たす人",
+        "投与は最長52週"
+      ],
+      "take": "3〜4ヵ月で減量なければ中止<br>まずは主治医に相談を",
+      "src": "厚生労働省 最適使用推進ガイドライン（令和8年5月、PMDA 掲載）"
+    }
+  ],
+  "narration": [
+    "睡眠時無呼吸の注射薬、日本では誰が使える？",
+    "日本の中等症以上の無呼吸は、推定九百四十万人。",
+    "対象はビーエムアイ二十七以上で、中等症以上の人です。",
+    "承認時の試験では、五十四点三回から二十五点二回に減少。",
+    "投与は最長五十二週。まずは主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "940",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "AHI が 15 以上で約 940 万人とされており、50 万人を超える患者が PAP 療法を実"
+    },
+    {
+      "scene": 1,
+      "value": "15",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "AHI が 15 以上で約 940 万人とされており、50 万人を超える患者が PAP 療法を実"
+    },
+    {
+      "scene": 1,
+      "value": "50",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "AHI が 15 以上で約 940 万人とされており、50 万人を超える患者が PAP 療法を実"
+    },
+    {
+      "scene": 2,
+      "value": "15",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "呼吸指数（AHI）が 15 イベント/時間以上又は簡易モニターを用いた簡易施設外睡"
+    },
+    {
+      "scene": 2,
+      "value": "27",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "ただし、BMIが27 kg/m2以上に該当する場合に限る。"
+    },
+    {
+      "scene": 2,
+      "value": "30",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "れていることから、原則 BMI 30 kg/m2 以上の患者を対象とすること。"
+    },
+    {
+      "scene": 2,
+      "value": "3",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "する施設において当該計画に基づく治療を 3 ヵ月以上実施しても、十分な体重減"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "from": "/h",
+      "derivation": "AHI（/h）→ 1時間あたり",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "ベースラインの AHI（/h） 50.9±29.21（95 例） 54.3±30.63（103 例）"
+    },
+    {
+      "scene": 3,
+      "value": "54.3",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "ベースラインの AHI（/h） 50.9±29.21（95 例） 54.3±30.63（103 例）"
+    },
+    {
+      "scene": 3,
+      "value": "52",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "投与 52 週時の AHI（/h） 46.8±31.76（82 例） 25.2±26.11（96 例）"
+    },
+    {
+      "scene": 3,
+      "value": "25.2",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "投与 52 週時の AHI（/h） 46.8±31.76（82 例） 25.2±26.11（96 例）"
+    },
+    {
+      "scene": 3,
+      "value": "18.7",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "投与52週時の変化率（%） －1.6±5.73（82） －18.7±7.71（97）"
+    },
+    {
+      "scene": 4,
+      "value": "52",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "ったことから、本剤の投与期間は最大 52 週間とすること。"
+    },
+    {
+      "scene": 4,
+      "value": "3",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "本剤投与開始後、毎月、体重等を確認し、本剤を 3～4 ヵ月間投与しても減量傾向"
+    },
+    {
+      "scene": 4,
+      "value": "4",
+      "source": "PMDA-tirzepatide-osa-guideline",
+      "quote": "本剤投与開始後、毎月、体重等を確認し、本剤を 3～4 ヵ月間投与しても減量傾向"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "チルゼパチド（ゼップバウンド皮下注）",
+      "status": "approved",
+      "evidence": "日本では「中等症以上の閉塞性睡眠時無呼吸症候群（BMI 27 kg/m2以上に該当する場合に限る）」の効能で承認。厚生労働省 医薬局医薬品審査管理課長通知 令和8年5月18日 医薬薬審発0518第2号「チルゼパチド製剤の最適使用推進ガイドライン（閉塞性睡眠時無呼吸症候群）の作成…」（PMDA 掲載 https://www.pmda.go.jp/files/000280609.pdf 、通知本文 https://www.mhlw.go.jp/web/t_doc?dataId=00td0100&dataType=1&pageNo=1 ）。本文は sources/PMDA-tirzepatide-osa-guideline.txt"
+    },
+    {
+      "treatment": "CPAP（持続的気道陽圧ユニット）",
+      "status": "approved",
+      "evidence": "日本では「持続的気道陽圧ユニット」が高度管理医療機器として告示・認証基準に規定（厚生労働省 平成27年12月24日 薬生発1224第4号 https://www.mhlw.go.jp/web/t_doc?dataId=00tc1504&dataType=1&pageNo=1 。抜粋は sources/MHLW-cpap-device.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本で睡眠時無呼吸の注射薬を使える人は？【30秒でわかるエビデンス】",
+    "summary": "日本ではチルゼパチド（ゼップバウンド）が、中等症以上でBMI27以上の閉塞性睡眠時無呼吸症候群の治療薬として承認され、2026年5月に厚生労働省が最適使用推進ガイドラインを出しました。日本の中等症以上の睡眠時無呼吸は推定約940万人。食事・運動療法を3ヵ月以上続けても十分に体重が減らない人などが対象で、投与は最長52週です。承認時の国際共同試験では、無呼吸・低呼吸が1時間あたり54.3回から25.2回に減りました。まずは主治医に相談しましょう。",
+    "tags": [
+      "睡眠時無呼吸症候群",
+      "チルゼパチド",
+      "ゼップバウンド",
+      "日本",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#睡眠時無呼吸症候群",
+      "#チルゼパチド"
+    ]
+  }
+}
