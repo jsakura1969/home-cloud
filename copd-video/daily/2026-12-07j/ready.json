@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07j",
+  "topicId": "lung-cancer-screening",
+  "edition": "japan",
+  "number": 25,
+  "checks": [
+    "topic lung-cancer-screening（日本版）",
+    "日本のデータ 12 件",
+    "12 claims verified against 3 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.5 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-07T13:43:59.986Z"
+}
