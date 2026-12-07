@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-07",
+  "edition": "world",
+  "topicId": "lung-cancer-screening",
+  "theme": "肺がん検診と低線量CT",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "肺がん検診",
+      "title": "低線量CTで<br>死亡は減る？",
+      "sub": "大規模な2つの<br>ランダム化試験から"
+    },
+    {
+      "type": "compare",
+      "label": "肺がん死亡（10万人年あたり）",
+      "bars": [
+        {
+          "name": "胸部X線",
+          "value": 309,
+          "tone": "muted"
+        },
+        {
+          "name": "低線量CT",
+          "value": 247,
+          "tone": "accent"
+        }
+      ],
+      "caption": "相対的に<b>20%減</b>（年1回×3回の検診）",
+      "note": "肺がんのリスクが高い約5万3千人（米国 NLST）",
+      "src": "NLST Research Team. N Engl J Med 2011｜PMID 21714641"
+    },
+    {
+      "type": "compare",
+      "label": "10年の肺がん死亡（千人年あたり・男性）",
+      "bars": [
+        {
+          "name": "検診なし",
+          "value": 3.3,
+          "tone": "muted"
+        },
+        {
+          "name": "CT検診",
+          "value": 2.5,
+          "tone": "accent"
+        }
+      ],
+      "caption": "<b>24%減</b>（率比0.76）",
+      "note": "喫煙歴のある50〜74歳（欧州 NELSON）",
+      "src": "de Koning HJ, et al. N Engl J Med 2020｜PMID 31995683"
+    },
+    {
+      "type": "duo",
+      "label": "不利益：陽性の多くはがんではない",
+      "cards": [
+        {
+          "name": "CTで陽性",
+          "value": "24.2%",
+          "sub": "3回の検診全体"
+        },
+        {
+          "name": "陽性のうち偽陽性",
+          "value": "96.4%",
+          "sub": "追加の検査が必要に",
+          "tone": "muted"
+        }
+      ],
+      "note": "偽陽性＝がんではないのに陽性と判定",
+      "src": "NLST Research Team. N Engl J Med 2011｜PMID 21714641"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "高リスクの人で",
+        "肺がん死亡が減少",
+        "偽陽性も多い"
+      ],
+      "take": "日本の住民検診は胸部X線<br>喫煙歴があれば医師に相談を",
+      "src": "NLST 2011｜PMID 21714641 ／ NELSON 2020｜PMID 31995683 ／ 厚生労働省 がん検診指針"
+    }
+  ],
+  "narration": [
+    "肺がん検診、低線量シーティーで死亡は減る？",
+    "米国の試験では、肺がん死亡が二十パーセント減少。",
+    "欧州の試験では、男性で二十四パーセント減少。",
+    "ただし陽性の九割以上は、がんではありませんでした。",
+    "喫煙歴がある人は、検診について医師に相談を。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "10",
+      "from": "100,000",
+      "derivation": "per 100,000 person-years → 10万人年あたり",
+      "source": "PMID 21714641",
+      "quote": "There were 247 deaths from lung cancer per 100,000 person-years in the low-dose CT group and 309 deaths per 100,000 person-years in the radiography group"
+    },
+    {
+      "scene": 1,
+      "value": "309",
+      "source": "PMID 21714641",
+      "quote": "There were 247 deaths from lung cancer per 100,000 person-years in the low-dose CT group and 309 deaths per 100,000 person-years in the radiography group"
+    },
+    {
+      "scene": 1,
+      "value": "247",
+      "source": "PMID 21714641",
+      "quote": "There were 247 deaths from lung cancer per 100,000 person-years in the low-dose CT group"
+    },
+    {
+      "scene": 1,
+      "value": "20",
+      "source": "PMID 21714641",
+      "quote": "representing a relative reduction in mortality from lung cancer with low-dose CT screening of 20.0% (95% CI, 6.8 to 26.7; P=0.004)"
+    },
+    {
+      "scene": 1,
+      "value": "1",
+      "from": "annual",
+      "derivation": "three annual screenings → 年1回×3回",
+      "source": "PMID 21714641",
+      "quote": "Participants were randomly assigned to undergo three annual screenings"
+    },
+    {
+      "scene": 1,
+      "value": "3",
+      "from": "three",
+      "derivation": "three annual screenings → 年1回×3回",
+      "source": "PMID 21714641",
+      "quote": "Participants were randomly assigned to undergo three annual screenings"
+    },
+    {
+      "scene": 1,
+      "value": "5",
+      "from": "53,454",
+      "derivation": "53,454人 → 約5万3千人",
+      "source": "PMID 21714641",
+      "quote": "we enrolled 53,454 persons at high risk for lung cancer at 33 U.S. medical centers"
+    },
+    {
+      "scene": 1,
+      "value": "3",
+      "from": "53,454",
+      "derivation": "53,454人 → 約5万3千人",
+      "source": "PMID 21714641",
+      "quote": "we enrolled 53,454 persons at high risk for lung cancer at 33 U.S. medical centers"
+    },
+    {
+      "scene": 2,
+      "value": "10",
+      "source": "PMID 31995683",
+      "quote": "The cumulative rate ratio for death from lung cancer at 10 years was 0.76 (95% confidence interval [CI], 0.61 to 0.94; P = 0.01)"
+    },
+    {
+      "scene": 2,
+      "value": "3.3",
+      "from": "3.30",
+      "derivation": "3.30 deaths per 1000 person-years → 3.3",
+      "source": "PMID 31995683",
+      "quote": "lung-cancer mortality was 2.50 deaths per 1000 person-years and 3.30 deaths per 1000 person-years, respectively"
+    },
+    {
+      "scene": 2,
+      "value": "2.5",
+      "from": "2.50",
+      "derivation": "2.50 deaths per 1000 person-years → 2.5",
+      "source": "PMID 31995683",
+      "quote": "lung-cancer mortality was 2.50 deaths per 1000 person-years and 3.30 deaths per 1000 person-years, respectively"
+    },
+    {
+      "scene": 2,
+      "value": "24",
+      "from": "0.76",
+      "derivation": "rate ratio 0.76 → 24%減",
+      "source": "PMID 31995683",
+      "quote": "The cumulative rate ratio for death from lung cancer at 10 years was 0.76"
+    },
+    {
+      "scene": 2,
+      "value": "0.76",
+      "source": "PMID 31995683",
+      "quote": "The cumulative rate ratio for death from lung cancer at 10 years was 0.76"
+    },
+    {
+      "scene": 2,
+      "value": "50",
+      "source": "PMID 31995683",
+      "quote": "between the ages of 50 and 74 were randomly assigned"
+    },
+    {
+      "scene": 2,
+      "value": "74",
+      "source": "PMID 31995683",
+      "quote": "between the ages of 50 and 74 were randomly assigned"
+    },
+    {
+      "scene": 3,
+      "value": "24.2",
+      "source": "PMID 21714641",
+      "quote": "The rate of positive screening tests was 24.2% with low-dose CT and 6.9% with radiography over all three rounds."
+    },
+    {
+      "scene": 3,
+      "value": "3",
+      "from": "three",
+      "derivation": "over all three rounds → 3回の検診全体",
+      "source": "PMID 21714641",
+      "quote": "The rate of positive screening tests was 24.2% with low-dose CT and 6.9% with radiography over all three rounds."
+    },
+    {
+      "scene": 3,
+      "value": "96.4",
+      "source": "PMID 21714641",
+      "quote": "A total of 96.4% of the positive screening results in the low-dose CT group and 94.5% in the radiography group were false positive results."
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "低線量CTによる肺がん検診",
+      "status": "not-applicable",
+      "evidence": "検査（検診の方法）であり、薬・ワクチン・個別の製品ではない。なお日本の住民検診（市町村の対策型検診）は、厚生労働省「がん予防重点健康教育及びがん検診実施のための指針」（令和8年10月7日一部改正）で肺がん検診の検診項目を「質問、胸部エックス線検査」と定めており、低線量CTは含まれない（https://www.mhlw.go.jp/content/10900000/001757420.pdf 、sources/MHLW-gan-shishin.txt）。誤解を避けるため、まとめの画面に「日本の住民検診は胸部X線」と表示"
+    },
+    {
+      "treatment": "胸部X線検査",
+      "status": "not-applicable",
+      "evidence": "検査であり薬・製品ではない。日本の肺がん検診の検診項目（同指針 https://www.mhlw.go.jp/content/10900000/001757420.pdf ）"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "2",
+      "reason": "紹介する試験の数（NLST と NELSON の2試験。数値データではない）"
+    }
+  ],
+  "youtube": {
+    "title": "肺がん検診、低線量CTで死亡は減る？【30秒でわかるエビデンス】",
+    "summary": "肺がんのリスクが高い人を対象にした2つの大規模ランダム化試験の結果です。米国のNLSTでは、胸部X線と比べ低線量CTで肺がん死亡が相対的に20%減りました。欧州のNELSONでは、喫煙歴のある50〜74歳の男性で、10年の肺がん死亡が検診なしより24%少なくなりました。一方、NLSTでは陽性の96.4%が偽陽性で、追加の検査が必要になる不利益もあります。日本の住民検診（市町村）は胸部X線が検診項目です。喫煙歴がある人は医師に相談しましょう。",
+    "tags": [
+      "肺がん",
+      "肺がん検診",
+      "低線量CT",
+      "喫煙",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#肺がん",
+      "#肺がん検診"
+    ]
+  }
+}
