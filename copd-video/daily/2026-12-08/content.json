@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-08",
+  "edition": "world",
+  "topicId": "smoking-cessation-drugs",
+  "theme": "禁煙補助薬はどれが効く？",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "禁煙補助薬",
+      "title": "どの薬が<br>効く？",
+      "sub": "大規模な試験と<br>メタ解析から"
+    },
+    {
+      "type": "stat",
+      "label": "飲み薬バレニクリン（41試験）",
+      "count": 2.32,
+      "unit": "倍",
+      "sub": "禁煙できた人が<br>プラセボより多い",
+      "note": "確実性：高（Cochrane）",
+      "illustration": "pill",
+      "src": "Livingstone-Banks J, et al. Cochrane 2023｜PMID 37142273"
+    },
+    {
+      "type": "stat",
+      "label": "ニコチンパッチ（51試験）",
+      "count": 1.64,
+      "unit": "倍",
+      "sub": "禁煙できた人が<br>対照より多い",
+      "note": "対照＝偽薬またはパッチなし",
+      "src": "Hartmann-Boyce J, et al. Cochrane 2018｜PMID 29852054"
+    },
+    {
+      "type": "duo",
+      "label": "直接比べた試験（8,144人）",
+      "cards": [
+        {
+          "name": "対 パッチ",
+          "value": "1.68倍",
+          "sub": "バレニクリンの<br>禁煙のオッズ"
+        },
+        {
+          "name": "対 ブプロピオン",
+          "value": "1.75倍",
+          "sub": "バレニクリンの<br>禁煙のオッズ",
+          "tone": "muted"
+        }
+      ],
+      "note": "※ブプロピオンは日本では承認されていません",
+      "src": "Anthenelli RM, et al. Lancet 2016（EAGLES）｜PMID 27116918"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "飲み薬もパッチも",
+        "禁煙の助けに"
+      ],
+      "take": "自分に合う方法を<br>禁煙外来や医師に相談しよう",
+      "src": "Cochrane 2023｜PMID 37142273 ／ Cochrane 2018｜PMID 29852054 ／ EAGLES 2016｜PMID 27116918"
+    }
+  ],
+  "narration": [
+    "禁煙補助薬、どれが効くのでしょうか？",
+    "飲み薬のバレニクリンでは、禁煙できた人がニテンサンニ倍。",
+    "ニコチンパッチでは、イッテンロクヨン倍と報告されています。",
+    "直接比べた試験では、バレニクリンが上回りました。",
+    "自分に合う方法を、禁煙外来や医師に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "41",
+      "source": "PMID 37142273",
+      "quote": "We found high-certainty evidence that varenicline helps more people to quit than placebo (RR 2.32, 95% CI 2.15 to 2.51; I^2^ = 60%, 41 studies, 17,395 participants)"
+    },
+    {
+      "scene": 1,
+      "value": "2.32",
+      "source": "PMID 37142273",
+      "quote": "We found high-certainty evidence that varenicline helps more people to quit than placebo (RR 2.32, 95% CI 2.15 to 2.51"
+    },
+    {
+      "scene": 2,
+      "value": "51",
+      "source": "PMID 29852054",
+      "quote": "1.64 (95% CI 1.53 to 1.75, 51 trials, 25,754 participants) for nicotine patch"
+    },
+    {
+      "scene": 2,
+      "value": "1.64",
+      "source": "PMID 29852054",
+      "quote": "1.64 (95% CI 1.53 to 1.75, 51 trials, 25,754 participants) for nicotine patch"
+    },
+    {
+      "scene": 3,
+      "value": "8144",
+      "source": "PMID 27116918",
+      "quote": "8144 participants were randomly assigned"
+    },
+    {
+      "scene": 3,
+      "value": "1.68",
+      "from": "1·68",
+      "derivation": "OR 1·68（中黒は小数点）→ 1.68倍（オッズ比）",
+      "source": "PMID 27116918",
+      "quote": "Varenicline-treated participants achieved higher abstinence rates than those on placebo (odds ratio [OR] 3·61, 95% CI 3·07 to 4·24), nicotine patch (1·68, 1·46 to 1·93), and bupropion (1·75, 1·52 to 2·01)."
+    },
+    {
+      "scene": 3,
+      "value": "1.75",
+      "from": "1·75",
+      "derivation": "OR 1·75（中黒は小数点）→ 1.75倍（オッズ比）",
+      "source": "PMID 27116918",
+      "quote": "Varenicline-treated participants achieved higher abstinence rates than those on placebo (odds ratio [OR] 3·61, 95% CI 3·07 to 4·24), nicotine patch (1·68, 1·46 to 1·93), and bupropion (1·75, 1·52 to 2·01)."
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "バレニクリン（チャンピックス錠）",
+      "status": "approved",
+      "evidence": "PMDA 医療用医薬品情報検索：一般名バレニクリン酒石酸塩、チャンピックス錠0.5mg／1mg（ファイザー）、審査報告書 2008年01月25日「ニコチン依存症の喫煙者に対する禁煙の補助を効能・効果とする新有効成分含有医薬品」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/7990003 （sources/PMDA-varenicline.txt）。供給：厚労省「医療用医薬品供給状況報告」でチャンピックス錠0.5mg・1mgとも「①通常出荷」 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html （sources/MHLW-champix-supply.txt）"
+    },
+    {
+      "treatment": "ニコチンパッチ（ニコチネルTTS）",
+      "status": "approved",
+      "evidence": "厚労省通知「新医薬品として承認された医薬品について」（医薬発第1153号）：ニコチネルTTS10/20/30 効能・効果「…医師により禁煙が必要と診断された禁煙意志の強い喫煙者が、医師の指導の下に行う禁煙の補助」 https://www.mhlw.go.jp/web/t_doc?dataId=00ta7584&dataType=1&pageNo=1 （sources/MHLW-nicotinell-tts.txt）"
+    },
+    {
+      "treatment": "ブプロピオン（EAGLES 試験の比較薬）",
+      "status": "not-approved",
+      "scene": 3,
+      "note": "※ブプロピオンは日本では承認されていません",
+      "evidence": "2026-12-08 に Arca search_medical（global_regulatory：PMDA・厚労省の文書）で「ブプロピオン 禁煙補助 日本 承認」を検索し、国内承認の記録を確認できず（ヒットは EMA・Health Canada の文書のみ）。確認できないため承認済みとは扱わず、画面に注釈を付けた。ナレーションでは名前を出さない"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "禁煙補助薬はどれが効く？飲み薬とパッチの比較【30秒でわかるエビデンス】",
+    "summary": "Cochraneレビュー（41試験）では、飲み薬のバレニクリンで禁煙できた人がプラセボの2.32倍でした（確実性：高）。ニコチンパッチは51試験のまとめで、偽薬やパッチなしと比べて1.64倍。8,144人を直接比べたEAGLES試験では、禁煙のオッズはバレニクリンがパッチの1.68倍、ブプロピオンの1.75倍でした（ブプロピオンは日本では承認されていません）。自分に合う方法を禁煙外来や医師に相談しましょう。",
+    "tags": [
+      "禁煙",
+      "禁煙補助薬",
+      "バレニクリン",
+      "ニコチンパッチ",
+      "COPD",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#禁煙",
+      "#禁煙補助薬"
+    ]
+  }
+}
