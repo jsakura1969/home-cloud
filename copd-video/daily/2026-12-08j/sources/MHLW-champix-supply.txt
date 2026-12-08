@@ -1,0 +1,6 @@
+URL: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html
+Source: 厚生労働省「医療用医薬品供給状況報告」（Arca search_medical, global_regulatory, mhlw.drug_supply の記録。2026-12-08 取得）
+
+チャンピックス錠０．５ｍｇ 厚生労働省 医療用医薬品供給状況 YJコード: 7990003F1028 製造販売業者名: ファイザー 出荷対応の状況: ①通常出荷 成分名: バレニクリン酒石酸塩 限定出荷・供給停止の理由: ７．－ 解消見込み: エ. － 現在の出荷量: A．出荷量通常 出典：厚生労働省「医療用医薬品供給状況報告」 (MHLW Japan, PDL 1.0) を加工して作成。https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html
+
+チャンピックス錠１ｍｇ 厚生労働省 医療用医薬品供給状況 YJコード: 7990003F2024 製造販売業者名: ファイザー 出荷対応の状況: ①通常出荷 成分名: バレニクリン酒石酸塩 限定出荷・供給停止の理由: ７．－ 解消見込み: エ. － 現在の出荷量: A．出荷量通常 出典：厚生労働省「医療用医薬品供給状況報告」 (MHLW Japan, PDL 1.0) を加工して作成。https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html

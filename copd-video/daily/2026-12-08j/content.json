@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-08j",
+  "edition": "japan",
+  "topicId": "smoking-cessation-drugs",
+  "theme": "日本の禁煙治療は効く？",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本の禁煙治療",
+      "title": "薬とアプリ<br>効果は？",
+      "sub": "日本の喫煙者の<br>ランダム化試験から"
+    },
+    {
+      "type": "duo",
+      "label": "日本の喫煙の今（20歳以上）",
+      "cards": [
+        {
+          "name": "喫煙率",
+          "value": "14.8%",
+          "sub": "男性24.5%<br>女性6.5%"
+        },
+        {
+          "name": "喫煙者のうち<br>やめたい人",
+          "value": "18.6%",
+          "sub": "男性17.2%<br>女性23.1%",
+          "tone": "muted"
+        }
+      ],
+      "src": "厚生労働省 令和6年 国民健康・栄養調査"
+    },
+    {
+      "type": "compare",
+      "label": "治療9〜12週に禁煙が続いた人（%）",
+      "bars": [
+        {
+          "name": "プラセボ",
+          "value": 39.5,
+          "tone": "muted"
+        },
+        {
+          "name": "バレニクリン",
+          "value": 65.4,
+          "tone": "accent"
+        }
+      ],
+      "caption": "オッズ比<b>2.98</b>（1日2回1mg）",
+      "note": "ニコチン依存の日本の喫煙者515人",
+      "illustration": "pill",
+      "src": "Nakamura M, et al. Clin Ther 2007｜PMID 17692720"
+    },
+    {
+      "type": "compare",
+      "label": "9〜24週に禁煙が続いた人（%）",
+      "bars": [
+        {
+          "name": "通常の治療",
+          "value": 50.5,
+          "tone": "muted"
+        },
+        {
+          "name": "＋治療アプリ",
+          "value": 63.9,
+          "tone": "accent"
+        }
+      ],
+      "caption": "オッズ比<b>1.73</b>（584人）",
+      "note": "薬と面談の禁煙治療にアプリを上乗せ",
+      "src": "Masaki K, et al. NPJ Digit Med 2020｜PMID 32195370"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "薬もアプリも",
+        "禁煙を後押し"
+      ],
+      "take": "やめたいと思ったら<br>禁煙外来で相談しよう",
+      "src": "厚生労働省 国民健康・栄養調査 ／ PMID 17692720 ／ PMID 32195370 ／ PMDA"
+    }
+  ],
+  "narration": [
+    "日本の禁煙治療、薬やアプリの効果は？",
+    "日本の喫煙率は十四・八パーセントです。",
+    "日本の試験では、バレニクリンで禁煙が続いた人が六十五・四パーセント。",
+    "治療アプリの上乗せでも、禁煙が続いた人が増えました。",
+    "やめたいと思ったら、禁煙外来で相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "20",
+      "source": "MHLW-kenkoeiyo2024",
+      "quote": "図 16 現在習慣的に喫煙している者の割合（20 歳以上、性・年齢階級別、全国補正値）"
+    },
+    {
+      "scene": 1,
+      "value": "14.8",
+      "source": "MHLW-kenkoeiyo2024",
+      "quote": "現在習慣的に喫煙している者の割合は 14.8%であり、男女別にみると、男性 24.5%、女性"
+    },
+    {
+      "scene": 1,
+      "value": "24.5",
+      "source": "MHLW-kenkoeiyo2024",
+      "quote": "現在習慣的に喫煙している者の割合は 14.8%であり、男女別にみると、男性 24.5%、女性"
+    },
+    {
+      "scene": 1,
+      "value": "6.5",
+      "source": "MHLW-kenkoeiyo2024",
+      "quote": "女性 6.5%である。年齢階級別にみると"
+    },
+    {
+      "scene": 1,
+      "value": "18.6",
+      "source": "MHLW-kenkoeiyo2024",
+      "quote": "現在習慣的に喫煙している者のうち、たばこをやめたいと思う者の割合は 18.6%であり"
+    },
+    {
+      "scene": 1,
+      "value": "17.2",
+      "source": "MHLW-kenkoeiyo2024",
+      "quote": "女別にみると、男性 17.2%、女性 23.1%である。"
+    },
+    {
+      "scene": 1,
+      "value": "23.1",
+      "source": "MHLW-kenkoeiyo2024",
+      "quote": "女別にみると、男性 17.2%、女性 23.1%である。"
+    },
+    {
+      "scene": 2,
+      "value": "9",
+      "source": "PMID 17692720",
+      "quote": "during the last 4 weeks of treatment (weeks 9-12)"
+    },
+    {
+      "scene": 2,
+      "value": "12",
+      "source": "PMID 17692720",
+      "quote": "during the last 4 weeks of treatment (weeks 9-12)"
+    },
+    {
+      "scene": 2,
+      "value": "39.5",
+      "source": "PMID 17692720",
+      "quote": "The CAR for weeks 9-12 was significantly higher for all doses of varenicline compared with placebo (39.5% [51/129])."
+    },
+    {
+      "scene": 2,
+      "value": "65.4",
+      "source": "PMID 17692720",
+      "quote": "The highest CAR of 65.4% (85/130) was achieved with varenicline 1 mg BID (odds ratio [OR] [95% CI] = 2.98 [1.78-4.99]; P < 0.001)."
+    },
+    {
+      "scene": 2,
+      "value": "2.98",
+      "source": "PMID 17692720",
+      "quote": "The highest CAR of 65.4% (85/130) was achieved with varenicline 1 mg BID (odds ratio [OR] [95% CI] = 2.98 [1.78-4.99]; P < 0.001)."
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "source": "PMID 17692720",
+      "quote": "The highest CAR of 65.4% (85/130) was achieved with varenicline 1 mg BID"
+    },
+    {
+      "scene": 2,
+      "value": "2",
+      "from": "BID",
+      "derivation": "1 mg BID（1日2回）→ 1日2回1mg",
+      "source": "PMID 17692720",
+      "quote": "The highest CAR of 65.4% (85/130) was achieved with varenicline 1 mg BID"
+    },
+    {
+      "scene": 2,
+      "value": "515",
+      "source": "PMID 17692720",
+      "quote": "Of 618 subjects who received treatment, 515 (83.3%) were classified as nicotine dependent (scoring >or=5 on the Tobacco Dependence Screener), and constituted the primary analysis group."
+    },
+    {
+      "scene": 3,
+      "value": "9",
+      "source": "PMID 32195370",
+      "quote": "CAR from weeks 9 to 24 in the intervention group was significantly higher than that in the control group (63.9% vs. 50.5%; odds ratio [OR], 1.73"
+    },
+    {
+      "scene": 3,
+      "value": "24",
+      "source": "PMID 32195370",
+      "quote": "CAR from weeks 9 to 24 in the intervention group was significantly higher than that in the control group (63.9% vs. 50.5%; odds ratio [OR], 1.73"
+    },
+    {
+      "scene": 3,
+      "value": "50.5",
+      "source": "PMID 32195370",
+      "quote": "CAR from weeks 9 to 24 in the intervention group was significantly higher than that in the control group (63.9% vs. 50.5%; odds ratio [OR], 1.73"
+    },
+    {
+      "scene": 3,
+      "value": "63.9",
+      "source": "PMID 32195370",
+      "quote": "CAR from weeks 9 to 24 in the intervention group was significantly higher than that in the control group (63.9% vs. 50.5%; odds ratio [OR], 1.73"
+    },
+    {
+      "scene": 3,
+      "value": "1.73",
+      "source": "PMID 32195370",
+      "quote": "CAR from weeks 9 to 24 in the intervention group was significantly higher than that in the control group (63.9% vs. 50.5%; odds ratio [OR], 1.73"
+    },
+    {
+      "scene": 3,
+      "value": "584",
+      "source": "PMID 32195370",
+      "quote": "A total of 584 participants with nicotine dependence were recruited from October 2017 to January 2018"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 17692720",
+      "reason": "日本の喫煙者を対象にしたバレニクリンの多施設ランダム化比較試験（タイトルに Japanese smokers）"
+    },
+    {
+      "source": "PMID 32195370",
+      "reason": "日本の多施設ランダム化比較試験（慶應義塾大学ほか国内施設。CureApp SC の国内承認の根拠となった国内臨床試験）"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "バレニクリン（チャンピックス錠）",
+      "status": "approved",
+      "evidence": "PMDA 医療用医薬品情報検索：一般名バレニクリン酒石酸塩、チャンピックス錠0.5mg／1mg（ファイザー）、審査報告書 2008年01月25日「ニコチン依存症の喫煙者に対する禁煙の補助を効能・効果とする新有効成分含有医薬品」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/7990003 （sources/PMDA-varenicline.txt）。供給：厚労省「医療用医薬品供給状況報告」でチャンピックス錠0.5mg・1mgとも「①通常出荷」 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html （sources/MHLW-champix-supply.txt）"
+    },
+    {
+      "treatment": "禁煙治療アプリ（CureApp SC ニコチン依存症治療アプリ及びCOチェッカー）",
+      "status": "approved",
+      "evidence": "PMDA 2020年度承認品目一覧（新医療機器）：2020/8/21 承認、一般的名称「禁煙治療補助システム」、国内臨床試験成績、「従来の禁煙治療を実施する際に上乗せして使用することで、ニコチン依存症患者の禁煙治療の補助を行うアプリ及び患者の呼気一酸化炭素濃度を測定するCOチェッカー」 https://www.pmda.go.jp/files/000270841.pdf （sources/PMDA-cureapp.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本の禁煙治療、薬とアプリの効果は？【30秒でわかるエビデンス】",
+    "summary": "令和6年の国民健康・栄養調査では、20歳以上の喫煙率は14.8%、喫煙者のうちやめたい人は18.6%でした。日本の喫煙者を対象にした試験では、治療9〜12週に禁煙が続いた人はプラセボ39.5%に対しバレニクリン（1日2回1mg）65.4%。日本の多施設試験では、薬と面談の禁煙治療に治療アプリを上乗せすると、9〜24週に禁煙が続いた人が50.5%から63.9%に増えました。やめたいと思ったら禁煙外来で相談しましょう。",
+    "tags": [
+      "禁煙",
+      "禁煙外来",
+      "バレニクリン",
+      "治療アプリ",
+      "喫煙率",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#禁煙",
+      "#禁煙外来"
+    ]
+  }
+}

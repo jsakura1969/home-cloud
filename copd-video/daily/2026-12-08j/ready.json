@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-08j",
+  "topicId": "smoking-cessation-drugs",
+  "edition": "japan",
+  "number": 26,
+  "checks": [
+    "topic smoking-cessation-drugs（日本版）",
+    "日本のデータ 21 件",
+    "21 claims verified against 6 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.3 LUFS peak -1.1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-08T13:49:21.736Z"
+}
