@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-09",
+  "topicId": "bronchiectasis",
+  "edition": "world",
+  "number": 27,
+  "checks": [
+    "topic bronchiectasis",
+    "14 claims verified against 4 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.3 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-09T13:44:36.972Z"
+}

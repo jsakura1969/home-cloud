@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-09",
+  "edition": "world",
+  "topicId": "bronchiectasis",
+  "theme": "気管支拡張症の新しい薬",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "気管支拡張症",
+      "title": "新しい<br>飲み薬",
+      "sub": "大規模な試験<br>ASPENから"
+    },
+    {
+      "type": "compare",
+      "label": "増悪の回数（回/年）",
+      "bars": [
+        {
+          "name": "プラセボ",
+          "value": 1.29,
+          "tone": "muted"
+        },
+        {
+          "name": "ブレンソカチブ",
+          "value": 1.04,
+          "tone": "accent"
+        }
+      ],
+      "caption": "25mg群 比0.81（<b>約19%少ない</b>）",
+      "note": "1,721人・52週（主要評価項目）",
+      "illustration": "pill",
+      "src": "Chalmers JD, et al. N Engl J Med 2025（ASPEN）｜PMID 40267423"
+    },
+    {
+      "type": "duo",
+      "label": "1年間 増悪がなかった人",
+      "cards": [
+        {
+          "name": "ブレンソカチブ",
+          "value": "48.5%",
+          "sub": "1日1回<br>飲み薬"
+        },
+        {
+          "name": "プラセボ",
+          "value": "40.3%",
+          "sub": "偽薬",
+          "tone": "muted"
+        }
+      ],
+      "note": "副次評価項目",
+      "src": "Chalmers JD, et al. N Engl J Med 2025（ASPEN）｜PMID 40267423"
+    },
+    {
+      "type": "duo",
+      "label": "1秒量の低下（52週）",
+      "cards": [
+        {
+          "name": "ブレンソカチブ",
+          "value": "24ml",
+          "sub": "25mg群"
+        },
+        {
+          "name": "プラセボ",
+          "value": "62ml",
+          "sub": "偽薬",
+          "tone": "muted"
+        }
+      ],
+      "note": "副次評価項目。皮膚の過角化が多めに",
+      "src": "Chalmers JD, et al. N Engl J Med 2025（ASPEN）｜PMID 40267423"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "増悪を減らす",
+        "新しい飲み薬"
+      ],
+      "take": "日本では2026年に承認<br>主治医に相談しよう",
+      "src": "ASPEN 2025｜PMID 40267423 ／ PMDA 承認品目一覧"
+    }
+  ],
+  "narration": [
+    "気管支拡張症に、新しい飲み薬が登場しました。",
+    "大規模な試験で、増悪の回数が約十九パーセント少なくなりました。",
+    "一年間、増悪がなかった人も多くなりました。",
+    "肺機能の低下は小さめでしたが、皮膚の副作用が多めでした。",
+    "日本では承認済みです。主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "1.29",
+      "source": "PMID 40267423",
+      "quote": "1.04 in the 25-mg brensocatib group, and 1.29 in the placebo group"
+    },
+    {
+      "scene": 1,
+      "value": "1.04",
+      "source": "PMID 40267423",
+      "quote": "1.04 in the 25-mg brensocatib group, and 1.29 in the placebo group"
+    },
+    {
+      "scene": 1,
+      "value": "0.81",
+      "source": "PMID 40267423",
+      "quote": "0.81 [95% CI, 0.69 to 0.94; adjusted P = 0.005] with the 25-mg dose"
+    },
+    {
+      "scene": 1,
+      "value": "19",
+      "from": "0.81",
+      "derivation": "25mg群の率比 0.81 → 1−0.81＝19%少ない",
+      "source": "PMID 40267423",
+      "quote": "0.81 [95% CI, 0.69 to 0.94; adjusted P = 0.005] with the 25-mg dose"
+    },
+    {
+      "scene": 1,
+      "value": "25",
+      "source": "PMID 40267423",
+      "quote": "1.04 in the 25-mg brensocatib group, and 1.29 in the placebo group"
+    },
+    {
+      "scene": 1,
+      "value": "1721",
+      "source": "PMID 40267423",
+      "quote": "A total of 1721 patients (1680 adults and 41 adolescents) underwent randomization"
+    },
+    {
+      "scene": 1,
+      "value": "52",
+      "source": "PMID 40267423",
+      "quote": "The primary end point was the annualized rate of adjudicated pulmonary exacerbations over a 52-week period."
+    },
+    {
+      "scene": 2,
+      "value": "48.5",
+      "source": "PMID 40267423",
+      "quote": "In each brensocatib group, 48.5% of patients remained exacerbation-free at week 52, as compared with 40.3% in the placebo group"
+    },
+    {
+      "scene": 2,
+      "value": "40.3",
+      "source": "PMID 40267423",
+      "quote": "In each brensocatib group, 48.5% of patients remained exacerbation-free at week 52, as compared with 40.3% in the placebo group"
+    },
+    {
+      "scene": 3,
+      "value": "52",
+      "source": "PMID 40267423",
+      "quote": "At week 52, FEV_1_ had declined by 50 ml with the 10-mg dose, 24 ml with the 25-mg dose, and 62 ml with placebo"
+    },
+    {
+      "scene": 3,
+      "value": "24",
+      "source": "PMID 40267423",
+      "quote": "24 ml with the 25-mg dose, and 62 ml with placebo"
+    },
+    {
+      "scene": 3,
+      "value": "62",
+      "source": "PMID 40267423",
+      "quote": "24 ml with the 25-mg dose, and 62 ml with placebo"
+    },
+    {
+      "scene": 3,
+      "value": "25",
+      "source": "PMID 40267423",
+      "quote": "24 ml with the 25-mg dose"
+    },
+    {
+      "scene": 4,
+      "value": "2026",
+      "source": "PMDA-approval-list",
+      "quote": "2026.8.24   11    ブリヌスプリ錠25 mg"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "ブレンソカチブ（ブリヌスプリ錠25mg）",
+      "status": "approved",
+      "evidence": "PMDA 承認品目一覧（新医薬品）：2026.8.24 承認、ブリヌスプリ錠25 mg（ブレンソカチブ水和物、インスメッド）「非嚢胞性線維症性気管支拡張症を効能・効果とする新有効成分含有医薬品」 https://www.pmda.go.jp/files/000281577.pdf （sources/PMDA-approval-list.txt）。審査報告書：効能又は効果「非嚢胞性線維症性気管支拡張症」、用法及び用量「通常、成人及び12歳以上の小児には、ブレンソカチブとして25 mgを1日1回経口投与する」 https://www.pmda.go.jp/drugs/2026/P20260831001/150949000_30800AMX00304_A100_1.pdf （sources/PMDA-brensocatib.txt）。国内の用量は25mgのみ（ASPENの10mg群は国内用量ではないため、画面では25mg群の数字を使用）"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 2,
+      "value": "1",
+      "reason": "「1年間」「1日1回」は期間・回数の表現（数値データではない）"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "reason": "「1秒量」は検査の名前（数値データではない）"
+    }
+  ],
+  "youtube": {
+    "title": "気管支拡張症に新しい飲み薬？ASPEN試験【30秒でわかるエビデンス】",
+    "summary": "気管支拡張症の1,721人を対象にしたASPEN試験（52週）では、1日1回の飲み薬ブレンソカチブ25mgで増悪の回数が年1.04回となり、プラセボの1.29回より約19%少なくなりました（主要評価項目）。1年間増悪がなかった人は48.5%対40.3%、1秒量の低下は24mlと62ml（いずれも副次評価項目）。皮膚の過角化は多めでした。日本ではブリヌスプリ錠25mgとして2026年に承認されています。主治医に相談しましょう。",
+    "tags": [
+      "気管支拡張症",
+      "ブレンソカチブ",
+      "ブリヌスプリ",
+      "ASPEN試験",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#気管支拡張症",
+      "#呼吸器"
+    ]
+  }
+}
