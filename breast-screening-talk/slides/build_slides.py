@@ -120,7 +120,7 @@ def img(name, style=""):
     return f'<img src="data:image/png;base64,{b}" style="display:block;{style}" alt="">'
 
 
-SRC_R4 = "出典：広島市におけるがん検診の実施状況（令和4年度データ）、安佐南区役所提供（資料の図表をそのまま掲載）"
+SRC_R4 = "出典：広島市におけるがん検診の実施状況について（令和7年度資料、令和6年度データ）、安佐南区役所提供（資料の図表をそのまま掲載）"
 
 
 CSS = f"""
@@ -354,16 +354,16 @@ S.append(slide(15, "次の外来で、一人に一言",
 
 
 # ---- 資料スライド（区役所提供資料の図表をそのまま掲載） ----
-S.append(slide(16, "【資料】広島市のがん検診受診率の推移（平成30〜令和4年度）",
+S.append(slide(16, "【資料】広島市のがん検診受診率の推移（令和2〜6年度）",
     f'''<div style="width:100%;display:flex;flex-direction:column;align-items:center;gap:10px">
-    {img("r4_trend_graph.png","height:400px")}
-    {img("r4_trend_breast_table.png","width:860px")}</div>''',
+    {img("r6_trend_graph.png","height:400px")}
+    {img("r6_trend_breast_table.png","width:860px")}</div>''',
     SRC_R4 + "。乳がん検診の受診率は（前年度＋当該年度の受診者数）÷当該年度対象者数。"))
-S.append(slide(17, "【資料】乳がん検診の年代別受診率（令和4年度）",
-    f'''<div style="width:100%;display:flex;justify-content:center">{img("r4_age_breast.png","height:500px;border:1px solid #E3E5E9")}</div>''',
+S.append(slide(17, "【資料】乳がん検診の年代別受診率（令和6年度）",
+    f'''<div style="width:100%;display:flex;justify-content:center">{img("r6_age_breast.png","height:500px;border:1px solid #E3E5E9")}</div>''',
     SRC_R4 + "（⑵ がん検診の年代別・男女別受診率）"))
-S.append(slide(18, "【資料】乳がん検診の区別受診状況（令和4年度）",
-    f'''<div style="width:100%;display:flex;justify-content:center">{img("r4_ward_breast.png","height:540px")}</div>''',
+S.append(slide(18, "【資料】乳がん検診の区別受診状況（令和6年度）",
+    f'''<div style="width:100%;display:flex;justify-content:center">{img("r6_ward_breast.png","height:540px")}</div>''',
     SRC_R4 + "（⑶ がん検診の区別受診状況）"))
 S.append(slide(19, "【資料】広島市の女性のがん死亡数・がん罹患数",
     f'''<div style="width:100%;display:flex;flex-direction:column;gap:8px">
