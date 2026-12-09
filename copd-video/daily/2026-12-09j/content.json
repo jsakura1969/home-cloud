@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-09j",
+  "edition": "japan",
+  "topicId": "bronchiectasis",
+  "theme": "日本の気管支拡張症と新薬",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本の気管支拡張症",
+      "title": "新しい薬<br>日本人は？",
+      "sub": "全国の入院データと<br>PMDAの審査資料から"
+    },
+    {
+      "type": "duo",
+      "label": "入院の理由（呼吸器の病気）",
+      "cards": [
+        {
+          "name": "細菌性肺炎",
+          "value": "41.2%",
+          "sub": "最も多い"
+        },
+        {
+          "name": "気管支拡張症<br>の増悪",
+          "value": "20.8%",
+          "sub": "次に多い",
+          "tone": "muted"
+        }
+      ],
+      "note": "全国の入院データ（16,723人）",
+      "src": "Hagiwara A, et al. Pathogens 2024｜PMID 38921790"
+    },
+    {
+      "type": "compare",
+      "label": "日本人の増悪（回/年）",
+      "bars": [
+        {
+          "name": "プラセボ",
+          "value": 1.2,
+          "tone": "muted"
+        },
+        {
+          "name": "ブレンソカチブ25mg",
+          "value": 0.39,
+          "tone": "accent"
+        }
+      ],
+      "caption": "国際共同試験の<b>日本人87人</b>",
+      "note": "人数が少なく参考値（部分集団）",
+      "illustration": "pill",
+      "src": "PMDA 審査報告書（ASPEN試験 日本人部分集団）"
+    },
+    {
+      "type": "duo",
+      "label": "日本での承認（2026年）",
+      "cards": [
+        {
+          "name": "飲み方",
+          "value": "1日1回",
+          "sub": "25mgの錠剤"
+        },
+        {
+          "name": "対象",
+          "value": "12歳〜",
+          "sub": "成人と<br>12歳以上の小児",
+          "tone": "muted"
+        }
+      ],
+      "note": "非嚢胞性線維症性気管支拡張症",
+      "src": "PMDA 審査報告書・承認品目一覧"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "増悪を減らす",
+        "新しい選択肢"
+      ],
+      "take": "使えるかどうか<br>主治医に相談しよう",
+      "src": "PMID 38921790 ／ PMDA 審査報告書・承認品目一覧"
+    }
+  ],
+  "narration": [
+    "日本の気管支拡張症と、新しい薬です。",
+    "国内の入院では、細菌性肺炎が四十一・二パーセントで最多でした。",
+    "日本人の参加者では、増悪が一年に〇・三九回、プラセボは一・二回。",
+    "日本では二〇二六年に承認された、一日一回の飲み薬です。",
+    "使えるかどうか、主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "41.2",
+      "source": "PMID 38921790",
+      "quote": "The most common cause was respiratory diseases in 15,145 (71.1%) admissions, including bacterial pneumonia and the exacerbation of bronchiectasis in 6238 (41.2%) and 3151 (20.8%), respectively."
+    },
+    {
+      "scene": 1,
+      "value": "20.8",
+      "source": "PMID 38921790",
+      "quote": "The most common cause was respiratory diseases in 15,145 (71.1%) admissions, including bacterial pneumonia and the exacerbation of bronchiectasis in 6238 (41.2%) and 3151 (20.8%), respectively."
+    },
+    {
+      "scene": 1,
+      "value": "16723",
+      "from": "16,723",
+      "derivation": "16,723 patients → 16,723人",
+      "source": "PMID 38921790",
+      "quote": "In total, 21,300 hospitalisations of 16,723 patients with bronchiectasis were analysed."
+    },
+    {
+      "scene": 2,
+      "value": "1.2",
+      "source": "PMDA-brensocatib",
+      "quote": "PEx の年間発現率 [95% CI] c)1.04 [0.93, 1.16] 1.02 [0.91, 1.13] 1.29 [1.16, 1.43] 0.39 [0.20, 0.77] 0.45 [0.23, 0.89] 1.20 [0.73, 1.98]",
+      "from": "1.20",
+      "derivation": "1.20 → 1.2（表示の丸め、同じ値）"
+    },
+    {
+      "scene": 2,
+      "value": "0.39",
+      "source": "PMDA-brensocatib",
+      "quote": "PEx の年間発現率 [95% CI] c)1.04 [0.93, 1.16] 1.02 [0.91, 1.13] 1.29 [1.16, 1.43] 0.39 [0.20, 0.77] 0.45 [0.23, 0.89] 1.20 [0.73, 1.98]"
+    },
+    {
+      "scene": 2,
+      "value": "25",
+      "source": "PMDA-brensocatib",
+      "quote": "日本人部分集団は 87 例（本剤 25 mg 群 28 例、本剤 10 mg 群 30 例、プラセボ群 29"
+    },
+    {
+      "scene": 2,
+      "value": "87",
+      "source": "PMDA-brensocatib",
+      "quote": "日本人部分集団は 87 例（本剤 25 mg 群 28 例、本剤 10 mg 群 30 例、プラセボ群 29"
+    },
+    {
+      "scene": 3,
+      "value": "2026",
+      "source": "PMDA-approval-list",
+      "quote": "2026.8.24   11    ブリヌスプリ錠25 mg"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "from": "1 日 1 回",
+      "derivation": "1 日 1 回 → 1日1回",
+      "source": "PMDA-brensocatib",
+      "quote": "通常、成人及び 12 歳以上の小児には、ブレンソカチブとして 25 mg を 1 日 1 回経口投与する。"
+    },
+    {
+      "scene": 3,
+      "value": "25",
+      "from": "25 mg",
+      "derivation": "25 mg → 25mg",
+      "source": "PMDA-brensocatib",
+      "quote": "通常、成人及び 12 歳以上の小児には、ブレンソカチブとして 25 mg を 1 日 1 回経口投与する。"
+    },
+    {
+      "scene": 3,
+      "value": "12",
+      "from": "12 歳以上",
+      "derivation": "12 歳以上 → 12歳以上",
+      "source": "PMDA-brensocatib",
+      "quote": "通常、成人及び 12 歳以上の小児には、ブレンソカチブとして 25 mg を 1 日 1 回経口投与する。"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 38921790",
+      "reason": "日本の全国入院データベース（DPC）を使った研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "ブレンソカチブ（ブリヌスプリ錠25mg）",
+      "status": "approved",
+      "evidence": "PMDA 承認品目一覧（新医薬品）：2026.8.24 承認、ブリヌスプリ錠25 mg（ブレンソカチブ水和物、インスメッド）「非嚢胞性線維症性気管支拡張症を効能・効果とする新有効成分含有医薬品」 https://www.pmda.go.jp/files/000281577.pdf （sources/PMDA-approval-list.txt）。審査報告書：効能又は効果「非嚢胞性線維症性気管支拡張症」、用法及び用量「通常、成人及び12歳以上の小児には、ブレンソカチブとして25 mgを1日1回経口投与する」 https://www.pmda.go.jp/drugs/2026/P20260831001/150949000_30800AMX00304_A100_1.pdf （sources/PMDA-brensocatib.txt）。国内の用量は25mgのみ（ASPENの10mg群は国内用量ではないため、画面では25mg群の数字を使用）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本の気管支拡張症に新しい飲み薬 日本人のデータは？【30秒でわかるエビデンス】",
+    "summary": "日本の全国入院データ（16,723人）では、気管支拡張症の人の呼吸器の病気による入院の理由は細菌性肺炎が41.2%で最も多く、気管支拡張症の増悪が20.8%でした。国際共同試験ASPENの日本人87人（部分集団・参考値）では、増悪は年0.39回（ブレンソカチブ25mg）、プラセボは1.20回でした（PMDA審査報告書）。日本ではブリヌスプリ錠25mgとして2026年に承認され、12歳以上に1日1回飲む薬です。使えるかどうか主治医に相談しましょう。",
+    "tags": [
+      "気管支拡張症",
+      "ブレンソカチブ",
+      "ブリヌスプリ",
+      "日本",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#気管支拡張症",
+      "#呼吸器"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+PMID: 38921790
+Title: Medical Causes of Hospitalisation among Patients with Bronchiectasis: A Nationwide Study in Japan.
+Authors: Hagiwara A, Shuto H, Kudoh R, Omori S, Hiramatsu K, Kadota JI, Fushimi K, Komiya K
+Journal: Pathogens (Basel, Switzerland) (Pathogens)
+Year: 2024 (Jun 09); 13(6)
+DOI: 10.3390/pathogens13060492
+Source: PubMed (MCP get_article_metadata)
+
+Abstract:
+PURPOSE: Although the international guidelines for managing bronchiectasis are centred on preventing the exacerbation of bronchiectasis, the medical causes of admissions to hospital among patients with bronchiectasis have not been fully investigated.
+
+METHODS: This study targeted patients with bronchiectasis who were admitted to hospitals between April 2018 and March 2020 using the national inpatient database in Japan. The causes of hospitalisation and types of antibiotics used for hospitalised patients were recorded.
+
+RESULTS: In total, 21,300 hospitalisations of 16,723 patients with bronchiectasis were analysed. The most common cause was respiratory diseases in 15,145 (71.1%) admissions, including bacterial pneumonia and the exacerbation of bronchiectasis in 6238 (41.2%) and 3151 (20.8%), respectively. Antipseudomonal antibiotics were used in approximately 60% of patients with bacterial pneumonia who were administered antibiotic treatments and in approximately 50% of patients with the exacerbation of bronchiectasis.
+
+CONCLUSIONS: Bacterial pneumonia was the most frequent cause of hospitalisation, followed by the exacerbation of bronchiectasis, among patients with bronchiectasis. Physicians need to focus on the prevention of bacterial pneumonia in addition to the exacerbation of bronchiectasis in patients with bronchiectasis.

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09j",
+  "topicId": "bronchiectasis",
+  "edition": "japan",
+  "number": 27,
+  "checks": [
+    "topic bronchiectasis（日本版）",
+    "日本のデータ 11 件",
+    "11 claims verified against 3 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.6 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-09T13:48:42.429Z"
+}
