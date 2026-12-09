@@ -25,6 +25,6 @@ js = '''<script>
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
 })();
 </script>'''
-note = '<div class="deck-head"><b>元気な70代を取りこぼさない</b>　安佐地区 医師向け講演（2027年1月・15分）。1〜14枚目が本編、15〜18枚目は区役所提供資料の図表です。オレンジの「要確認」タグは講演前に確認が必要な箇所です。</div>'
+note = '<div class="deck-head"><b>元気な70代を取りこぼさない</b>　安佐地区 医師向け講演（2027年1月・15分）。1〜15枚目が本編、16〜19枚目は区役所提供資料の図表です。オレンジの「要確認」タグは講演前に確認が必要な箇所です。</div>'
 (HERE / 'slides_web.html').write_text(head.strip() + '\n' + extra + '\n' + note + '\n<div class="deck">\n' + frames + '\n</div>\n' + js + '\n')
 print(len(secs), 'slides')
