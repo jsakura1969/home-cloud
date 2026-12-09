@@ -4,7 +4,7 @@
 数値は 05_slides_text.md（文章係）と 04_local_data_asaminami.md（区役所データ）に準拠。
 """
 import pathlib, subprocess, sys, base64
-TOTAL = 19
+TOTAL = 18
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROSE, BLUE, GRAY, INK, MUTED, BG = "#C0395B", "#2F6DB5", "#B4B9C2", "#1F2A44", "#5B6475", "#FCFCFB"
@@ -291,20 +291,8 @@ S.append(slide(9, "75歳以上は、年齢でなく元気さで決める",
       <div class="band" style="font-size:24px">余命10年以上の元気な方に、利益と害を話して勧める</div></div>''',
     "García-Albéniz X, et al. Ann Intern Med, 2020（観察研究、余命10年以上が対象。70〜74歳：8年で1000人あたり−1.0人［95%CI −2.3〜0.1］）／Lee SJ, et al. BMJ, 2013／Demb J, et al. JNCI, 2020（29.8%／61.7%）／Richman IB, et al. Ann Intern Med, 2023（47%）"))
 
-# 10 通院中
-S.append(slide(10, "通院中の患者さんこそ、検診を受けていない",
-    f'''<div style="width:100%">
-    <div style="font-size:20px;color:{MUTED};margin-bottom:8px">定期通院中の40歳以上の外来患者（1施設、189人）</div>
-    <div style="display:flex;height:84px;border-radius:10px;overflow:hidden;gap:2px">
-      <div style="width:31.8%;background:{GRAY};display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700">受診 31.8%</div>
-      <div style="width:68.2%;background:{ROSE};display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800;color:#fff">未受診 68.2%</div></div>
-    <div style="display:flex;gap:40px;margin-top:34px;align-items:center">
-      <div class="bubble" style="border-color:{ROSE};font-size:34px;font-weight:700;flex:1">「通院しているから、要らない」<span class="who" style="color:{ROSE};margin-top:8px">未受診の理由で最多：未受診者の 50.3%</span></div>
-      <div style="flex:1;font-size:26px;line-height:1.6">血圧や血糖は見ていても、<br><b>乳房は見ていない</b>。<br>だからこちらから聞く。</div></div></div>''',
-    "Takeda E, et al. Int J Gen Med, 2023（千葉県の地方病院1施設、40歳以上の定期外来患者、男女・がん種混合）。参考：内閣府「がん対策に関する世論調査」（令和5年）の未受診理由上位「心配なときはいつでも受診できる」「費用」「時間がない」（割合 "+chk()+"）"))
-
 # 11 医師の推奨
-S.append(slide(11, "医師に勧められないことが、未受診の大きな要因",
+S.append(slide(10, "医師に勧められないことが、未受診の大きな要因",
     f'''<div class="col">{bullets(["「医師に勧められていない」人は受診しにくい", "かかりつけ医がいないと受診しにくい", "先生方がいること自体が受診の条件"])}</div>
     <div class="col" style="text-align:center">
       <div class="bubble" style="font-size:30px;font-weight:800;border-color:{ROSE};margin-top:10px">「先生から言われなかったから」</div>
@@ -314,7 +302,7 @@ S.append(slide(11, "医師に勧められないことが、未受診の大きな
     "Schueler KM, et al. J Womens Health, 2008（221研究・約496万人、米国中心・横断研究主体。医師の推奨なし：受診の調整OR 0.16［0.08–0.33］、かかりつけ医なし：OR 0.41［0.32–0.53］）／Roetzheim RG, et al. J Am Geriatr Soc, 1995"))
 
 # 12 確認して勧める
-S.append(slide(12, "明日から① 外来で「確認して、勧める」",
+S.append(slide(11, "明日から① 外来で「確認して、勧める」",
     f'''<div style="width:100%">
     <div class="bubble"><span class="who">① まず確認</span>「前回の乳がん検診はいつでしたか？」</div>
     <div class="bubble"><span class="who">② 70〜74歳・元気な70代へ</span>「70歳を過ぎても受ける意味があります。広島市の検診なら<b>70歳以上は自己負担なし</b>ですよ」{chk()}</div>
@@ -323,7 +311,7 @@ S.append(slide(12, "明日から① 外来で「確認して、勧める」",
     "広島市の乳がん検診：70歳以上は証明書の提示で自己負担なし（令和8年度）"+chk("令和9年度の制度")+"。台本は実践の提案で、効果を直接検証したデータはない。"))
 
 # 13 予約まで
-S.append(slide(13, "明日から② その場で予約まで手伝う",
+S.append(slide(12, "明日から② その場で予約まで手伝う",
     f'''<div style="width:100%">
     <div style="display:flex;gap:18px">
       <div class="step"><div class="n">1</div><br>受診券の有無を確認<div style="font-size:18px;color:{MUTED};margin-top:10px">届くのは奇数年齢の方 {chk()}<br>「券が来ない＝対象外」の誤解に注意</div></div>
@@ -335,7 +323,7 @@ S.append(slide(13, "明日から② その場で予約まで手伝う",
     "広島市 乳がん検診の案内（受診券は受診時に必要）"+chk("令和9年度の送付対象・申込方法・安佐北区の実施機関")+"／Goossens MM, et al. Eur J Public Health, 2023（日時指定の招待：受診 RR 1.8〜2.3、絶対差 +4.4〜15.8ポイント）"))
 
 # 14 リマインド
-S.append(slide(14, "明日から③ リマインドで受診率は上がる",
+S.append(slide(13, "明日から③ リマインドで受診率は上がる",
     f'''<div class="col" style="flex:1.2"><div style="font-size:18px;color:{MUTED}">リマインダーなしと比べた受診率の上昇幅（中央値、ポイント）</div>
     {hbars([("電話など強化型",15.5),("リマインダー全体",12.3),("再受診",6.0),("文書のみ",4.5)], w=660, rowh=78, maxv=18, colors={"電話など強化型":ROSE}, labw=190, fmt="+{v}")}
     <div style="font-size:18px;color:{MUTED}">※高齢者に限った試験はほとんどない</div></div>
@@ -343,7 +331,7 @@ S.append(slide(14, "明日から③ リマインドで受診率は上がる",
     "The Community Guide, Cancer Screening: Client Reminders – Breast Cancer "+chk("数値更新")+"／Ferrari A, et al. Public Health Rev, 2025（44 RCT、OR 1.55［1.39–1.73］）／Scaioli G, et al. Eur J Cancer Prev, 2026"))
 
 # 15 まとめ
-S.append(slide(15, "次の外来で、一人に一言",
+S.append(slide(14, "次の外来で、一人に一言",
     f'''<div style="width:100%">
     <div style="display:flex;gap:18px;margin-bottom:10px">
       <div class="key" style="flex:1;margin:0"><div class="t">70〜74歳：<span style="color:{ROSE}">迷わず勧める</span></div></div>
@@ -354,18 +342,18 @@ S.append(slide(15, "次の外来で、一人に一言",
 
 
 # ---- 資料スライド（区役所提供資料の図表をそのまま掲載） ----
-S.append(slide(16, "【資料】広島市のがん検診受診率の推移（令和2〜6年度）",
+S.append(slide(15, "【資料】広島市のがん検診受診率の推移（令和2〜6年度）",
     f'''<div style="width:100%;display:flex;flex-direction:column;align-items:center;gap:10px">
     {img("r6_trend_graph.png","height:400px")}
     {img("r6_trend_breast_table.png","width:860px")}</div>''',
     SRC_R4 + "。乳がん検診の受診率は（前年度＋当該年度の受診者数）÷当該年度対象者数。"))
-S.append(slide(17, "【資料】乳がん検診の年代別受診率（令和6年度）",
+S.append(slide(16, "【資料】乳がん検診の年代別受診率（令和6年度）",
     f'''<div style="width:100%;display:flex;justify-content:center">{img("r6_age_breast.png","height:500px;border:1px solid #E3E5E9")}</div>''',
     SRC_R4 + "（⑵ がん検診の年代別・男女別受診率）"))
-S.append(slide(18, "【資料】乳がん検診の区別受診状況（令和6年度）",
+S.append(slide(17, "【資料】乳がん検診の区別受診状況（令和6年度）",
     f'''<div style="width:100%;display:flex;justify-content:center">{img("r6_ward_breast.png","height:540px")}</div>''',
     SRC_R4 + "（⑶ がん検診の区別受診状況）"))
-S.append(slide(19, "【資料】広島市の女性のがん死亡数・がん罹患数",
+S.append(slide(18, "【資料】広島市の女性のがん死亡数・がん罹患数",
     f'''<div style="width:100%;display:flex;flex-direction:column;gap:8px">
     <div style="font-size:18px;font-weight:700">⑵ がんの部位別死亡数（女性）</div>
     {img("r6_death_female.png","width:1040px")}
