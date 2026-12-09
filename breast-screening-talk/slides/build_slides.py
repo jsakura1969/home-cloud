@@ -3,7 +3,8 @@
 使い方: python3 build_slides.py  → slides.html と 高齢者乳がん検診_講演スライド.pdf
 数値は 05_slides_text.md（文章係）と 04_local_data_asaminami.md（区役所データ）に準拠。
 """
-import pathlib, subprocess, sys
+import pathlib, subprocess, sys, base64
+TOTAL = 19
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROSE, BLUE, GRAY, INK, MUTED, BG = "#C0395B", "#2F6DB5", "#B4B9C2", "#1F2A44", "#5B6475", "#FCFCFB"
@@ -20,7 +21,7 @@ def slide(n, title, body, foot=""):
   <h1>{title}</h1>
   <div class="body">{body}</div>
   {foot_html}
-  <div class="num">{n}/15</div>
+  <div class="num">{n}/{TOTAL}</div>
 </section>'''
 
 
@@ -114,6 +115,14 @@ def timeline(fixed=False):
     return "".join(s)
 
 
+def img(name, style=""):
+    b = base64.b64encode((HERE / "source_crops" / name).read_bytes()).decode()
+    return f'<img src="data:image/png;base64,{b}" style="display:block;{style}" alt="">'
+
+
+SRC_R4 = "出典：広島市におけるがん検診の実施状況（令和4年度データ）、安佐南区役所提供（資料の図表をそのまま掲載）"
+
+
 CSS = f"""
 @page {{ size: 1280px 720px; margin: 0; }}
 * {{ box-sizing: border-box; }}
@@ -162,7 +171,7 @@ S.append(f'''<section class="slide" style="background:linear-gradient(135deg,#FB
   <div style="font-size:34px;font-weight:700;color:{ROSE};margin-top:14px">― かかりつけ医の一言で乳がん検診へ</div>
   <div style="font-size:24px;color:{MUTED};margin-top:28px">高齢者の乳がん検診受診を増やすために医師ができること</div>
   <div style="font-size:24px;margin-top:70px">演者名・所属 {chk("要記入")}　／　COI：開示すべき利益相反なし {chk("要記入")}</div>
-  <div class="num">1/15</div>
+  <div class="num">1/{TOTAL}</div>
 </section>''')
 
 # 2 症例
@@ -342,6 +351,27 @@ S.append(slide(15, "次の外来で、一人に一言",
     {timeline(fixed=True)}
     <div style="text-align:center;font-size:44px;font-weight:800;margin-top:6px">「前回の乳がん検診はいつですか？」</div></div>''',
     "症例は説明のための架空の症例です。"))
+
+
+# ---- 資料スライド（区役所提供資料の図表をそのまま掲載） ----
+S.append(slide(16, "【資料】広島市のがん検診受診率の推移（平成30〜令和4年度）",
+    f'''<div style="width:100%;display:flex;flex-direction:column;align-items:center;gap:10px">
+    {img("r4_trend_graph.png","height:400px")}
+    {img("r4_trend_breast_table.png","width:860px")}</div>''',
+    SRC_R4 + "。乳がん検診の受診率は（前年度＋当該年度の受診者数）÷当該年度対象者数。"))
+S.append(slide(17, "【資料】乳がん検診の年代別受診率（令和4年度）",
+    f'''<div style="width:100%;display:flex;justify-content:center">{img("r4_age_breast.png","height:500px;border:1px solid #E3E5E9")}</div>''',
+    SRC_R4 + "（⑵ がん検診の年代別・男女別受診率）"))
+S.append(slide(18, "【資料】乳がん検診の区別受診状況（令和4年度）",
+    f'''<div style="width:100%;display:flex;justify-content:center">{img("r4_ward_breast.png","height:540px")}</div>''',
+    SRC_R4 + "（⑶ がん検診の区別受診状況）"))
+S.append(slide(19, "【資料】広島市の女性のがん死亡数・がん罹患数",
+    f'''<div style="width:100%;display:flex;flex-direction:column;gap:8px">
+    <div style="font-size:18px;font-weight:700">⑵ がんの部位別死亡数（女性）</div>
+    {img("r6_death_female.png","width:1040px")}
+    <div style="height:10px"></div>
+    {img("r6_incidence.png","width:760px")}</div>''',
+    "出典：広島市におけるがん検診の実施状況について（令和7年度資料）資料1、安佐南区役所提供（資料の表をそのまま掲載）。死亡数：人口動態統計／罹患数：全国がん登録広島県がん情報集計報告書（令和2年集計）"))
 
 html = f'''<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>高齢者乳がん検診 講演スライド</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
