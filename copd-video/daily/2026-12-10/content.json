@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-10",
+  "edition": "world",
+  "topicId": "pulmonary-embolism",
+  "theme": "肺塞栓症の飲み薬",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "肺塞栓症",
+      "title": "飲み薬で<br>治療する",
+      "sub": "大規模な試験<br>3つから"
+    },
+    {
+      "type": "duo",
+      "label": "再発した人の割合",
+      "cards": [
+        {
+          "name": "リバーロキサバン",
+          "value": "2.1%",
+          "sub": "飲み薬"
+        },
+        {
+          "name": "従来治療",
+          "value": "1.8%",
+          "sub": "注射→ワルファリン",
+          "tone": "muted"
+        }
+      ],
+      "note": "肺塞栓症4,832人で「劣らない」（主要評価項目）<br>※エノキサパリンの肺塞栓症治療は日本では未承認",
+      "src": "Büller HR, et al. N Engl J Med 2012（EINSTEIN-PE）｜PMID 22449293"
+    },
+    {
+      "type": "compare",
+      "label": "大出血した人（%）",
+      "bars": [
+        {
+          "name": "従来治療",
+          "value": 1.8,
+          "tone": "muted"
+        },
+        {
+          "name": "アピキサバン",
+          "value": 0.6,
+          "tone": "accent"
+        }
+      ],
+      "caption": "比0.31（<b>約7割少ない</b>）",
+      "note": "深部静脈血栓症を含む5,395人<br>※エノキサパリンの肺塞栓症治療は日本では未承認",
+      "illustration": "pill",
+      "src": "Agnelli G, et al. N Engl J Med 2013（AMPLIFY）｜PMID 23808982"
+    },
+    {
+      "type": "duo",
+      "label": "大出血などの出血",
+      "cards": [
+        {
+          "name": "エドキサバン",
+          "value": "8.5%",
+          "sub": "飲み薬"
+        },
+        {
+          "name": "ワルファリン",
+          "value": "10.3%",
+          "sub": "従来の飲み薬",
+          "tone": "muted"
+        }
+      ],
+      "note": "肺塞栓症3,319人を含む（主な安全性評価項目）<br>再発は3.2%対3.5%で劣らず",
+      "src": "Hokusai-VTE Investigators. N Engl J Med 2013｜PMID 23991658"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "飲み薬の",
+        "選択肢がある"
+      ],
+      "take": "3つとも日本で承認済み<br>出血に注意し主治医に相談",
+      "src": "PMID 22449293 ／ 23808982 ／ 23991658 ／ PMDA 承認品目一覧"
+    }
+  ],
+  "narration": [
+    "肺塞栓症の飲み薬、三つの試験です。",
+    "リバーロキサバンは、再発が従来治療に劣りませんでした。",
+    "アピキサバンでは、大出血が約七割少なくなりました。",
+    "エドキサバンも、ワルファリンより出血が少なめでした。",
+    "出血に注意し、主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "2.1",
+      "source": "PMID 22449293",
+      "quote": "with 50 events in the rivaroxaban group (2.1%) versus 44 events in the standard-therapy group (1.8%)"
+    },
+    {
+      "scene": 1,
+      "value": "1.8",
+      "source": "PMID 22449293",
+      "quote": "with 50 events in the rivaroxaban group (2.1%) versus 44 events in the standard-therapy group (1.8%)"
+    },
+    {
+      "scene": 1,
+      "value": "4832",
+      "source": "PMID 22449293",
+      "quote": "noninferiority trial involving 4832 patients who had acute symptomatic pulmonary embolism"
+    },
+    {
+      "scene": 2,
+      "value": "1.8",
+      "source": "PMID 23808982",
+      "quote": "Major bleeding occurred in 0.6% of patients who received apixaban and in 1.8% of those who received conventional therapy"
+    },
+    {
+      "scene": 2,
+      "value": "0.6",
+      "source": "PMID 23808982",
+      "quote": "Major bleeding occurred in 0.6% of patients who received apixaban and in 1.8% of those who received conventional therapy"
+    },
+    {
+      "scene": 2,
+      "value": "0.31",
+      "source": "PMID 23808982",
+      "quote": "relative risk, 0.31; 95% CI, 0.17 to 0.55; P<0.001 for superiority"
+    },
+    {
+      "scene": 2,
+      "value": "7",
+      "from": "0.31",
+      "derivation": "相対リスク 0.31 → 1−0.31＝0.69 → 約7割少ない",
+      "source": "PMID 23808982",
+      "quote": "relative risk, 0.31; 95% CI, 0.17 to 0.55; P<0.001 for superiority"
+    },
+    {
+      "scene": 2,
+      "value": "5395",
+      "source": "PMID 23808982",
+      "quote": "with conventional therapy (subcutaneous enoxaparin, followed by warfarin) in 5395 patients with acute venous thromboembolism"
+    },
+    {
+      "scene": 3,
+      "value": "8.5",
+      "source": "PMID 23991658",
+      "quote": "The safety outcome occurred in 349 patients (8.5%) in the edoxaban group and 423 patients (10.3%) in the warfarin group"
+    },
+    {
+      "scene": 3,
+      "value": "10.3",
+      "source": "PMID 23991658",
+      "quote": "The safety outcome occurred in 349 patients (8.5%) in the edoxaban group and 423 patients (10.3%) in the warfarin group"
+    },
+    {
+      "scene": 3,
+      "value": "3319",
+      "source": "PMID 23991658",
+      "quote": "A total of 4921 patients presented with deep-vein thrombosis, and 3319 with a pulmonary embolism."
+    },
+    {
+      "scene": 3,
+      "value": "3.2",
+      "source": "PMID 23991658",
+      "quote": "which occurred in 130 patients in the edoxaban group (3.2%) and 146 patients in the warfarin group (3.5%)"
+    },
+    {
+      "scene": 3,
+      "value": "3.5",
+      "source": "PMID 23991658",
+      "quote": "which occurred in 130 patients in the edoxaban group (3.2%) and 146 patients in the warfarin group (3.5%)"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "リバーロキサバン（イグザレルト錠10mg・15mg）",
+      "status": "approved",
+      "evidence": "PMDA 2015年度承認品目一覧：H27.9.24 イグザレルト錠10mg・15mg 一変「深部静脈血栓症及び肺血栓塞栓症の治療及び再発抑制の効能・効果を追加」 https://www.pmda.go.jp/files/000233677.pdf （sources/PMDA-approval-2015.txt）"
+    },
+    {
+      "treatment": "アピキサバン（エリキュース錠2.5mg・5mg）",
+      "status": "approved",
+      "evidence": "PMDA 2015年度承認品目一覧：H27.12.21 エリキュース錠2.5mg・5mg 一変「静脈血栓塞栓症（深部静脈血栓症及び肺血栓塞栓症）の治療及び再発抑制の効能・効果を追加」 https://www.pmda.go.jp/files/000233677.pdf （sources/PMDA-approval-2015.txt）"
+    },
+    {
+      "treatment": "エドキサバン（リクシアナ錠）",
+      "status": "approved",
+      "evidence": "PMDA 2014年度承認品目一覧：H26.9.26 リクシアナ錠15mg・30mg 一変／60mg 承認「静脈血栓塞栓症（深部静脈血栓症及び肺血栓塞栓症）の治療及び再発抑制の効能・効果を追加」 https://www.pmda.go.jp/files/000205149.pdf （sources/PMDA-approval-2014.txt）"
+    },
+    {
+      "treatment": "ワルファリン（ワーファリン錠）",
+      "status": "approved",
+      "evidence": "厚生労働省通知（平成22年8月30日）：ワーファリン錠 効能・効果「血栓塞栓症(静脈血栓症、心筋梗塞症、肺塞栓症、脳塞栓症、緩徐に進行する脳血栓症等)の治療及び予防」 https://www.mhlw.go.jp/web/t_doc?dataId=00tb6361&dataType=1&pageNo=1 （sources/MHLW-warfarin.txt）"
+    },
+    {
+      "treatment": "エノキサパリン（EINSTEIN-PE・AMPLIFY の対照群の初期治療）",
+      "status": "not-approved",
+      "scene": 1,
+      "note": "※エノキサパリンの肺塞栓症治療は日本では未承認",
+      "evidence": "国内ではクレキサン皮下注キット2000IU が術後・腹部手術時の静脈血栓塞栓症の予防（発症抑制）で承認（PMDA 2007年度・2008年度承認品目一覧 https://www.pmda.go.jp/files/000160955.pdf https://www.pmda.go.jp/files/000160211.pdf 、sources/PMDA-enoxaparin.txt）。肺塞栓症の治療の適応は確認できないため未承認として注釈。scene 2 にも同じ注釈を表示"
+    },
+    {
+      "treatment": "エノキサパリン（AMPLIFY の対照群）",
+      "status": "not-approved",
+      "scene": 2,
+      "note": "※エノキサパリンの肺塞栓症治療は日本では未承認",
+      "evidence": "同上（sources/PMDA-enoxaparin.txt）"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "3",
+      "reason": "「試験3つ」は紹介する試験の数（数値データではない）"
+    },
+    {
+      "scene": 4,
+      "value": "3",
+      "reason": "「3つとも」は紹介した薬の数（数値データではない）"
+    }
+  ],
+  "youtube": {
+    "title": "肺塞栓症は飲み薬で治療できる？3つの大規模試験【30秒でわかるエビデンス】",
+    "summary": "肺塞栓症の4,832人を対象にしたEINSTEIN-PE試験では、飲み薬リバーロキサバンの再発は2.1%で従来治療1.8%に劣りませんでした（主要評価項目）。AMPLIFY試験（5,395人）ではアピキサバンで大出血が0.6%対1.8%と少なく、Hokusai-VTE試験ではエドキサバンの出血が8.5%対10.3%でした。3剤とも日本で肺血栓塞栓症の治療と再発抑制に承認されています。対照群の注射薬エノキサパリンの肺塞栓症治療は日本では未承認です。出血に注意が必要な薬なので、主治医に相談しましょう。",
+    "tags": [
+      "肺塞栓症",
+      "エコノミークラス症候群",
+      "リバーロキサバン",
+      "アピキサバン",
+      "エドキサバン",
+      "抗凝固薬"
+    ],
+    "hashtags": [
+      "#肺塞栓症",
+      "#呼吸器"
+    ]
+  }
+}
