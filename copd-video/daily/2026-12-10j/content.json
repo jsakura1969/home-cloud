@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-10j",
+  "edition": "japan",
+  "topicId": "pulmonary-embolism",
+  "theme": "日本の肺塞栓症の治療",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "肺塞栓症",
+      "title": "日本の<br>患者データ",
+      "sub": "全国の登録研究<br>COMMAND VTE"
+    },
+    {
+      "type": "stat",
+      "label": "急性の静脈血栓塞栓症の登録",
+      "count": 5197,
+      "unit": "人",
+      "sub": "うち肺塞栓症は2,787人",
+      "note": "日本の31施設（2015〜2020年）",
+      "src": "Nishimoto Y, et al. J Thromb Haemost 2024｜PMID 38944241 ／ Ikeda N, et al. J Am Heart Assoc 2024｜PMID 39435728"
+    },
+    {
+      "type": "duo",
+      "label": "がんのある人に使われた飲み薬",
+      "cards": [
+        { "name": "エドキサバン", "value": "54%", "sub": "643人" },
+        { "name": "リバーロ<br>キサバン", "value": "25%", "sub": "297人" },
+        { "name": "アピキサバン", "value": "22%", "sub": "257人", "tone": "muted" }
+      ],
+      "note": "がんのある1,197人。5年の再発に差なし",
+      "illustration": "pill",
+      "src": "Sueta D, et al. Thromb Haemost 2024｜PMID 38684190"
+    },
+    {
+      "type": "stat",
+      "label": "3年までに慢性の肺高血圧と診断",
+      "big": "2.3%",
+      "sub": "急性肺塞栓症のあと<br>（CTEPH）",
+      "note": "女性・低酸素・右心負荷などで多い",
+      "src": "Ikeda N, et al. J Am Heart Assoc 2024｜PMID 39435728"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["飲み薬で治療", "その後も注意"],
+      "take": "3剤とも日本で承認（PMDA）<br>息切れが続けば主治医に",
+      "src": "COMMAND VTE Registry-2｜PMID 38944241 ／ 38684190 ／ 39435728 ／ PMDA 承認品目一覧"
+    }
+  ],
+  "narration": [
+    "日本の肺塞栓症の、登録研究を見てみます。",
+    "全国三十一施設で、約五千二百人が登録されました。",
+    "がんのある人では、エドキサバンが半分以上でした。",
+    "三年までに、二点三パーセントが慢性の肺高血圧に。",
+    "息切れが続くときは、主治医に相談しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "5197", "source": "PMID 38944241", "quote": "which enrolled 5197 consecutive acute symptomatic venous thromboembolism patients among 31 centers in Japan between January 2015 and August 2020" },
+    { "scene": 1, "value": "31", "source": "PMID 38944241", "quote": "which enrolled 5197 consecutive acute symptomatic venous thromboembolism patients among 31 centers in Japan between January 2015 and August 2020" },
+    { "scene": 1, "value": "2015", "source": "PMID 38944241", "quote": "which enrolled 5197 consecutive acute symptomatic venous thromboembolism patients among 31 centers in Japan between January 2015 and August 2020" },
+    { "scene": 1, "value": "2020", "source": "PMID 38944241", "quote": "which enrolled 5197 consecutive acute symptomatic venous thromboembolism patients among 31 centers in Japan between January 2015 and August 2020" },
+    { "scene": 1, "value": "2787", "source": "PMID 39435728", "quote": "Out of the 5197 patients with venous thromboembolism included in the COMMAND VTE Registry-2, 2787 were diagnosed with acute PE." },
+    { "scene": 2, "value": "54", "source": "PMID 38684190", "quote": "divided into the edoxaban (N = 643, 54%), rivaroxaban (N = 297, 25%), and apixaban (N = 257, 22%) groups" },
+    { "scene": 2, "value": "643", "source": "PMID 38684190", "quote": "divided into the edoxaban (N = 643, 54%), rivaroxaban (N = 297, 25%), and apixaban (N = 257, 22%) groups" },
+    { "scene": 2, "value": "25", "source": "PMID 38684190", "quote": "divided into the edoxaban (N = 643, 54%), rivaroxaban (N = 297, 25%), and apixaban (N = 257, 22%) groups" },
+    { "scene": 2, "value": "297", "source": "PMID 38684190", "quote": "divided into the edoxaban (N = 643, 54%), rivaroxaban (N = 297, 25%), and apixaban (N = 257, 22%) groups" },
+    { "scene": 2, "value": "22", "source": "PMID 38684190", "quote": "divided into the edoxaban (N = 643, 54%), rivaroxaban (N = 297, 25%), and apixaban (N = 257, 22%) groups" },
+    { "scene": 2, "value": "257", "source": "PMID 38684190", "quote": "divided into the edoxaban (N = 643, 54%), rivaroxaban (N = 297, 25%), and apixaban (N = 257, 22%) groups" },
+    { "scene": 2, "value": "1197", "source": "PMID 38684190", "quote": "Our study population comprised 1,197 patients with active cancer" },
+    { "scene": 2, "value": "5", "source": "PMID 38684190", "quote": "The cumulative 5-year incidence of recurrent VTE (9.3, 10.2, and 8.5%, respectively, p = 0.82)" },
+    { "scene": 3, "value": "2.3", "source": "PMID 39435728", "quote": "the cumulative diagnosis of CTEPH in routine clinical practice was 2.3% at 3 years" },
+    { "scene": 3, "value": "3", "source": "PMID 39435728", "quote": "the cumulative diagnosis of CTEPH in routine clinical practice was 2.3% at 3 years" }
+  ],
+  "japanStudies": [
+    { "source": "PMID 38944241", "reason": "COMMAND VTE Registry-2：日本の31施設の連続登録（2015〜2020年）" },
+    { "source": "PMID 39435728", "reason": "COMMAND VTE Registry-2：日本の31施設の急性肺塞栓症2,787人" },
+    { "source": "PMID 38684190", "reason": "COMMAND VTE Registry-2：日本の31施設のがん関連静脈血栓塞栓症" }
+  ],
+  "japan": [
+    { "treatment": "エドキサバン（リクシアナ錠）", "status": "approved", "evidence": "PMDA 2014年度承認品目一覧：H26.9.26 リクシアナ錠「静脈血栓塞栓症（深部静脈血栓症及び肺血栓塞栓症）の治療及び再発抑制の効能・効果を追加」 https://www.pmda.go.jp/files/000205149.pdf （sources/PMDA-approval-2014.txt）" },
+    { "treatment": "リバーロキサバン（イグザレルト錠10mg・15mg）", "status": "approved", "evidence": "PMDA 2015年度承認品目一覧：H27.9.24 イグザレルト錠10mg・15mg「深部静脈血栓症及び肺血栓塞栓症の治療及び再発抑制の効能・効果を追加」 https://www.pmda.go.jp/files/000233677.pdf （sources/PMDA-approval-2015.txt）" },
+    { "treatment": "アピキサバン（エリキュース錠2.5mg・5mg）", "status": "approved", "evidence": "PMDA 2015年度承認品目一覧：H27.12.21 エリキュース錠2.5mg・5mg「静脈血栓塞栓症（深部静脈血栓症及び肺血栓塞栓症）の治療及び再発抑制の効能・効果を追加」 https://www.pmda.go.jp/files/000233677.pdf （sources/PMDA-approval-2015.txt）" }
+  ],
+  "plainNumbers": [
+    { "scene": 4, "value": "3", "reason": "「3剤」は紹介した薬の数（数値データではない）" }
+  ],
+  "youtube": {
+    "title": "日本の肺塞栓症、治療はどうしている？登録研究【30秒でわかるエビデンス】",
+    "summary": "日本の31施設で急性の静脈血栓塞栓症5,197人を登録したCOMMAND VTE Registry-2（2015〜2020年）では、2,787人が肺塞栓症でした。がんのある1,197人ではエドキサバン54%、リバーロキサバン25%、アピキサバン22%が使われ、5年の再発に差はありませんでした。急性肺塞栓症のあと3年までに2.3%が慢性血栓塞栓性肺高血圧症と診断されています。3剤とも日本で肺血栓塞栓症の治療と再発抑制に承認されています。息切れが続くときは主治医に相談しましょう。",
+    "tags": ["肺塞栓症", "エコノミークラス症候群", "日本", "COMMAND VTE", "抗凝固薬", "CTEPH"],
+    "hashtags": ["#肺塞栓症", "#呼吸器"]
+  }
+}

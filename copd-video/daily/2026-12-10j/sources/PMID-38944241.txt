@@ -1,0 +1,18 @@
+PMID: 38944241
+Title: External validation of the Pulmonary Embolism-Syncope, Anemia, and Renal Dysfunction bleeding score for early major bleeding in patients with acute pulmonary embolism: from the COMMAND VTE Registry-2.
+Authors: Nishimoto Y, Yamashita Y, Morimoto T, Chatani R, Kaneda K, Ikeda N, Kobayashi Y, Ikeda S, Kim K, Inoko M, Takase T, Tsuji S, Oi M, Takada T, Otsui K, Sakamoto J, Ogihara Y, Inoue T, Usami S, Chen PM, Togi K, Koitabashi N, Hiramori S, Doi K, Mabuchi H, Tsuyuki Y, Murata K, Takabayashi K, Nakai H, Sueta D, Shioyama W, Dohke T, Nishikawa R, Sato Y, Watanabe T, Yamada T, Fukunami M, Kimura T, COMMAND VTE Registry-2 Investigators
+Journal: Journal of thrombosis and haemostasis : JTH (J Thromb Haemost)
+Year: 2024 (Oct); 22(10):2784-2796
+DOI: 10.1016/j.jtha.2024.06.011
+Source: PubMed (MCP get_article_metadata)
+
+Abstract:
+BACKGROUND: There is no established risk score for anticoagulant-related bleeding during the acute phase in patients with pulmonary embolism (PE). The PE-Syncope, Anemia, and Renal Dysfunction (PE-SARD) bleeding score was developed to predict early major bleeding but has not yet been fully externally validated.
+
+OBJECTIVES: To externally validate the PE-SARD bleeding score.
+
+METHODS: Using the COntemporary ManageMent AND outcomes in patients with Venous ThromboEmbolism (COMMAND VTE) Registry-2 database, which enrolled 5197 consecutive acute symptomatic venous thromboembolism patients among 31 centers in Japan between January 2015 and August 2020, we identified acute PE patients. We divided them into 3 groups by the score: high-risk (>2.5 points), intermediate-risk (1-2.5 points), and low-risk (0 points). The discriminating and calibration performances of the score for 30-day major bleeding were assessed. Subgroup analyses based on active cancer were also performed.
+
+RESULTS: Of 2781 eligible patients, the high-risk group accounted for 557 patients (20%), intermediate-risk group for 1412 (51%), and low-risk group for 812 (29%). Major bleeding occurred in 121 patients within 30 days. The cumulative 30-day incidence of major bleeding substantially increased in the higher risk categories by the score (high-risk group, 8.2% [95% CI, 5.9%-10.5%]; intermediate-risk group, 4.6% [95% CI, 3.5%-5.7%]; and low-risk group, 1.8% [95% CI, 0.8%-2.7%]). The discriminating power of the score was modest with a C statistic of 0.65 (95% CI, 0.61-0.70), with a good calibration performance with a score of <4 points, except for that in active cancer patients.
+
+CONCLUSION: The PE-SARD bleeding score had a modest discriminating performance with a limited calibration performance in acute PE patients without active cancer.
