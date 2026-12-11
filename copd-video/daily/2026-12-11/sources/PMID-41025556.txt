@@ -1,0 +1,16 @@
+PMID: 41025556
+Title: Sotatercept for Pulmonary Arterial Hypertension within the First Year after Diagnosis.
+Authors: McLaughlin VV, Hoeper MM, Badesch DB, Ghofrani HA, Gibbs JSR, Gomberg-Maitland M, Preston IR, Souza R, Waxman AB, Kopeć G, Meyer G, Olsson KM, Fu W, Shi Y, Miller B, Kim SS, Mackenzie HS, Brambatti M, Patel MJ, Koglin J, Cornell AG, Humbert M,  
+Journal: The New England journal of medicine (N Engl J Med)
+Year: 2025 (Oct 23); 393(16):1599-1611
+DOI: 10.1056/NEJMoa2508170
+Source: PubMed (MCP get_article_metadata)
+
+Abstract:
+BACKGROUND: Sotatercept, an activin-signaling inhibitor, reduces morbidity and mortality among patients with long-standing pulmonary arterial hypertension. Its effects in patients with pulmonary arterial hypertension within the first year after diagnosis are unclear.
+
+METHODS: In this phase 3 trial, we enrolled adult patients with World Health Organization functional class II or III pulmonary arterial hypertension who had received the diagnosis less than 1 year earlier, had an intermediate or high risk of death, and were receiving double or triple background therapy. Patients were randomly assigned to receive add-on therapy with subcutaneous sotatercept (starting dose, 0.3 mg per kilogram of body weight; escalated to target dose, 0.7 mg per kilogram) or placebo every 21 days. The primary end point was clinical worsening, a composite of death from any cause, unplanned hospitalization lasting at least 24 hours for worsening of pulmonary arterial hypertension, atrial septostomy, lung transplantation, or deterioration in performance in exercise testing due to pulmonary arterial hypertension, assessed in a time-to-first-event analysis.
+
+RESULTS: The trial was stopped early owing to loss of clinical equipoise after the reporting of positive results from previous sotatercept trials. A total of 320 patients were included (160 each in the sotatercept and placebo groups). The median duration of follow-up was 13.2 months. At least one primary end-point event occurred in 17 patients (10.6%) in the sotatercept group and in 59 patients (36.9%) in the placebo group (hazard ratio, 0.24; 95% confidence interval, 0.14 to 0.41; P<0.001). Deterioration in performance in exercise testing due to pulmonary arterial hypertension occurred in 8 patients (5.0%) in the sotatercept group and in 46 patients (28.8%) in the placebo group; unplanned hospitalization for worsening of pulmonary arterial hypertension occurred in 3 patients (1.9%) and 14 patients (8.8%), respectively; and death from any cause occurred in 7 patients (4.4%) and 6 patients (3.8%). No cases of atrial septostomy or lung transplantation occurred. The most common adverse events with sotatercept were epistaxis (31.9%) and telangiectasia (26.2%).
+
+CONCLUSIONS: Among adults with pulmonary arterial hypertension who had received the diagnosis less than 1 year earlier, the addition of sotatercept to background therapy resulted in a lower risk of clinical worsening than placebo. (Funded by Merck Sharp and Dohme, a subsidiary of Merck [Rahway, NJ]; HYPERION ClinicalTrials.gov number, NCT04811092.).

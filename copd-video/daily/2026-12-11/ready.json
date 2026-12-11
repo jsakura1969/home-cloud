@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-11",
+  "topicId": "pulmonary-hypertension",
+  "edition": "world",
+  "number": 29,
+  "checks": [
+    "topic pulmonary-hypertension",
+    "14 claims verified against 5 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.4 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-11T13:40:41.376Z"
+}

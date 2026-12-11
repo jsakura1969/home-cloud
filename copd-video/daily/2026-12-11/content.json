@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-11",
+  "edition": "world",
+  "topicId": "pulmonary-hypertension",
+  "theme": "肺高血圧症の新しい治療",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "肺動脈性肺高血圧症",
+      "title": "新しい<br>注射薬",
+      "sub": "ソタテルセプトの<br>大規模な試験から"
+    },
+    {
+      "type": "compare",
+      "label": "6分間歩行距離の変化（m）",
+      "bars": [
+        {
+          "name": "プラセボ",
+          "value": 1.0,
+          "tone": "muted"
+        },
+        {
+          "name": "ソタテルセプト",
+          "value": 34.4,
+          "tone": "accent"
+        }
+      ],
+      "caption": "差は<b>40.8m</b>（主要評価項目）",
+      "note": "323人・24週（中央値）",
+      "illustration": "injection",
+      "src": "Hoeper MM, et al. N Engl J Med 2023（STELLAR）｜PMID 36877098"
+    },
+    {
+      "type": "duo",
+      "label": "死亡・肺移植・悪化で入院",
+      "cards": [
+        {
+          "name": "ソタテルセプト",
+          "value": "17.4%",
+          "sub": "3週ごとに<br>皮下注射"
+        },
+        {
+          "name": "プラセボ",
+          "value": "54.7%",
+          "sub": "偽薬",
+          "tone": "muted"
+        }
+      ],
+      "note": "死亡リスクが高い172人（主要評価項目）",
+      "src": "Humbert M, et al. N Engl J Med 2025（ZENITH）｜PMID 40167274"
+    },
+    {
+      "type": "duo",
+      "label": "診断1年以内：病状の悪化",
+      "cards": [
+        {
+          "name": "ソタテルセプト",
+          "value": "10.6%",
+          "sub": "320人の試験"
+        },
+        {
+          "name": "プラセボ",
+          "value": "36.9%",
+          "sub": "偽薬",
+          "tone": "muted"
+        }
+      ],
+      "note": "主要評価項目。鼻血・毛細血管拡張が多め",
+      "src": "HYPERION 2025（N Engl J Med）｜PMID 41025556"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "悪化を減らす",
+        "新しい注射薬"
+      ],
+      "take": "日本では2025年に承認<br>主治医に相談しよう",
+      "src": "STELLAR／ZENITH／HYPERION｜PMID 36877098 ／ PMDA 承認品目一覧"
+    }
+  ],
+  "narration": [
+    "肺高血圧症の、新しい注射薬です。",
+    "六分間歩く距離が、四十点八メートル延びました。",
+    "死亡リスクが高い人で、死亡や入院が減りました。",
+    "診断一年以内でも悪化が減り、鼻血などは多めでした。",
+    "日本では承認済みです。主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "1",
+      "source": "PMID 36877098",
+      "quote": "1.0 m (95% CI, -0.3 to 3.5) in the placebo group"
+    },
+    {
+      "scene": 1,
+      "value": "34.4",
+      "source": "PMID 36877098",
+      "quote": "The median change from baseline at week 24 in the 6-minute walk distance was 34.4 m (95% confidence interval [CI], 33.0 to 35.5) in the sotatercept group"
+    },
+    {
+      "scene": 1,
+      "value": "40.8",
+      "source": "PMID 36877098",
+      "quote": "The Hodges-Lehmann estimate of the difference between the sotatercept and placebo groups in the change from baseline at week 24 in the 6-minute walk distance was 40.8 m (95% CI, 27.5 to 54.1; P<0.001)"
+    },
+    {
+      "scene": 1,
+      "value": "323",
+      "from": "163",
+      "derivation": "ソタテルセプト群163人＋プラセボ群160人＝323人",
+      "source": "PMID 36877098",
+      "quote": "A total of 163 patients were assigned to receive sotatercept and 160 to receive placebo."
+    },
+    {
+      "scene": 1,
+      "value": "24",
+      "source": "PMID 36877098",
+      "quote": "The primary end point was the change from baseline at week 24 in the 6-minute walk distance."
+    },
+    {
+      "scene": 2,
+      "value": "17.4",
+      "source": "PMID 40167274",
+      "quote": "At least one primary end-point event occurred in 15 patients (17.4%) in the sotatercept group and in 47 patients (54.7%) in the placebo group"
+    },
+    {
+      "scene": 2,
+      "value": "54.7",
+      "source": "PMID 40167274",
+      "quote": "At least one primary end-point event occurred in 15 patients (17.4%) in the sotatercept group and in 47 patients (54.7%) in the placebo group"
+    },
+    {
+      "scene": 2,
+      "value": "172",
+      "source": "PMID 40167274",
+      "quote": "A total of 172 patients were included (86 each in the sotatercept and placebo groups)."
+    },
+    {
+      "scene": 2,
+      "value": "3",
+      "source": "PMID 40167274",
+      "quote": "to receive add-on sotatercept (starting dose, 0.3 mg per kilogram of body weight; escalated to target dose, 0.7 mg per kilogram) or placebo every 3 weeks"
+    },
+    {
+      "scene": 3,
+      "value": "10.6",
+      "source": "PMID 41025556",
+      "quote": "At least one primary end-point event occurred in 17 patients (10.6%) in the sotatercept group and in 59 patients (36.9%) in the placebo group"
+    },
+    {
+      "scene": 3,
+      "value": "36.9",
+      "source": "PMID 41025556",
+      "quote": "At least one primary end-point event occurred in 17 patients (10.6%) in the sotatercept group and in 59 patients (36.9%) in the placebo group"
+    },
+    {
+      "scene": 3,
+      "value": "320",
+      "source": "PMID 41025556",
+      "quote": "A total of 320 patients were included (160 each in the sotatercept and placebo groups)."
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "source": "PMID 41025556",
+      "quote": "who had received the diagnosis less than 1 year earlier"
+    },
+    {
+      "scene": 4,
+      "value": "2025",
+      "source": "PMDA-approval-list",
+      "quote": "2025.6.24   24   エアウィン皮下注用45 mg"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "ソタテルセプト（エアウィン皮下注用45mg・60mg）",
+      "status": "approved",
+      "evidence": "PMDA 承認品目一覧（新医薬品 2025年度）：2025.6.24 承認、エアウィン皮下注用45 mg・同皮下注用60 mg（ソタテルセプト（遺伝子組換え）、MSD）「肺動脈性肺高血圧症を効能・効果とする新有効成分含有医薬品」 https://www.pmda.go.jp/files/000277965.pdf （sources/PMDA-approval-list.txt）。審査報告書：効能又は効果「肺動脈性肺高血圧症」、用法及び用量「通常、成人にはソタテルセプト（遺伝子組換え）として初回に 0.3 mg/kg を投与し、2 回目以降は 0.7 mg/kg に増量し、3 週間ごとに皮下投与する」 https://www.pmda.go.jp/drugs/2025/P20250623003/170050000_30700AMX00111_A100_1.pdf （sources/PMDA-sotatercept.txt）。試験の用量（0.3→0.7 mg/kg、3週ごと）は国内用法と同じ"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 1,
+      "value": "6",
+      "reason": "「6分間歩行距離」は検査の名前（数値データではない）"
+    }
+  ],
+  "youtube": {
+    "title": "肺高血圧症に新しい注射薬？ソタテルセプト【30秒でわかるエビデンス】",
+    "summary": "肺動脈性肺高血圧症の323人を対象にしたSTELLAR試験では、ソタテルセプトの追加で24週の6分間歩行距離がプラセボより40.8m延びました（主要評価項目）。死亡リスクが高い172人のZENITH試験では、死亡・肺移植・悪化による入院が17.4%対54.7%、診断1年以内の320人のHYPERION試験では、病状の悪化が10.6%対36.9%でした（いずれも主要評価項目）。鼻血や毛細血管拡張は多めでした。日本ではエアウィン皮下注用として2025年に承認されています。主治医に相談しましょう。",
+    "tags": [
+      "肺高血圧症",
+      "肺動脈性肺高血圧症",
+      "ソタテルセプト",
+      "エアウィン",
+      "STELLAR試験",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#肺高血圧症",
+      "#呼吸器"
+    ]
+  }
+}
