@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-12j",
+  "edition": "japan",
+  "topicId": "sarcoidosis",
+  "theme": "日本のサルコイドーシス",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "サルコイドーシス",
+      "title": "日本の<br>患者と治療",
+      "sub": "国の統計と<br>日本の研究から"
+    },
+    {
+      "type": "stat",
+      "label": "医療費助成を受ける人（指定難病）",
+      "count": 16467,
+      "unit": "人",
+      "sub": "サルコイドーシス",
+      "note": "2025年度末・受給者証の所持者数",
+      "src": "e-Stat 令和7年度 衛生行政報告例（厚生労働省）"
+    },
+    {
+      "type": "duo",
+      "label": "日本の患者 10,910人の特徴",
+      "cards": [
+        { "name": "女性の割合", "value": "68.8%", "sub": "患者のうち" },
+        { "name": "飲むステロイド", "value": "25.2%", "sub": "処方された人", "tone": "muted" }
+      ],
+      "note": "全国の保険請求データ（2021年度）",
+      "src": "Miyashita K, et al. Cureus 2025｜PMID 40452721"
+    },
+    {
+      "type": "duo",
+      "label": "肺炎のリスク（飲まない人と比べて）",
+      "cards": [
+        { "name": "累積5000mg以上", "value": "13.47倍", "sub": "飲むステロイド<br>多め" },
+        { "name": "累積1〜4999mg", "value": "5.87倍", "sub": "飲むステロイド<br>少なめ", "tone": "muted" }
+      ],
+      "note": "日本の観察研究（2281人）。因果関係は未確定",
+      "illustration": "pill",
+      "src": "Miyashita K, et al. Cureus 2025｜PMID 41141135"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["ステロイドは", "量と副作用に", "注意"],
+      "take": "治療するか・薬の量は<br>主治医に相談しよう",
+      "src": "e-Stat 衛生行政報告例 ／ PMID 40452721 ／ PMID 41141135 ／ PMDA 添付文書"
+    }
+  ],
+  "narration": [
+    "日本のサルコイドーシスの、患者と治療のデータです。",
+    "指定難病の助成を受ける人は、一万六千四百六十七人でした。",
+    "患者の約七割は女性で、飲むステロイドは約四人に一人でした。",
+    "飲んだ量が多いほど、肺炎のリスクが高い傾向でした。",
+    "治療するかや薬の量は、主治医に相談しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "16467", "source": "ESTAT-nanbyo2025", "quote": "サルコイドーシス,16467,1,5,57,367,1321,2767,4353,2557,5039" },
+    { "scene": 1, "value": "2025", "source": "ESTAT-nanbyo2025", "quote": "令和７年度（2025年度）,衛生行政報告例,令和７年度（2025年度）末現在," },
+    { "scene": 2, "value": "10,910", "source": "PMID 40452721", "quote": "Among 10,910 cases analyzed for clinical characteristics, 68.8% were female individuals" },
+    { "scene": 2, "value": "68.8", "source": "PMID 40452721", "quote": "Among 10,910 cases analyzed for clinical characteristics, 68.8% were female individuals" },
+    { "scene": 2, "value": "25.2", "source": "PMID 40452721", "quote": "Oral corticosteroids were prescribed to 25.2% of patients" },
+    { "scene": 2, "value": "2021", "source": "PMID 40452721", "quote": "The prevalence and cumulative incidence were calculated for fiscal year 2021 (FY2021)" },
+    { "scene": 3, "value": "13.47", "source": "PMID 41141135", "quote": "For pneumonia, HRs were 5.87 (95% CI: 4.43-7.79) and 13.47 (95% CI: 10.01-18.12), respectively." },
+    { "scene": 3, "value": "5.87", "source": "PMID 41141135", "quote": "For pneumonia, HRs were 5.87 (95% CI: 4.43-7.79) and 13.47 (95% CI: 10.01-18.12), respectively." },
+    { "scene": 3, "value": "5000", "source": "PMID 41141135", "quote": "in the 1-4999 mg group and 2.13 (95% CI: 1.01-4.48) in the ≥5000 mg group" },
+    { "scene": 3, "value": "1", "source": "PMID 41141135", "quote": "in the 1-4999 mg group and 2.13 (95% CI: 1.01-4.48) in the ≥5000 mg group" },
+    { "scene": 3, "value": "4999", "source": "PMID 41141135", "quote": "in the 1-4999 mg group and 2.13 (95% CI: 1.01-4.48) in the ≥5000 mg group" },
+    { "scene": 3, "value": "2281", "source": "PMID 41141135", "quote": "resulting in 2281 patients included in the analysis" }
+  ],
+  "japanStudies": [
+    { "source": "PMID 40452721", "reason": "日本の全国保険請求データベース（DeSC、約2000万人）の研究" },
+    { "source": "PMID 41141135", "reason": "日本の全国保険請求データベース（DeSC）の後ろ向きコホート研究" }
+  ],
+  "japan": [
+    {
+      "treatment": "飲むステロイド（プレドニゾロンなどの経口ステロイド）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書（プレドニゾロン錠「タケダ」5mg）の効能又は効果に「サルコイドーシス（但し、両側肺門リンパ節腫脹のみの場合を除く）」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/400061_2456001F1353_2_12 （sources/PMDA-prednisolone.txt）"
+    }
+  ],
+  "plainNumbers": [
+    { "scene": 1, "value": "7", "reason": "「令和7年度」は調査年度の名前（出典名）" }
+  ],
+  "youtube": {
+    "title": "日本のサルコイドーシス、患者数とステロイドの注意点【30秒でわかるエビデンス】",
+    "summary": "サルコイドーシスで指定難病の医療費助成を受ける人は、2025年度末で16,467人でした（e-Stat 衛生行政報告例）。日本の全国保険請求データの研究では、患者10,910人のうち女性が68.8%、飲むステロイドを処方された人は25.2%でした。別の日本の観察研究（2281人）では、飲むステロイドの累積量が多いほど肺炎のリスクが高い傾向でした（ハザード比 5.87、5000mg以上で13.47。因果関係は未確定）。治療するかや薬の量は主治医に相談しましょう。",
+    "tags": ["サルコイドーシス", "指定難病", "ステロイド", "プレドニゾロン", "呼吸器"],
+    "hashtags": ["#サルコイドーシス", "#呼吸器"]
+  }
+}

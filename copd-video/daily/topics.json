@@ -444,7 +444,13 @@
       "hint": "疫学レビュー、ステロイド治療のエビデンス 【日本：承認済み】ステロイド（プレドニゾロン等）は国内で使用可。その他の薬を出す場合はサルコイドーシスへの国内適応を個別確認",
       "date": "2026-12-12",
       "number": 30,
-      "video": "daily/2026-12-12/short.mp4"
+      "video": "daily/2026-12-12/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-12-12j",
+        "number": 30,
+        "video": "daily/2026-12-12j/short.mp4"
+      }
     },
     {
       "id": "long-covid-lung",
