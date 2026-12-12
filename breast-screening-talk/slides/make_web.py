@@ -4,7 +4,7 @@ import re, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 s = (HERE / 'slides.html').read_text()
 head = re.search(r'<head>(.*?)</head>', s, re.S).group(1).replace('<meta charset="utf-8">', '')
-head = head.replace('<title>高齢者乳がん検診 講演スライド</title>', '<title>元気な70代を取りこぼさない</title>\n<meta name="claude:viewport-fit-sides" content="cover">')
+head = head.replace('<title>高齢者乳がん検診 講演スライド</title>', '<title>安佐地区における高齢者の乳がん検診の実情</title>\n<meta name="claude:viewport-fit-sides" content="cover">')
 body = re.search(r'<body>(.*?)</body>', s, re.S).group(1)
 extra = '''<style>
 :root { --page:#E9EBEF; color-scheme: light; }
@@ -25,6 +25,6 @@ js = '''<script>
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
 })();
 </script>'''
-note = '<div class="deck-head"><b>元気な70代を取りこぼさない</b>　安佐地区 医師向け講演（2027年1月・15分）。1〜15枚目が本編、16〜19枚目は区役所提供資料の図表です。オレンジの「要確認」タグは講演前に確認が必要な箇所です。</div>'
+note = '<div class="deck-head"><b>安佐地区における高齢者の乳がん検診の実情</b>　安佐地区 医師向け講演（2027年1月・15分）。1〜15枚目が本編、16〜19枚目は区役所提供資料の図表です。オレンジの「要確認」タグは講演前に確認が必要な箇所です。</div>'
 (HERE / 'slides_web.html').write_text(head.strip() + '\n' + extra + '\n' + note + '\n<div class="deck">\n' + frames + '\n</div>\n' + js + '\n')
 print(len(secs), 'slides')

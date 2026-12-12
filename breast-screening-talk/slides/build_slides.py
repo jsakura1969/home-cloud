@@ -167,7 +167,7 @@ S = []
 # 1 タイトル
 S.append(f'''<section class="slide" style="background:linear-gradient(135deg,#FBF1F4 0%,{BG} 60%)">
   <div style="margin-top:150px;font-size:26px;color:{MUTED}">2027年1月　安佐地区 医師向け講演</div>
-  <div style="font-size:64px;font-weight:800;margin-top:14px">元気な70代を取りこぼさない</div>
+  <div style="font-size:54px;font-weight:800;margin-top:14px">安佐地区における高齢者の乳がん検診の実情</div>
   <div style="font-size:34px;font-weight:700;color:{ROSE};margin-top:14px">― かかりつけ医の一言で乳がん検診へ</div>
   <div style="font-size:24px;color:{MUTED};margin-top:28px">高齢者の乳がん検診受診を増やすために医師ができること</div>
   <div style="font-size:24px;margin-top:70px">演者名・所属 {chk("要記入")}　／　COI：開示すべき利益相反なし {chk("要記入")}</div>
