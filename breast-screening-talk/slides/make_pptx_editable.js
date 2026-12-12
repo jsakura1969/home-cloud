@@ -34,8 +34,8 @@ const SH = pres.shapes;
 const stripe = { rect: { x: 0, y: 0, w: P(12), h: 7.5, fill: { color: K.ROSE }, line: { color: K.ROSE, width: 0 } } };
 pres.defineSlideMaster({ // 1枚目：以前の講演（COPD ショートレクチャー）の1枚目に合わせた白背景
   title: 'TITLE', background: { color: K.WHITE },
-  objects: [{ placeholder: { options: { name: 'title', type: 'title', x: P(585), y: P(66), w: P(650), h: P(150),
-    fontSize: 32, bold: true, color: '000000', align: 'left', valign: 'middle', margin: 0 }, text: '演題' } }],
+  objects: [{ placeholder: { options: { name: 'title', type: 'title', x: P(110), y: P(90), w: P(1060), h: P(110),
+    fontSize: 36, bold: true, color: '000000', align: 'left', valign: 'middle', margin: 0 }, text: '演題' } }],
 });
 pres.defineSlideMaster({
   title: 'CONTENT', background: { color: K.BG },
@@ -158,10 +158,7 @@ function slot(s, label, o) {
   tx(s, label, { x: o.x, y: o.y, w: o.w, h: o.h, fs: o.fs || 18, c: K.MUTED, al: 'center', va: 'middle', name: o.name + '-label' });
 }
 let s = add('TITLE', '導入');
-s.addShape(SH.RECTANGLE, { x: P(35), y: P(64), w: P(523), h: P(146), fill: { color: HEX.PINK }, line: { color: HEX.PINK, width: 0 }, objectName: 'event-banner' });
-tx(s, '安佐地区 医師向け講演', { x: 58, y: 84, w: 480, h: 46, fs: 34, b: true, c: K.ROSE });
-tx(s, '2027年1月', { x: 58, y: 140, w: 480, h: 44, fs: 30, b: true, c: K.INK });
-s.addText('安佐地区における\n高齢者の乳がん検診の実情', { placeholder: 'title' });
+s.addText('安佐地区における高齢者の乳がん検診の実情', { placeholder: 'title' });
 slot(s, '写真を挿入\n（外観）', { x: 252, y: 245, w: 246, h: 357, name: 'photo-1' });
 slot(s, '写真を挿入\n（待合室）', { x: 530, y: 245, w: 524, h: 357, name: 'photo-2' });
 s.addText([...runs('令和9年1月　日（　）⟦日付⟧', { fontSize: FS(34) }), { text: '　櫻井 穣司', options: { fontSize: FS(34) } }],

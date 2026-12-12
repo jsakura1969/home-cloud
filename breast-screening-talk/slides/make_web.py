@@ -16,7 +16,7 @@ body { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: m
 .deck-head { max-width:1280px; margin:0 auto 14px; font-size:15px; color:#5B6475; line-height:1.6; }
 .deck-head b { color:#1F2A44; }
 </style>'''
-secs = re.findall(r'<section class="slide".*?</section>', body, re.S)
+secs = re.findall(r'<section class="slide[^"]*".*?</section>', body, re.S)
 frames = '\n'.join(f'<div class="frame">{x}</div>' for x in secs)
 js = '''<script>
 (function(){

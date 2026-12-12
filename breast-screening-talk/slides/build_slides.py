@@ -170,10 +170,7 @@ def slot(label, x, y, w, hh, fs=18):
     return (f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:{hh}px;background:#F1F2F4;border:1.5px dashed {GRAY};'
             f'display:flex;align-items:center;justify-content:center;text-align:center;font-size:{fs}px;color:{MUTED};line-height:1.4">{label}</div>')
 S.append(f'''<section class="slide title-slide" style="background:#fff;padding:0">
-  <div style="position:absolute;left:35px;top:64px;width:523px;height:146px;background:#F6E7EC;padding:20px 23px">
-    <div style="font-size:34px;font-weight:800;color:{ROSE}">安佐地区 医師向け講演</div>
-    <div style="font-size:30px;font-weight:800;margin-top:8px">2027年1月</div></div>
-  <div style="position:absolute;left:585px;top:66px;width:650px;height:150px;display:flex;align-items:center;font-size:43px;font-weight:800;color:#000;line-height:1.3">安佐地区における<br>高齢者の乳がん検診の実情</div>
+  <div style="position:absolute;left:110px;top:90px;width:1060px;height:110px;display:flex;align-items:center;font-size:48px;font-weight:800;color:#000">安佐地区における高齢者の乳がん検診の実情</div>
   {slot("写真を挿入<br>（外観）",252,245,246,357)}
   {slot("写真を挿入<br>（待合室）",530,245,524,357)}
   <div style="position:absolute;left:110px;top:630px;font-size:34px;color:#000">令和9年1月　日（　）{chk("日付")}　櫻井 穣司</div>
