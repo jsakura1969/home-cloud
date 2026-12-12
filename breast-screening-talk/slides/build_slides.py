@@ -130,6 +130,7 @@ body {{ margin:0; background:{BG}; color:{INK};
   font-family: "Noto Sans JP", "IPAPGothic", "IPAGothic", sans-serif; }}
 .slide {{ width:1280px; height:720px; position:relative; overflow:hidden; page-break-after: always;
   padding: 44px 64px 0 64px; background:{BG}; }}
+.title-slide::before {{ display:none; }}
 .slide::before {{ content:""; position:absolute; left:0; top:0; width:12px; height:100%; background:{ROSE}; }}
 h1 {{ margin:0 0 22px 0; font-size:38px; font-weight:800; letter-spacing:0.01em; line-height:1.25; }}
 .body {{ display:flex; gap:40px; align-items:flex-start; }}
@@ -164,14 +165,21 @@ h1 {{ margin:0 0 22px 0; font-size:38px; font-weight:800; letter-spacing:0.01em;
 
 S = []
 
-# 1 タイトル
-S.append(f'''<section class="slide" style="background:linear-gradient(135deg,#FBF1F4 0%,{BG} 60%)">
-  <div style="margin-top:150px;font-size:26px;color:{MUTED}">2027年1月　安佐地区 医師向け講演</div>
-  <div style="font-size:54px;font-weight:800;margin-top:14px">安佐地区における高齢者の乳がん検診の実情</div>
-  <div style="font-size:34px;font-weight:700;color:{ROSE};margin-top:14px">― かかりつけ医の一言で乳がん検診へ</div>
-  <div style="font-size:24px;color:{MUTED};margin-top:28px">高齢者の乳がん検診受診を増やすために医師ができること</div>
-  <div style="font-size:24px;margin-top:70px">演者名・所属 {chk("要記入")}　／　COI：開示すべき利益相反なし {chk("要記入")}</div>
-  <div class="num">1/{TOTAL}</div>
+# 1 タイトル（以前の講演の1枚目に合わせた配置。写真・ロゴは差し替え用の枠）
+def slot(label, x, y, w, hh, fs=18):
+    return (f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:{hh}px;background:#F1F2F4;border:1.5px dashed {GRAY};'
+            f'display:flex;align-items:center;justify-content:center;text-align:center;font-size:{fs}px;color:{MUTED};line-height:1.4">{label}</div>')
+S.append(f'''<section class="slide title-slide" style="background:#fff;padding:0">
+  <div style="position:absolute;left:35px;top:64px;width:523px;height:146px;background:#F6E7EC;padding:20px 23px">
+    <div style="font-size:34px;font-weight:800;color:{ROSE}">安佐地区 医師向け講演</div>
+    <div style="font-size:30px;font-weight:800;margin-top:8px">2027年1月</div></div>
+  <div style="position:absolute;left:585px;top:66px;width:650px;height:150px;display:flex;align-items:center;font-size:43px;font-weight:800;color:#000;line-height:1.3">安佐地区における<br>高齢者の乳がん検診の実情</div>
+  {slot("写真を挿入<br>（外観）",252,245,246,357)}
+  {slot("写真を挿入<br>（待合室）",530,245,524,357)}
+  <div style="position:absolute;left:110px;top:630px;font-size:34px;color:#000">令和9年1月　日（　）{chk("日付")}　櫻井 穣司</div>
+  <div style="position:absolute;left:112px;top:684px;font-size:15px;color:{MUTED}">COI：開示すべき利益相反なし {chk()}</div>
+  {slot("クリニックロゴを挿入",838,640,412,72,16)}
+  {slot("ロゴ",1186,18,60,54,13)}
 </section>''')
 
 # 2 症例

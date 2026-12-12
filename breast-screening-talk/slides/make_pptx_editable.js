@@ -32,10 +32,10 @@ const SH = pres.shapes;
 
 // ---------- レイアウト ----------
 const stripe = { rect: { x: 0, y: 0, w: P(12), h: 7.5, fill: { color: K.ROSE }, line: { color: K.ROSE, width: 0 } } };
-pres.defineSlideMaster({
-  title: 'TITLE', background: { color: K.BG },
-  objects: [stripe, { placeholder: { options: { name: 'title', type: 'title', x: P(64), y: P(190), w: P(1150), h: P(90),
-    fontSize: 40, bold: true, color: K.INK, align: 'left', valign: 'middle', margin: 0 }, text: '演題' } }],
+pres.defineSlideMaster({ // 1枚目：以前の講演（COPD ショートレクチャー）の1枚目に合わせた白背景
+  title: 'TITLE', background: { color: K.WHITE },
+  objects: [{ placeholder: { options: { name: 'title', type: 'title', x: P(585), y: P(66), w: P(650), h: P(150),
+    fontSize: 32, bold: true, color: '000000', align: 'left', valign: 'middle', margin: 0 }, text: '演題' } }],
 });
 pres.defineSlideMaster({
   title: 'CONTENT', background: { color: K.BG },
@@ -151,15 +151,24 @@ function add(layout, section) {
 const CUR = { sec: '' };
 const SRC_R6 = '出典：広島市におけるがん検診の実施状況について（令和7年度資料、令和6年度データ）、安佐南区役所提供（資料の図表をそのまま掲載）';
 
-// ===== 1 タイトル =====
+// ===== 1 タイトル（写真・ロゴは差し替え用の枠）=====
+function slot(s, label, o) {
+  s.addShape(SH.RECTANGLE, { x: P(o.x), y: P(o.y), w: P(o.w), h: P(o.h), fill: { color: 'F1F2F4' },
+    line: { color: K.GRAY, width: 1, dashType: 'dash' }, objectName: o.name });
+  tx(s, label, { x: o.x, y: o.y, w: o.w, h: o.h, fs: o.fs || 18, c: K.MUTED, al: 'center', va: 'middle', name: o.name + '-label' });
+}
 let s = add('TITLE', '導入');
-s.background = { color: K.BG };
-tx(s, '2027年1月　安佐地区 医師向け講演', { x: 64, y: 140, w: 1100, h: 40, fs: 26, c: K.MUTED });
-s.addText('安佐地区における高齢者の乳がん検診の実情', { placeholder: 'title' });
-tx(s, '― かかりつけ医の一言で乳がん検診へ', { x: 64, y: 290, w: 1100, h: 46, fs: 32, b: true, c: K.ROSE });
-tx(s, '高齢者の乳がん検診受診を増やすために医師ができること', { x: 64, y: 350, w: 1100, h: 36, fs: 24, c: K.MUTED });
-s.addText([...runs('演者名・所属⟦要記入⟧'), { text: '　／　' }, ...runs('COI：開示すべき利益相反なし⟦要記入⟧')],
-  { x: P(64), y: P(460), w: P(1100), h: P(40), fontSize: FS(24), color: K.INK, margin: 0, isTextBox: true, objectName: 'speaker' });
+s.addShape(SH.RECTANGLE, { x: P(35), y: P(64), w: P(523), h: P(146), fill: { color: HEX.PINK }, line: { color: HEX.PINK, width: 0 }, objectName: 'event-banner' });
+tx(s, '安佐地区 医師向け講演', { x: 58, y: 84, w: 480, h: 46, fs: 34, b: true, c: K.ROSE });
+tx(s, '2027年1月', { x: 58, y: 140, w: 480, h: 44, fs: 30, b: true, c: K.INK });
+s.addText('安佐地区における\n高齢者の乳がん検診の実情', { placeholder: 'title' });
+slot(s, '写真を挿入\n（外観）', { x: 252, y: 245, w: 246, h: 357, name: 'photo-1' });
+slot(s, '写真を挿入\n（待合室）', { x: 530, y: 245, w: 524, h: 357, name: 'photo-2' });
+s.addText([...runs('令和9年1月　日（　）⟦日付⟧', { fontSize: FS(34) }), { text: '　櫻井 穣司', options: { fontSize: FS(34) } }],
+  { x: P(110), y: P(628), w: P(700), h: P(50), color: '000000', margin: 0, valign: 'middle', isTextBox: true, objectName: 'date-speaker' });
+s.addText(runs('COI：開示すべき利益相反なし⟦要確認⟧'), { x: P(112), y: P(684), w: P(600), h: P(24), fontSize: FS(15), color: K.MUTED, margin: 0, isTextBox: true, objectName: 'coi' });
+slot(s, 'クリニックロゴを挿入', { x: 838, y: 640, w: 412, h: 72, name: 'logo', fs: 16 });
+slot(s, 'ロゴ', { x: 1186, y: 18, w: 60, h: 54, name: 'logo-small', fs: 13 });
 
 // ===== 2 症例 =====
 s = add('CONTENT');
