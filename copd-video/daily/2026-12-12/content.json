@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-12",
+  "edition": "world",
+  "topicId": "sarcoidosis",
+  "theme": "サルコイドーシスの治療",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "サルコイドーシス",
+      "title": "肺の病気<br>どう治療？",
+      "sub": "ステロイドと<br>ほかの薬の試験から"
+    },
+    {
+      "type": "stat",
+      "label": "胸のX線が改善（飲むステロイド）",
+      "big": "1.46倍",
+      "sub": "3試験をまとめた結果",
+      "note": "肺機能の改善の根拠は乏しい",
+      "illustration": "pill",
+      "src": "Paramothayan NS, et al. Cochrane 2005｜PMID 15846612"
+    },
+    {
+      "type": "compare",
+      "label": "24週の%FVCの改善（ポイント）",
+      "bars": [
+        { "name": "ステロイド", "value": 6.75, "tone": "muted" },
+        { "name": "メトトレキサート", "value": 6.11, "tone": "accent" }
+      ],
+      "caption": "主要評価項目で<b>劣らない</b>（138人）",
+      "note": "※この病気へのメトトレキサートは日本では未承認",
+      "src": "Kahlmann V, et al. N Engl J Med 2025（PREDMETH）｜PMID 40387020"
+    },
+    {
+      "type": "duo",
+      "label": "18か月で再発・治療失敗",
+      "cards": [
+        { "name": "40mg/日から", "value": "46.5%", "sub": "多めの<br>プレドニゾロン" },
+        { "name": "20mg/日から", "value": "44.2%", "sub": "少なめの<br>プレドニゾロン", "tone": "muted" }
+      ],
+      "note": "主要評価項目で差なし。副作用も同程度",
+      "src": "Dhooria S, et al. Eur Respir J 2023（SARCORT）｜PMID 37690784"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["多い量が", "良いとは限らない"],
+      "take": "治療するか・薬の量は<br>主治医に相談しよう",
+      "src": "Cochrane 2005／PREDMETH／SARCORT｜PMID 15846612 ／ PMDA 添付文書"
+    }
+  ],
+  "narration": [
+    "肺のサルコイドーシスの、治療のエビデンスです。",
+    "飲むステロイドで、胸のエックス線の改善が多くなりました。",
+    "日本では未承認ですが、メトトレキサートも劣りませんでした。",
+    "ステロイドを多めにしても、再発は減りませんでした。",
+    "治療するかや薬の量は、主治医に相談しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "1.46", "source": "PMID 15846612", "quote": "OCS: there was an improvement in CXR over 3-24 months (Relative Risk (RR): 1.46 [1.01 to 2.09], 3 studies)" },
+    { "scene": 1, "value": "3", "source": "PMID 15846612", "quote": "(Relative Risk (RR): 1.46 [1.01 to 2.09], 3 studies)" },
+    { "scene": 2, "value": "6.75", "source": "PMID 40387020", "quote": "The unadjusted mean change from baseline to week 24 in the percentage of the predicted FVC was 6.75 percentage points (95% confidence interval [CI], 4.50 to 8.99) in the prednisone group" },
+    { "scene": 2, "value": "6.11", "source": "PMID 40387020", "quote": "6.11 percentage points (95% CI, 3.72 to 8.50) in the methotrexate group" },
+    { "scene": 2, "value": "138", "source": "PMID 40387020", "quote": "Of the 138 patients who underwent randomization, 70 were assigned to receive prednisone and 68 to receive methotrexate." },
+    { "scene": 2, "value": "24", "source": "PMID 40387020", "quote": "The primary end point was the mean change from baseline to week 24 in the percentage of the predicted forced vital capacity (FVC)" },
+    { "scene": 3, "value": "18", "source": "PMID 37690784", "quote": "The primary outcome was the frequency of relapse or treatment failure at 18 months from randomisation." },
+    { "scene": 3, "value": "40", "source": "PMID 37690784", "quote": "high-dose (40 mg·day^-1^ initial dose) or low-dose (20 mg·day^-1^ initial dose) oral prednisolone" },
+    { "scene": 3, "value": "20", "source": "PMID 37690784", "quote": "high-dose (40 mg·day^-1^ initial dose) or low-dose (20 mg·day^-1^ initial dose) oral prednisolone" },
+    { "scene": 3, "value": "46.5", "source": "PMID 37690784", "quote": "20 (46.5%) subjects had relapse or treatment failure in the high-dose group and 19 (44.2%) in the low-dose group (p=0.75)" },
+    { "scene": 3, "value": "44.2", "source": "PMID 37690784", "quote": "20 (46.5%) subjects had relapse or treatment failure in the high-dose group and 19 (44.2%) in the low-dose group (p=0.75)" }
+  ],
+  "japan": [
+    {
+      "treatment": "飲むステロイド（プレドニゾロン。PREDMETH 試験のプレドニゾンと同じ系統の経口ステロイド）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書（プレドニゾロン錠「タケダ」5mg）の効能又は効果に「サルコイドーシス（但し、両側肺門リンパ節腫脹のみの場合を除く）」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/400061_2456001F1353_2_12 （sources/PMDA-prednisolone.txt）。画面の「ステロイド」「プレドニゾロン」はこの国内適応の範囲。プレドニゾン製剤そのものの国内承認は確認していないため、画面では製品名を出さず「ステロイド」と表記"
+    },
+    {
+      "treatment": "メトトレキサート（サルコイドーシスへの使用）",
+      "status": "not-approved",
+      "scene": 2,
+      "note": "※この病気へのメトトレキサートは日本では未承認",
+      "evidence": "PMDA 添付文書の効能又は効果は、内服 2mg 製剤（一般名一覧 3999016）が関節リウマチ・乾癬・若年性特発性関節炎、メソトレキセート錠2.5mg（4222001）が白血病・絨毛性疾患で、サルコイドーシスの記載なし https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999016 （sources/PMDA-methotrexate.txt）。国内でサルコイドーシスへの承認を確認できないため未承認として注釈"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "サルコイドーシスの治療、ステロイドは多いほど良い？【30秒でわかるエビデンス】",
+    "summary": "肺のサルコイドーシスで、飲むステロイドは胸のX線の改善が1.46倍でしたが、肺機能の改善の根拠は乏しいとされています（Cochrane レビュー、3試験）。138人のPREDMETH試験では、最初の治療としてメトトレキサートはステロイドに劣らず、24週の肺活量の改善は6.11対6.75ポイントでした（主要評価項目）。メトトレキサートのサルコイドーシスへの使用は日本では承認されていません。SARCORT試験では、プレドニゾロン40mg/日から始めても20mg/日からと比べて18か月の再発・治療失敗は46.5%対44.2%で差がありませんでした。治療するかや薬の量は主治医に相談しましょう。",
+    "tags": ["サルコイドーシス", "肺サルコイドーシス", "ステロイド", "プレドニゾロン", "メトトレキサート", "呼吸器"],
+    "hashtags": ["#サルコイドーシス", "#呼吸器"]
+  }
+}

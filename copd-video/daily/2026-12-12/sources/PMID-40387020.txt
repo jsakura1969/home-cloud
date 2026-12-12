@@ -1,0 +1,16 @@
+PMID: 40387020
+Title: First-Line Treatment of Pulmonary Sarcoidosis with Prednisone or Methotrexate.
+Authors: Kahlmann V, Janssen Bonás M, Moor CC, Grutters JC, Mostard RLM, van Rijswijk HNAJ, van der Maten J, Marges ER, Moonen LAA, Overbeek MJ, Koopman B, Loth DW, Nossent EJ, Wagenaar M, Kramer H, Wielders PLML, Bonta PI, Walen S, Bogaarts BAHA, Kerstens R, Overgaauw M, Veltkamp M, Wijsenbeek MS; PREDMETH Collaborators
+Journal: The New England journal of medicine (N Engl J Med)
+Year: 2025 (Jul 17); 393(3):231-242
+DOI: 10.1056/NEJMoa2501443
+Source: PubMed (MCP get_article_metadata)
+
+Abstract:
+BACKGROUND: Prednisone is currently recommended as the first-line treatment for pulmonary sarcoidosis but is associated with many side effects. Methotrexate, which is recommended as a second-line treatment, appears to have fewer side effects than prednisone but a slower onset of action. Data are needed on the efficacy and side-effect profile of methotrexate as compared with prednisone as first-line treatment for pulmonary sarcoidosis.
+
+METHODS: In this multicenter, open-label, noninferiority trial involving patients with pulmonary sarcoidosis who had not previously received treatment, we randomly assigned patients, in a 1:1 ratio, to receive prednisone or methotrexate according to a prespecified treatment schedule. The primary end point was the mean change from baseline to week 24 in the percentage of the predicted forced vital capacity (FVC), as estimated with the use of mixed models for repeated measures. The noninferiority margin for the primary end point was 5 percentage points.
+
+RESULTS: Of the 138 patients who underwent randomization, 70 were assigned to receive prednisone and 68 to receive methotrexate. The unadjusted mean change from baseline to week 24 in the percentage of the predicted FVC was 6.75 percentage points (95% confidence interval [CI], 4.50 to 8.99) in the prednisone group and 6.11 percentage points (95% CI, 3.72 to 8.50) in the methotrexate group. Methotrexate was noninferior to prednisone with regard to the primary end point, with an adjusted between-group difference of -1.17 percentage points (95% CI, -4.27 to 1.93). Adverse events occurred in a similar percentage of patients in the two trial groups. Weight gain, insomnia, and increased appetite were the most common adverse events with prednisone, and nausea, fatigue, and any abnormal liver-function test were among the most common adverse events with methotrexate.
+
+CONCLUSIONS: In patients with pulmonary sarcoidosis, initial treatment with methotrexate was noninferior to that with prednisone with regard to the change from baseline to week 24 in the percentage of the predicted FVC. Differences in the side-effect profile between methotrexate and prednisone may inform shared decision making by providers and patients about the appropriate treatment approach. (Funded by the Dutch Lung Foundation; PREDMETH ClinicalTrials.gov number, NCT04314193.).
