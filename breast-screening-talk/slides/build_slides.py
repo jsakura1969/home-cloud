@@ -165,18 +165,19 @@ h1 {{ margin:0 0 22px 0; font-size:38px; font-weight:800; letter-spacing:0.01em;
 
 S = []
 
-# 1 タイトル（以前の講演の1枚目に合わせた配置。写真・ロゴは差し替え用の枠）
-def slot(label, x, y, w, hh, fs=18):
-    return (f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:{hh}px;background:#F1F2F4;border:1.5px dashed {GRAY};'
-            f'display:flex;align-items:center;justify-content:center;text-align:center;font-size:{fs}px;color:{MUTED};line-height:1.4">{label}</div>')
+# 1 タイトル（以前の講演の1枚目に合わせた配置。写真・ロゴは以前の講演のスライドから）
+def photo(name, x, y, w, hh):
+    mime = "png" if name.endswith(".png") else "jpeg"
+    b = base64.b64encode((HERE / "source_crops" / name).read_bytes()).decode()
+    return f'<img src="data:image/{mime};base64,{b}" style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:{hh}px" alt="">'
 S.append(f'''<section class="slide title-slide" style="background:#fff;padding:0">
   <div style="position:absolute;left:110px;top:90px;width:1060px;height:110px;display:flex;align-items:center;font-size:48px;font-weight:800;color:#000">安佐地区における高齢者の乳がん検診の実情</div>
-  {slot("写真を挿入<br>（外観）",252,245,246,357)}
-  {slot("写真を挿入<br>（待合室）",530,245,524,357)}
+  {photo("clinic_exterior.jpg",252.5,244.7,245.4,357.8)}
+  {photo("clinic_waiting.jpg",529.6,244.7,523.9,357.8)}
   <div style="position:absolute;left:110px;top:630px;font-size:34px;color:#000">令和9年1月　日（　）{chk("日付")}　櫻井 穣司</div>
   <div style="position:absolute;left:112px;top:684px;font-size:15px;color:{MUTED}">COI：開示すべき利益相反なし {chk()}</div>
-  {slot("クリニックロゴを挿入",838,640,412,72,16)}
-  {slot("ロゴ",1186,18,60,54,13)}
+  {photo("clinic_logo.png",826.8,633.6,431.9,83.2)}
+  {photo("clinic_logo_small.jpg",1184.5,17.8,63.6,52.9)}
 </section>''')
 
 # 2 症例

@@ -151,21 +151,16 @@ function add(layout, section) {
 const CUR = { sec: '' };
 const SRC_R6 = '出典：広島市におけるがん検診の実施状況について（令和7年度資料、令和6年度データ）、安佐南区役所提供（資料の図表をそのまま掲載）';
 
-// ===== 1 タイトル（写真・ロゴは差し替え用の枠）=====
-function slot(s, label, o) {
-  s.addShape(SH.RECTANGLE, { x: P(o.x), y: P(o.y), w: P(o.w), h: P(o.h), fill: { color: 'F1F2F4' },
-    line: { color: K.GRAY, width: 1, dashType: 'dash' }, objectName: o.name });
-  tx(s, label, { x: o.x, y: o.y, w: o.w, h: o.h, fs: o.fs || 18, c: K.MUTED, al: 'center', va: 'middle', name: o.name + '-label' });
-}
+// ===== 1 タイトル（写真・ロゴは以前の講演のスライドから）=====
 let s = add('TITLE', '導入');
 s.addText('安佐地区における高齢者の乳がん検診の実情', { placeholder: 'title' });
-slot(s, '写真を挿入\n（外観）', { x: 252, y: 245, w: 246, h: 357, name: 'photo-1' });
-slot(s, '写真を挿入\n（待合室）', { x: 530, y: 245, w: 524, h: 357, name: 'photo-2' });
+s.addImage({ path: path.join(HERE, 'source_crops', 'clinic_exterior.jpg'), x: P(252.5), y: P(244.7), w: P(245.4), h: P(357.8), altText: 'クリニック外観', objectName: 'clinic_exterior' });
+s.addImage({ path: path.join(HERE, 'source_crops', 'clinic_waiting.jpg'), x: P(529.6), y: P(244.7), w: P(523.9), h: P(357.8), altText: 'クリニック待合室', objectName: 'clinic_waiting' });
 s.addText([...runs('令和9年1月　日（　）⟦日付⟧', { fontSize: FS(34) }), { text: '　櫻井 穣司', options: { fontSize: FS(34) } }],
   { x: P(110), y: P(628), w: P(700), h: P(50), color: '000000', margin: 0, valign: 'middle', isTextBox: true, objectName: 'date-speaker' });
 s.addText(runs('COI：開示すべき利益相反なし⟦要確認⟧'), { x: P(112), y: P(684), w: P(600), h: P(24), fontSize: FS(15), color: K.MUTED, margin: 0, isTextBox: true, objectName: 'coi' });
-slot(s, 'クリニックロゴを挿入', { x: 838, y: 640, w: 412, h: 72, name: 'logo', fs: 16 });
-slot(s, 'ロゴ', { x: 1186, y: 18, w: 60, h: 54, name: 'logo-small', fs: 13 });
+s.addImage({ path: path.join(HERE, 'source_crops', 'clinic_logo.png'), x: P(826.8), y: P(633.6), w: P(431.9), h: P(83.2), altText: 'さくらい内科アレルギー科クリニック ロゴ', objectName: 'clinic_logo' });
+s.addImage({ path: path.join(HERE, 'source_crops', 'clinic_logo_small.jpg'), x: P(1184.5), y: P(17.8), w: P(63.6), h: P(52.9), altText: 'クリニックロゴ', objectName: 'clinic_logo_small' });
 
 // ===== 2 症例 =====
 s = add('CONTENT');
