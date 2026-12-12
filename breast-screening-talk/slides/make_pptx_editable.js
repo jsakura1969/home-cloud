@@ -156,7 +156,7 @@ let s = add('TITLE', '導入');
 s.addText('安佐地区における高齢者の乳がん検診の実情', { placeholder: 'title' });
 s.addImage({ path: path.join(HERE, 'source_crops', 'clinic_exterior.jpg'), x: P(252.5), y: P(244.7), w: P(245.4), h: P(357.8), altText: 'クリニック外観', objectName: 'clinic_exterior' });
 s.addImage({ path: path.join(HERE, 'source_crops', 'clinic_waiting.jpg'), x: P(529.6), y: P(244.7), w: P(523.9), h: P(357.8), altText: 'クリニック待合室', objectName: 'clinic_waiting' });
-s.addText([...runs('令和9年1月　日（　）⟦日付⟧', { fontSize: FS(34) }), { text: '　櫻井 穣司', options: { fontSize: FS(34) } }],
+s.addText([...runs('令和9年1月28日（木）', { fontSize: FS(34) }), { text: '　櫻井 穣司', options: { fontSize: FS(34) } }],
   { x: P(110), y: P(628), w: P(700), h: P(50), color: '000000', margin: 0, valign: 'middle', isTextBox: true, objectName: 'date-speaker' });
 s.addText(runs('COI：開示すべき利益相反なし⟦要確認⟧'), { x: P(112), y: P(684), w: P(600), h: P(24), fontSize: FS(15), color: K.MUTED, margin: 0, isTextBox: true, objectName: 'coi' });
 s.addImage({ path: path.join(HERE, 'source_crops', 'clinic_logo.png'), x: P(826.8), y: P(633.6), w: P(431.9), h: P(83.2), altText: 'さくらい内科アレルギー科クリニック ロゴ', objectName: 'clinic_logo' });

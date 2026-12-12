@@ -25,6 +25,6 @@ js = '''<script>
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
 })();
 </script>'''
-note = '<div class="deck-head"><b>安佐地区における高齢者の乳がん検診の実情</b>　安佐地区 医師向け講演（2027年1月・15分）。1〜15枚目が本編、16〜19枚目は区役所提供資料の図表です。オレンジの「要確認」タグは講演前に確認が必要な箇所です。</div>'
+note = '<div class="deck-head"><b>安佐地区における高齢者の乳がん検診の実情</b>　安佐地区 医師向け講演（2027年1月28日・15分）。1〜15枚目が本編、16〜19枚目は区役所提供資料の図表です。オレンジの「要確認」タグは講演前に確認が必要な箇所です。</div>'
 (HERE / 'slides_web.html').write_text(head.strip() + '\n' + extra + '\n' + note + '\n<div class="deck">\n' + frames + '\n</div>\n' + js + '\n')
 print(len(secs), 'slides')

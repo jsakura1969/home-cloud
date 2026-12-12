@@ -174,7 +174,7 @@ S.append(f'''<section class="slide title-slide" style="background:#fff;padding:0
   <div style="position:absolute;left:110px;top:90px;width:1060px;height:110px;display:flex;align-items:center;font-size:48px;font-weight:800;color:#000">安佐地区における高齢者の乳がん検診の実情</div>
   {photo("clinic_exterior.jpg",252.5,244.7,245.4,357.8)}
   {photo("clinic_waiting.jpg",529.6,244.7,523.9,357.8)}
-  <div style="position:absolute;left:110px;top:630px;font-size:34px;color:#000">令和9年1月　日（　）{chk("日付")}　櫻井 穣司</div>
+  <div style="position:absolute;left:110px;top:630px;font-size:34px;color:#000">令和9年1月28日（木）　櫻井 穣司</div>
   <div style="position:absolute;left:112px;top:684px;font-size:15px;color:{MUTED}">COI：開示すべき利益相反なし {chk()}</div>
   {photo("clinic_logo.png",826.8,633.6,431.9,83.2)}
   {photo("clinic_logo_small.jpg",1184.5,17.8,63.6,52.9)}
