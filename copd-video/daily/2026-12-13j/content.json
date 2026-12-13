@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-13j",
+  "edition": "japan",
+  "topicId": "long-covid-lung",
+  "theme": "日本のコロナ後の息切れ",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本のコロナ後遺症",
+      "title": "コロナの後<br>息切れは？",
+      "sub": "日本の患者の<br>研究から"
+    },
+    {
+      "type": "stat",
+      "label": "入院した人の1年後（1040人）",
+      "big": "45.4%",
+      "sub": "何らかの症状が残った",
+      "note": "全国20病院の調査",
+      "src": "Muto Y, et al. J Epidemiol 2025｜PMID 39924249"
+    },
+    {
+      "type": "compare",
+      "label": "1年後に残った主な症状（%）",
+      "bars": [
+        { "name": "息切れ", "value": 20.7, "tone": "accent" },
+        { "name": "だるさ", "value": 17.6, "tone": "muted" },
+        { "name": "筋力の低下", "value": 15.4, "tone": "muted" },
+        { "name": "集中力の低下", "value": 13.4, "tone": "muted" }
+      ],
+      "caption": "主な症状の中で<b>息切れが最多</b>",
+      "src": "Muto Y, et al. J Epidemiol 2025｜PMID 39924249"
+    },
+    {
+      "type": "duo",
+      "label": "札幌市の調査（発症4〜18か月後）",
+      "cards": [
+        { "name": "感染した人", "value": "3694人", "sub": "息切れが<br>多かった" },
+        { "name": "感染していない人", "value": "3672人", "sub": "比べる<br>グループ", "tone": "muted" }
+      ],
+      "note": "年齢・性別をそろえて比べた結果",
+      "src": "Asakura T, et al. Emerg Infect Dis 2023｜PMID 37044126"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["息切れが", "続くことも"],
+      "take": "続くときは<br>主治医に相談しよう",
+      "src": "J Epidemiol 2025／Emerg Infect Dis 2023｜PMID 39924249"
+    }
+  ],
+  "narration": [
+    "日本の患者の研究から、コロナの後の息切れを見ます。",
+    "入院した人の一年後、四十五点四パーセントに症状が残りました。",
+    "残った主な症状で、最も多かったのは息切れでした。",
+    "札幌市の調査では、感染した人で息切れが多くみられました。",
+    "息切れが続くときは、主治医に相談しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "1040", "source": "PMID 39924249", "quote": "We analyzed 1,040 patients (median age, 57 [IQR 49-66] years; men, 66.2%)." },
+    { "scene": 1, "value": "45.4", "source": "PMID 39924249", "quote": "Of the respondents, 45.4% had at least one PCC symptom 1 year after infection." },
+    { "scene": 1, "value": "1", "source": "PMID 39924249", "quote": "Of the respondents, 45.4% had at least one PCC symptom 1 year after infection." },
+    { "scene": 1, "value": "20", "source": "PMID 39924249", "quote": "In a nationwide multicenter cohort study in collaboration with 20 hospitals" },
+    { "scene": 2, "value": "1", "source": "PMID 39924249", "quote": "Of the respondents, 45.4% had at least one PCC symptom 1 year after infection." },
+    { "scene": 2, "value": "20.7", "source": "PMID 39924249", "quote": "The common symptoms included dyspnea (20.7%), fatigue/malaise (17.6%), muscle weakness (15.4%), decrease in concentration (13.4%)" },
+    { "scene": 2, "value": "17.6", "source": "PMID 39924249", "quote": "The common symptoms included dyspnea (20.7%), fatigue/malaise (17.6%), muscle weakness (15.4%), decrease in concentration (13.4%)" },
+    { "scene": 2, "value": "15.4", "source": "PMID 39924249", "quote": "The common symptoms included dyspnea (20.7%), fatigue/malaise (17.6%), muscle weakness (15.4%), decrease in concentration (13.4%)" },
+    { "scene": 2, "value": "13.4", "source": "PMID 39924249", "quote": "The common symptoms included dyspnea (20.7%), fatigue/malaise (17.6%), muscle weakness (15.4%), decrease in concentration (13.4%)" },
+    { "scene": 3, "value": "4", "source": "PMID 37044126", "quote": "At 4-18 months from illness onset, ORs for anosmia, ageusia, dyspnea, alopecia, and brain fog were consistently >1" },
+    { "scene": 3, "value": "18", "source": "PMID 37044126", "quote": "At 4-18 months from illness onset, ORs for anosmia, ageusia, dyspnea, alopecia, and brain fog were consistently >1" },
+    { "scene": 3, "value": "3694", "source": "PMID 37044126", "quote": "We collected responses from 8,018 participants, 3,694 case-patients and 3,672 controls." },
+    { "scene": 3, "value": "3672", "source": "PMID 37044126", "quote": "We collected responses from 8,018 participants, 3,694 case-patients and 3,672 controls." }
+  ],
+  "japanStudies": [
+    { "source": "PMID 39924249", "reason": "日本の全国20病院の多施設コホート（COVID-19 Recovery Study II）" },
+    { "source": "PMID 37044126", "reason": "札幌市の陽性者と陰性者を比べた日本の調査" }
+  ],
+  "japan": [
+    { "treatment": "なし（治療・薬は紹介しない。日本の患者の後遺症の研究のみ）", "status": "not-applicable", "evidence": "薬・ワクチン・機器は動画に出さない" }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本のコロナ後の息切れ、1年後も残る？【30秒でわかるエビデンス】",
+    "summary": "日本の全国20病院で、新型コロナで入院した1040人を調べた研究では、1年後に45.4%に何らかの症状が残り、主な症状の中で最も多かったのは息切れ（20.7%）でした。札幌市で感染した3694人と感染していない3672人を比べた調査では、発症4〜18か月後の息切れは、年齢・性別をそろえても感染した人で多くみられました。息切れが続くときは主治医に相談しましょう。",
+    "tags": ["コロナ後遺症", "罹患後症状", "息切れ", "日本", "ロングコビッド", "呼吸器"],
+    "hashtags": ["#コロナ後遺症", "#呼吸器"]
+  }
+}
