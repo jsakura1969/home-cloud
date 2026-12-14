@@ -474,7 +474,13 @@
       "hint": "NOTT・MRC・LOTT、安全面（火気） 【日本：承認済み】在宅酸素療法は国内で保険適用（適用基準は作成時に確認）",
       "date": "2026-12-14",
       "number": 32,
-      "video": "daily/2026-12-14/short.mp4"
+      "video": "daily/2026-12-14/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-12-14j",
+        "number": 32,
+        "video": "daily/2026-12-14j/short.mp4"
+      }
     },
     {
       "id": "pulmonary-rehab",
