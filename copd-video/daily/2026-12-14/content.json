@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-14",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "home-oxygen",
+  "theme": "海外の在宅酸素療法の試験",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "在宅酸素療法",
+      "title": "家で酸素<br>誰に効く？",
+      "sub": "3つの大きな試験から<br>わかったこと"
+    },
+    {
+      "type": "duo",
+      "label": "重い低酸素のCOPD（87人）",
+      "cards": [
+        {
+          "name": "酸素あり",
+          "value": "19人",
+          "sub": "42人中<br>5年で死亡",
+          "tone": "accent"
+        },
+        {
+          "name": "酸素なし",
+          "value": "30人",
+          "sub": "45人中<br>5年で死亡",
+          "tone": "muted"
+        }
+      ],
+      "note": "酸素は1日15時間以上（イギリスの試験）",
+      "src": "MRC Working Party. Lancet 1981｜PMID 6110912"
+    },
+    {
+      "type": "stat",
+      "label": "夜だけの酸素 vs ほぼ一日中の酸素",
+      "count": 1.94,
+      "unit": "倍",
+      "sub": "夜だけ（12時間）の群の死亡",
+      "note": "重い低酸素のCOPD 203人（NOTT）",
+      "src": "NOTT Group. Ann Intern Med 1980｜PMID 6776858"
+    },
+    {
+      "type": "duo",
+      "label": "中くらいの低酸素のCOPD（738人）",
+      "cards": [
+        {
+          "name": "死亡・初回入院",
+          "value": "差なし",
+          "sub": "主要評価項目"
+        },
+        {
+          "name": "生活の質・肺機能",
+          "value": "差なし",
+          "sub": "一貫した差はなし",
+          "tone": "muted"
+        }
+      ],
+      "note": "安静時SpO2 89〜93%などが対象（LOTT）",
+      "src": "LOTT Research Group. N Engl J Med 2016｜PMID 27783918"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "重い低酸素で",
+        "長い時間が鍵"
+      ],
+      "take": "使い方は主治医と相談<br>酸素の近くで火気は厳禁",
+      "src": "Lancet 1981／Ann Intern Med 1980／NEJM 2016｜PMID 6110912"
+    }
+  ],
+  "narration": [
+    "家で使う酸素は誰に効く？海外の試験からです。",
+    "重い低酸素では、酸素を使った人で死亡が少なめでした。",
+    "夜だけの酸素では、死亡が一・九四倍でした。",
+    "中くらいの低酸素では、はっきりした差はありませんでした。",
+    "使い方は主治医と相談し、火気には近づけないでください。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "87",
+      "source": "PMID 6110912",
+      "quote": "The 87 patients, all under 70 years of age, who took part had chronic bronchitis or emphysema with irreversible airways obstruction, severe arterial hypoxaemia"
+    },
+    {
+      "scene": 1,
+      "value": "19",
+      "source": "PMID 6110912",
+      "quote": "19 of the 42 oxygen treated patients died in the five years of survival follow-up compared with 30 out of 45 controls"
+    },
+    {
+      "scene": 1,
+      "value": "42",
+      "source": "PMID 6110912",
+      "quote": "19 of the 42 oxygen treated patients died in the five years of survival follow-up compared with 30 out of 45 controls"
+    },
+    {
+      "scene": 1,
+      "value": "30",
+      "source": "PMID 6110912",
+      "quote": "19 of the 42 oxygen treated patients died in the five years of survival follow-up compared with 30 out of 45 controls"
+    },
+    {
+      "scene": 1,
+      "value": "45",
+      "source": "PMID 6110912",
+      "quote": "19 of the 42 oxygen treated patients died in the five years of survival follow-up compared with 30 out of 45 controls"
+    },
+    {
+      "scene": 1,
+      "value": "5",
+      "from": "five",
+      "derivation": "five years → 5年",
+      "source": "PMID 6110912",
+      "quote": "19 of the 42 oxygen treated patients died in the five years of survival follow-up compared with 30 out of 45 controls"
+    },
+    {
+      "scene": 1,
+      "value": "15",
+      "source": "PMID 6110912",
+      "quote": "Oxygen was given by nasal prongs for at least 15 h daily, usually at 2 1/min."
+    },
+    {
+      "scene": 2,
+      "value": "1.94",
+      "source": "PMID 6776858",
+      "quote": "Overall mortality in the nocturnal O2 therapy group was 1.94 times that in the continuous O2 therapy group (P = 0.01)."
+    },
+    {
+      "scene": 2,
+      "value": "12",
+      "source": "PMID 6776858",
+      "quote": "were randomly allocated to either continuous oxygen (O2) therapy or 12-hour nocturnal O2 therapy"
+    },
+    {
+      "scene": 2,
+      "value": "203",
+      "source": "PMID 6776858",
+      "quote": "At six centers, 203 patients with hypoxemic chronic obstructive lung disease were randomly allocated"
+    },
+    {
+      "scene": 3,
+      "value": "738",
+      "source": "PMID 27783918",
+      "quote": "A total of 738 patients at 42 centers were followed for 1 to 6 years."
+    },
+    {
+      "scene": 3,
+      "value": "89",
+      "source": "PMID 27783918",
+      "quote": "Spo_2_], 89 to 93%)"
+    },
+    {
+      "scene": 3,
+      "value": "93",
+      "source": "PMID 27783918",
+      "quote": "Spo_2_], 89 to 93%)"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "在宅酸素療法（長期酸素療法）",
+      "status": "approved",
+      "evidence": "国内で保険診療として実施（医科診療報酬点数表 C103 在宅酸素療法指導管理料） https://www.mhlw.go.jp/content/12404000/001251499.pdf （sources/MHLW-tensuhyo-C103.txt）"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "3",
+      "reason": "紹介する試験の数（MRC・NOTT・LOTT）"
+    },
+    {
+      "scene": 1,
+      "value": "1",
+      "reason": "「1日15時間以上」の「1日」は時間の単位（数値データではない）"
+    },
+    {
+      "scene": 3,
+      "value": "2",
+      "reason": "SpO2 の「2」は略語の一部（数値データではない）"
+    }
+  ],
+  "youtube": {
+    "title": "海外の試験でわかった在宅酸素療法の効き目【30秒でわかるエビデンス】",
+    "summary": "イギリスの試験（87人）では、重い低酸素のCOPDで1日15時間以上の酸素を使った人は42人中19人、使わなかった人は45人中30人が5年間で亡くなりました。NOTT試験（203人）では、夜だけ（12時間）の酸素の群の死亡は、ほぼ一日中の群の1.94倍でした。一方、中くらいの低酸素のCOPD 738人の試験（LOTT）では、死亡・初回入院（主要評価項目）に差はありませんでした。使い方は主治医と相談し、酸素の近くで火気は使わないようにしましょう。",
+    "tags": [
+      "在宅酸素療法",
+      "HOT",
+      "COPD",
+      "慢性呼吸不全",
+      "酸素療法",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#在宅酸素療法",
+      "#COPD"
+    ]
+  }
+}
