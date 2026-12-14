@@ -1,6 +1,7 @@
 {
   "date": "2026-11-18",
   "topicId": "asthma-burden",
+  "edition": "world",
   "number": 6,
   "checks": [
     "topic asthma-burden",
@@ -11,5 +12,5 @@
     "media: 30s 1080x1920 aac -13.1 LUFS peak -1.1",
     "metadata.json"
   ],
-  "createdAt": "2026-11-18T08:01:18.305Z"
+  "createdAt": "2026-12-14T14:05:28.610Z"
 }

@@ -1,6 +1,7 @@
 {
   "date": "2026-11-28",
   "topicId": "rsv-vaccine",
+  "edition": "world",
   "number": 16,
   "checks": [
     "topic rsv-vaccine",
@@ -11,5 +12,5 @@
     "media: 30s 1080x1920 aac -13.8 LUFS peak -2.9",
     "metadata.json"
   ],
-  "createdAt": "2026-11-28T13:46:11.784Z"
+  "createdAt": "2026-12-14T14:18:11.487Z"
 }

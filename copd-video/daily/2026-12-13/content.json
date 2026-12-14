@@ -2,7 +2,7 @@
   "date": "2026-12-13",
   "edition": "world",
   "topicId": "long-covid-lung",
-  "theme": "コロナ後の息切れ",
+  "theme": "海外のコロナ後の息切れ",
   "scenes": [
     {
       "type": "hook",
@@ -23,8 +23,16 @@
       "type": "compare",
       "label": "感染から3年後も残る症状（%）",
       "bars": [
-        { "name": "疲れやすさ", "value": 11, "tone": "muted" },
-        { "name": "息切れ", "value": 12, "tone": "accent" }
+        {
+          "name": "疲れやすさ",
+          "value": 11,
+          "tone": "muted"
+        },
+        {
+          "name": "息切れ",
+          "value": 12,
+          "tone": "accent"
+        }
       ],
       "caption": "息切れが<b>最も多い</b>症状の一つ（11研究）",
       "src": "Rahmati M, et al. J Med Virol 2025｜PMID 40476637"
@@ -33,8 +41,16 @@
       "type": "duo",
       "label": "オンラインのリハビリ（585人）",
       "cards": [
-        { "name": "3か月後", "value": "改善", "sub": "生活の質<br>（主要評価項目）" },
-        { "name": "12か月後", "value": "持続", "sub": "生活の質の<br>改善が続いた" }
+        {
+          "name": "3か月後",
+          "value": "改善",
+          "sub": "生活の質<br>（主要評価項目）"
+        },
+        {
+          "name": "12か月後",
+          "value": "持続",
+          "sub": "生活の質の<br>改善が続いた"
+        }
       ],
       "note": "入院した人が対象。8週間の運動と心のケア",
       "src": "McGregor G, et al. BMJ 2024（REGAIN）｜PMID 38325873"
@@ -42,7 +58,10 @@
     {
       "type": "close",
       "kicker": "まとめ",
-      "lines": ["息切れは", "長引くことも"],
+      "lines": [
+        "息切れは",
+        "長引くことも"
+      ],
       "take": "続くときは<br>主治医に相談しよう",
       "src": "Eur Respir Rev 2022／J Med Virol 2025／REGAIN｜PMID 36323418"
     }
@@ -55,26 +74,102 @@
     "息切れが続くときは、主治医に相談しましょう。"
   ],
   "claims": [
-    { "scene": 1, "value": "28", "source": "PMID 36323418", "quote": "Persistent breathlessness >28 days after acute COVID-19 infection has been identified as a highly debilitating post-COVID symptom." },
-    { "scene": 1, "value": "26", "source": "PMID 36323418", "quote": "found an overall prevalence of post-COVID breathlessness of 26% (95% CI 23-29) when measuring the presence/absence of the symptom" },
-    { "scene": 1, "value": "102", "source": "PMID 36323418", "quote": "Random-effects meta-analysis of 42 872 patients with COVID-19 reported in 102 papers" },
-    { "scene": 2, "value": "3", "source": "PMID 40476637", "quote": "examined the prevalence of persistent symptoms in COVID-19 survivors 3 years following initial SARS-CoV-2 infection" },
-    { "scene": 2, "value": "12", "source": "PMID 40476637", "quote": "The prevalence of persistent symptoms was dyspnea (12%; 95% CI: 10-15), fatigue (11%; 95% CI: 6-20)" },
-    { "scene": 2, "value": "11", "source": "PMID 40476637", "quote": "The prevalence of persistent symptoms was dyspnea (12%; 95% CI: 10-15), fatigue (11%; 95% CI: 6-20)" },
-    { "scene": 2, "value": "11", "source": "PMID 40476637", "quote": "Eleven articles were included after the literature search yielded 223 potentially relevant articles." , "from": "Eleven", "derivation": "Eleven articles → 11研究" },
-    { "scene": 3, "value": "585", "source": "PMID 38325873", "quote": "585 participants were randomised." },
-    { "scene": 3, "value": "3", "source": "PMID 38325873", "quote": "The primary outcome was health related quality of life using the patient reported outcomes measurement information system (PROMIS) preference (PROPr) score at three months.", "from": "three", "derivation": "three months → 3か月" },
-    { "scene": 3, "value": "12", "source": "PMID 38325873", "quote": "Effects were sustained at 12 months (0.03 (0.01 to 0.06), P=0.02)." },
-    { "scene": 3, "value": "8", "source": "PMID 38325873", "quote": "The REGAIN intervention was delivered online over eight weeks and consisted of weekly home based, live, supervised, group exercise and psychological support sessions.", "from": "eight", "derivation": "eight weeks → 8週間" }
+    {
+      "scene": 1,
+      "value": "28",
+      "source": "PMID 36323418",
+      "quote": "Persistent breathlessness >28 days after acute COVID-19 infection has been identified as a highly debilitating post-COVID symptom."
+    },
+    {
+      "scene": 1,
+      "value": "26",
+      "source": "PMID 36323418",
+      "quote": "found an overall prevalence of post-COVID breathlessness of 26% (95% CI 23-29) when measuring the presence/absence of the symptom"
+    },
+    {
+      "scene": 1,
+      "value": "102",
+      "source": "PMID 36323418",
+      "quote": "Random-effects meta-analysis of 42 872 patients with COVID-19 reported in 102 papers"
+    },
+    {
+      "scene": 2,
+      "value": "3",
+      "source": "PMID 40476637",
+      "quote": "examined the prevalence of persistent symptoms in COVID-19 survivors 3 years following initial SARS-CoV-2 infection"
+    },
+    {
+      "scene": 2,
+      "value": "12",
+      "source": "PMID 40476637",
+      "quote": "The prevalence of persistent symptoms was dyspnea (12%; 95% CI: 10-15), fatigue (11%; 95% CI: 6-20)"
+    },
+    {
+      "scene": 2,
+      "value": "11",
+      "source": "PMID 40476637",
+      "quote": "The prevalence of persistent symptoms was dyspnea (12%; 95% CI: 10-15), fatigue (11%; 95% CI: 6-20)"
+    },
+    {
+      "scene": 2,
+      "value": "11",
+      "source": "PMID 40476637",
+      "quote": "Eleven articles were included after the literature search yielded 223 potentially relevant articles.",
+      "from": "Eleven",
+      "derivation": "Eleven articles → 11研究"
+    },
+    {
+      "scene": 3,
+      "value": "585",
+      "source": "PMID 38325873",
+      "quote": "585 participants were randomised."
+    },
+    {
+      "scene": 3,
+      "value": "3",
+      "source": "PMID 38325873",
+      "quote": "The primary outcome was health related quality of life using the patient reported outcomes measurement information system (PROMIS) preference (PROPr) score at three months.",
+      "from": "three",
+      "derivation": "three months → 3か月"
+    },
+    {
+      "scene": 3,
+      "value": "12",
+      "source": "PMID 38325873",
+      "quote": "Effects were sustained at 12 months (0.03 (0.01 to 0.06), P=0.02)."
+    },
+    {
+      "scene": 3,
+      "value": "8",
+      "source": "PMID 38325873",
+      "quote": "The REGAIN intervention was delivered online over eight weeks and consisted of weekly home based, live, supervised, group exercise and psychological support sessions.",
+      "from": "eight",
+      "derivation": "eight weeks → 8週間"
+    }
   ],
   "japan": [
-    { "treatment": "オンラインの運動・心理支援リハビリ（REGAIN）", "status": "not-applicable", "evidence": "薬・ワクチン・機器ではない（運動と心理支援のプログラム）" }
+    {
+      "treatment": "オンラインの運動・心理支援リハビリ（REGAIN）",
+      "status": "not-applicable",
+      "evidence": "薬・ワクチン・機器ではない（運動と心理支援のプログラム）"
+    }
   ],
   "plainNumbers": [],
   "youtube": {
-    "title": "コロナの後の息切れ、どれくらい続く？【30秒でわかるエビデンス】",
+    "title": "海外の研究：コロナの後の息切れ、どれくらい続く？【30秒でわかるエビデンス】",
     "summary": "102本の論文をまとめた研究では、新型コロナ感染後28日を超えて続く息切れは26%に見られ、入院した人や重症だった人で多いと報告されています。感染3年後をまとめた研究（11研究）でも、息切れが12%、疲れやすさが11%に残っていました。入院後の後遺症がある585人の試験（REGAIN）では、8週間のオンラインの運動と心のケアで、3か月後の生活の質（主要評価項目）が改善し、12か月後も続きました。息切れが続くときは主治医に相談しましょう。",
-    "tags": ["コロナ後遺症", "罹患後症状", "息切れ", "呼吸リハビリ", "ロングコビッド", "呼吸器"],
-    "hashtags": ["#コロナ後遺症", "#呼吸器"]
-  }
+    "tags": [
+      "コロナ後遺症",
+      "罹患後症状",
+      "息切れ",
+      "呼吸リハビリ",
+      "ロングコビッド",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#コロナ後遺症",
+      "#呼吸器"
+    ]
+  },
+  "region": "overseas"
 }

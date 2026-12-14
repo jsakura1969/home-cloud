@@ -1,6 +1,7 @@
 {
   "date": "2026-11-27",
   "topicId": "influenza-vaccine",
+  "edition": "world",
   "number": 15,
   "checks": [
     "topic influenza-vaccine",
@@ -11,5 +12,5 @@
     "media: 30s 1080x1920 aac -13.6 LUFS peak -1",
     "metadata.json"
   ],
-  "createdAt": "2026-11-27T13:45:50.687Z"
+  "createdAt": "2026-12-14T14:16:55.108Z"
 }

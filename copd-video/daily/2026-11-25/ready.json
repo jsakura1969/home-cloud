@@ -1,6 +1,7 @@
 {
   "date": "2026-11-25",
   "topicId": "cap-burden",
+  "edition": "world",
   "number": 13,
   "checks": [
     "topic cap-burden",
@@ -11,5 +12,5 @@
     "media: 30s 1080x1920 aac -13.6 LUFS peak -2.9",
     "metadata.json"
   ],
-  "createdAt": "2026-11-25T13:44:31.735Z"
+  "createdAt": "2026-12-14T14:14:34.049Z"
 }
