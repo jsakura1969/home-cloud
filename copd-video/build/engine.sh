@@ -12,6 +12,10 @@ fi
 
 if ! docker info >/dev/null 2>&1; then
   echo "starting dockerd..."
+  # 前回のコンテナの docker.pid が残っていると起動できないので、プロセスが無ければ消す
+  if [ -f /var/run/docker.pid ] && ! ps -p "$(cat /var/run/docker.pid)" -o comm= 2>/dev/null | grep -q dockerd; then
+    rm -f /var/run/docker.pid /var/run/docker.sock
+  fi
   (nohup dockerd >/tmp/dockerd.log 2>&1 &)
   for _ in $(seq 1 60); do docker info >/dev/null 2>&1 && break; sleep 1; done
   docker info >/dev/null 2>&1 || { echo "dockerd did not start (see /tmp/dockerd.log)" >&2; exit 1; }

@@ -7,7 +7,7 @@ export { SLOTS } from "./template.mjs";
 export const VIDEOS = [
   {
     id: "v1",
-    theme: "COPDはどれくらい多い？",
+    theme: "世界のCOPDはどれくらい？",
     scenes: [
       { type: "hook", kicker: "慢性閉塞性肺疾患", title: "COPDって<br>知ってる？", sub: "たばこ・大気汚染で肺が傷み、<br>息が吐き出しにくくなる病気" },
       {
@@ -34,7 +34,7 @@ export const VIDEOS = [
   },
   {
     id: "v2",
-    theme: "禁煙は治療の土台",
+    theme: "海外の試験：禁煙は治療の土台",
     scenes: [
       { type: "hook", kicker: "COPDの治療", title: "まず最初に<br>やることは？", sub: "答えは、薬より先に「禁煙」" },
       {
@@ -66,7 +66,7 @@ export const VIDEOS = [
   },
   {
     id: "v3",
-    theme: "吸入薬：2剤から3剤へ",
+    theme: "海外の試験：吸入薬は2剤から3剤へ",
     scenes: [
       { type: "hook", kicker: "増悪をくり返す人の吸入薬", title: "2剤か、<br>3剤か", sub: "吸入ステロイド ＋ 気管支拡張薬2種" },
       {
@@ -105,7 +105,7 @@ export const VIDEOS = [
   },
   {
     id: "v4",
-    theme: "新しい治療：生物学的製剤",
+    theme: "海外の試験：生物学的製剤",
     scenes: [
       { type: "hook", kicker: "3剤を使っても増悪する人へ", title: "注射で<br>炎症を抑える", sub: "COPDにも「生物学的製剤」の時代" },
       {
@@ -139,7 +139,7 @@ export const VIDEOS = [
   },
   {
     id: "v5",
-    theme: "薬以外の治療",
+    theme: "海外の研究：薬以外の治療",
     scenes: [
       { type: "hook", kicker: "COPDの治療", title: "薬だけじゃ<br>ない", sub: "リハビリ・ワクチン・酸素" },
       {
