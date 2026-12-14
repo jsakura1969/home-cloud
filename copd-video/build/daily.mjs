@@ -47,7 +47,16 @@ const topics = JSON.parse(readFileSync(TOPICS_FILE, "utf8"));
 const topic = topics.topics.find((t) => t.id === content.topicId);
 // 世界版（YYYY-MM-DD）と日本版（同じ日付＋"j"）。日本版は content.edition = "japan"
 const isJapan = date.endsWith("j");
-const EDITION_LABEL = isJapan ? "日本のデータ" : "世界のデータ";
+// 世界版は、使った文献の地域を題と画面上部に出す（ユーザーの方針 2026-12-14〜）
+//   us＝アメリカ、europe＝ヨーロッパ、overseas＝海外（多国籍の試験・複数地域のまとめ）、global＝世界（GBD・WHO などの世界全体の推計）
+const REGIONS = {
+  us: { label: "アメリカのデータ", prefix: /^(アメリカ|米国)/ },
+  europe: { label: "ヨーロッパのデータ", prefix: /^(ヨーロッパ|欧州)/ },
+  overseas: { label: "海外のデータ", prefix: /^海外/ },
+  global: { label: "世界のデータ", prefix: /^世界/ },
+};
+const region = REGIONS[content.region];
+const EDITION_LABEL = isJapan ? "日本のデータ" : region?.label ?? "世界のデータ";
 
 // ---------------------------------------------------------------- 2. 関門: 構造・テーマ
 step("gate: structure and topic");
@@ -58,6 +67,12 @@ else if (isJapan && topic.jp?.status === "done" && topic.jp.date !== date) fail(
 else ok(`topic ${content.topicId}${isJapan ? "（日本版）" : ""}`);
 if ((content.edition ?? "world") !== (isJapan ? "japan" : "world")) fail(`content.edition must be "${isJapan ? "japan" : "world"}" for ${date}（日本版はフォルダ名の末尾が j）`);
 if (!content.theme || [...content.theme].length > 18) fail("theme must be 1–18 characters");
+if (!isJapan) {
+  // 2026-12-14 より前の世界版は region なし（そのまま「世界のデータ」）でも可
+  if (!region && date >= "2026-12-14") fail(`region must be one of ${Object.keys(REGIONS).join(", ")}（文献の地域：アメリカ／ヨーロッパ／海外＝多国籍／世界＝GBDなど）`);
+  if (region && !region.prefix.test(content.theme ?? "")) fail(`theme は地域名で始める（region "${content.region}" → 例「${region.label.replace("のデータ", "")}の〜」「${region.label.replace("のデータ", "")}では〜」）`);
+  if (region && !region.prefix.test(String(content.youtube?.title ?? "").replace(/^[「『【]/, ""))) fail(`youtube.title も地域名で始める（${region.label.replace("のデータ", "")}）`);
+}
 if (!Array.isArray(content.scenes) || content.scenes.length !== 5) fail("scenes must have exactly 5 items");
 if (!Array.isArray(content.narration) || content.narration.length !== 5) fail("narration must have exactly 5 lines");
 if (content.scenes?.[0]?.type !== "hook") fail("scene 0 must be type hook");
@@ -287,7 +302,7 @@ const description = [
   "▼この動画について",
   isJapan
     ? `${SERIES} #${number}（日本のデータ）。厚生労働省などの日本の公的統計と論文の情報をもとに作成しています。`
-    : `${SERIES} #${number}（世界のデータ）。論文・臨床試験データベース（PubMed／ClinicalTrials.gov／FDA）の情報をもとに作成しています。`,
+    : `${SERIES} #${number}（${EDITION_LABEL}）。論文・臨床試験データベース（PubMed／ClinicalTrials.gov／FDA）の情報をもとに作成しています。`,
   DISCLAIMER,
   credit,
   "",
