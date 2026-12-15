@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-15",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "pulmonary-rehab",
+  "theme": "海外の呼吸リハビリの研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "呼吸リハビリ",
+      "title": "運動で<br>息切れ減？",
+      "sub": "コクランの<br>2つのまとめから"
+    },
+    {
+      "type": "stat",
+      "label": "6分間に歩ける距離（COPD）",
+      "count": 44,
+      "unit": "m",
+      "sub": "呼吸リハビリで延びた距離（平均）",
+      "note": "38試験・1879人（通常のケアと比較）",
+      "src": "McCarthy B, et al. Cochrane Database Syst Rev 2015｜PMID 25705944"
+    },
+    {
+      "type": "stat",
+      "label": "増悪で入院した後のリハビリ",
+      "count": 0.44,
+      "unit": "倍",
+      "sub": "再入院のオッズ（8試験・810人）",
+      "note": "試験ごとの結果のばらつきが大きい",
+      "src": "Puhan MA, et al. Cochrane Database Syst Rev 2016｜PMID 27930803"
+    },
+    {
+      "type": "duo",
+      "label": "増悪の後のリハビリ（20試験）",
+      "cards": [
+        {
+          "name": "死亡",
+          "value": "差なし",
+          "sub": "6試験・670人",
+          "tone": "muted"
+        },
+        {
+          "name": "生活の質",
+          "value": "改善",
+          "sub": "8試験（SGRQ）"
+        }
+      ],
+      "note": "合計1477人の試験をまとめた結果",
+      "src": "Puhan MA, et al. Cochrane Database Syst Rev 2016｜PMID 27930803"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "息切れと",
+        "歩く力に効果"
+      ],
+      "take": "受けられるかどうか<br>主治医に相談を",
+      "src": "Cochrane 2015／2016｜PMID 25705944／PMID 27930803"
+    }
+  ],
+  "narration": [
+    "呼吸リハビリは効く？海外の研究のまとめからです。",
+    "六分間に歩ける距離が、平均四十四メートル延びました。",
+    "増悪の後のリハビリで、再入院のオッズは〇・四四倍でした。",
+    "死亡には差がなく、生活の質は改善しました。",
+    "受けられるかどうか、主治医に相談してみてください。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "44",
+      "from": "43.93",
+      "derivation": "MD 43.93 m → 約44m",
+      "source": "PMID 25705944",
+      "quote": "the six-minute walk distance mean treatment effect was greater than the threshold of clinical significance (MD 43.93, 95% CI 32.64 to 55.21; participants = 1879; studies = 38)"
+    },
+    {
+      "scene": 1,
+      "value": "1879",
+      "source": "PMID 25705944",
+      "quote": "(MD 43.93, 95% CI 32.64 to 55.21; participants = 1879; studies = 38)"
+    },
+    {
+      "scene": 1,
+      "value": "38",
+      "source": "PMID 25705944",
+      "quote": "(MD 43.93, 95% CI 32.64 to 55.21; participants = 1879; studies = 38)"
+    },
+    {
+      "scene": 2,
+      "value": "0.44",
+      "source": "PMID 27930803",
+      "quote": "Moderate-quality evidence indicates that pulmonary rehabilitation reduced hospital readmissions (pooled odds ratio (OR) 0.44, 95% confidence interval (CI) 0.21 to 0.91), but results were heterogenous"
+    },
+    {
+      "scene": 2,
+      "value": "810",
+      "source": "PMID 27930803",
+      "quote": "Eight studies involving 810 participants contributed data on hospital readmissions."
+    },
+    {
+      "scene": 2,
+      "value": "8",
+      "from": "Eight",
+      "derivation": "Eight studies → 8試験",
+      "source": "PMID 27930803",
+      "quote": "Eight studies involving 810 participants contributed data on hospital readmissions."
+    },
+    {
+      "scene": 3,
+      "value": "20",
+      "source": "PMID 27930803",
+      "quote": "we added 11 studies and included a total of 20 studies (1477 participants)"
+    },
+    {
+      "scene": 3,
+      "value": "1477",
+      "source": "PMID 27930803",
+      "quote": "we added 11 studies and included a total of 20 studies (1477 participants)"
+    },
+    {
+      "scene": 3,
+      "value": "670",
+      "source": "PMID 27930803",
+      "quote": "Six studies including 670 participants contributed data on mortality."
+    },
+    {
+      "scene": 3,
+      "value": "6",
+      "from": "Six",
+      "derivation": "Six studies → 6試験",
+      "source": "PMID 27930803",
+      "quote": "Six studies including 670 participants contributed data on mortality."
+    },
+    {
+      "scene": 3,
+      "value": "8",
+      "from": "eight",
+      "derivation": "The eight studies that used SGRQ → 8試験",
+      "source": "PMID 27930803",
+      "quote": "The eight studies that used St George's Respiratory Questionnaire (SGRQ) reported a statistically significant effect on SGRQ total score"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "呼吸リハビリテーション",
+      "status": "not-applicable",
+      "evidence": "薬・機器ではない。日本では保険診療として実施（医科診療報酬点数表 H003 呼吸器リハビリテーション料） https://www.mhlw.go.jp/content/12404000/001251499.pdf （sources/MHLW-tensuhyo-H003.txt）"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "2",
+      "reason": "紹介するコクランレビューの数（McCarthy 2015・Puhan 2016）"
+    },
+    {
+      "scene": 1,
+      "value": "6",
+      "reason": "「6分間歩行距離」という検査名の一部（数値データではない）"
+    }
+  ],
+  "youtube": {
+    "title": "海外の研究でわかった呼吸リハビリの効果【30秒でわかるエビデンス】",
+    "summary": "コクランレビュー（38試験・1879人）では、COPDの呼吸リハビリで6分間に歩ける距離が通常のケアより平均約44m延びました。増悪で入院した後のリハビリをまとめたコクランレビュー（20試験・1477人）では、再入院のオッズが0.44倍（8試験・810人、試験ごとのばらつきは大きい）で、生活の質（SGRQ）は改善しましたが、死亡には有意な差はありませんでした（6試験・670人）。呼吸リハビリを受けられるかどうか、主治医に相談してみてください。",
+    "tags": [
+      "呼吸リハビリ",
+      "呼吸リハビリテーション",
+      "COPD",
+      "息切れ",
+      "運動療法",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#呼吸リハビリ",
+      "#COPD"
+    ]
+  }
+}

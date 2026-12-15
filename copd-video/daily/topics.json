@@ -485,8 +485,11 @@
     {
       "id": "pulmonary-rehab",
       "title": "呼吸リハビリのすすめ",
-      "status": "todo",
-      "hint": "Cochrane 呼吸リハ、増悪後早期リハビリのメタ解析 【日本：承認済み】呼吸リハビリテーションは国内で保険診療として実施可"
+      "status": "done",
+      "hint": "Cochrane 呼吸リハ、増悪後早期リハビリのメタ解析 【日本：承認済み】呼吸リハビリテーションは国内で保険診療として実施可",
+      "date": "2026-12-15",
+      "number": 33,
+      "video": "daily/2026-12-15/short.mp4"
     },
     {
       "id": "air-pollution-lung",
