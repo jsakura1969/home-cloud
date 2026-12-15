@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-15j",
+  "edition": "japan",
+  "topicId": "pulmonary-rehab",
+  "theme": "日本の呼吸リハビリ",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "日本の呼吸リハビリ",
+      "title": "入院中も<br>リハビリ？",
+      "sub": "厚生労働省の資料と<br>日本の研究から"
+    },
+    {
+      "type": "stat",
+      "label": "保険での呼吸リハビリの期間（原則）",
+      "count": 90,
+      "unit": "日",
+      "sub": "治療開始日から数えた限度",
+      "note": "改善が見込める場合などは延長あり",
+      "src": "厚生労働省 医科診療報酬点数表 H003 呼吸器リハビリテーション料"
+    },
+    {
+      "type": "stat",
+      "label": "増悪で入院したCOPD（日本・12572人）",
+      "count": 9.8,
+      "unit": "日",
+      "sub": "48時間以内に始めた群で<br>短かった入院日数",
+      "note": "全国の入院データ（DPC）の観察研究",
+      "src": "Matsui H, et al. Respir Res 2017｜PMID 28431501"
+    },
+    {
+      "type": "duo",
+      "label": "早く始めた群と遅れて始めた群",
+      "cards": [
+        {
+          "name": "90日以内の再入院",
+          "value": "低め",
+          "sub": "割合の差 3.4%"
+        },
+        {
+          "name": "退院時の生活動作",
+          "value": "差なし",
+          "sub": "日常生活の自立度",
+          "tone": "muted"
+        }
+      ],
+      "note": "観察研究のため因果関係は示せない",
+      "src": "Matsui H, et al. Respir Res 2017｜PMID 28431501"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "入院中の",
+        "早めのリハビリ"
+      ],
+      "take": "始める時期や続け方は<br>主治医と相談を",
+      "src": "厚生労働省 医科診療報酬点数表／Matsui H, et al. Respir Res 2017｜PMID 28431501"
+    }
+  ],
+  "narration": [
+    "日本の呼吸リハビリを、公的資料と研究から見ます。",
+    "保険での呼吸リハビリは、原則九十日が限度です。",
+    "四十八時間以内に始めた群は、入院が九・八ニチ短めでした。",
+    "九十日以内の再入院の割合も、三・四ポイント低めでした。",
+    "始める時期や続け方は、主治医と相談してください。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "90",
+      "source": "MHLW-tensuhyo-H003",
+      "quote": "治療開始日から起算して90日を限度として所定点数を算定する。"
+    },
+    {
+      "scene": 2,
+      "value": "12572",
+      "from": "12,572",
+      "derivation": "12,572 → 12572人",
+      "source": "PMID 28431501",
+      "quote": "We identified 12,572 eligible patients, including 8459 patients with delayed PR and 4113 with early PR."
+    },
+    {
+      "scene": 2,
+      "value": "9.8",
+      "source": "PMID 28431501",
+      "quote": "shorter LOS (-9.8 days; 95% CI, -10.8 days to -8.7 days) than the delayed PR group"
+    },
+    {
+      "scene": 2,
+      "value": "48",
+      "source": "PMID 28431501",
+      "quote": "early PR (defined as PR starting within 48 h of admission)"
+    },
+    {
+      "scene": 3,
+      "value": "3.4",
+      "from": "-3.4%",
+      "derivation": "risk difference -3.4% → 3.4%低い",
+      "source": "PMID 28431501",
+      "quote": "the early PR group had lower proportion of 90-day readmission (risk difference, -3.4%; 95% CI, -5.7% to -1.5%)"
+    },
+    {
+      "scene": 3,
+      "value": "90",
+      "source": "PMID 28431501",
+      "quote": "the early PR group had lower proportion of 90-day readmission (risk difference, -3.4%; 95% CI, -5.7% to -1.5%)"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 28431501",
+      "reason": "日本の全国入院データベース（DPC）で、COPD増悪で入院した12572人を対象にした後ろ向きコホート研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "呼吸リハビリテーション",
+      "status": "not-applicable",
+      "evidence": "薬・機器ではない。日本では保険診療として実施（医科診療報酬点数表 H003 呼吸器リハビリテーション料） https://www.mhlw.go.jp/content/12404000/001251499.pdf （sources/MHLW-tensuhyo-H003.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本の呼吸リハビリ、入院中に早く始めると？【30秒でわかるエビデンス】",
+    "summary": "日本の医科診療報酬点数表では、呼吸器リハビリテーション料は原則として治療開始日から90日を限度に算定されます（改善が見込める場合などは延長あり）。日本の全国入院データ（DPC）でCOPD増悪で入院した12572人を調べた研究では、入院から48時間以内にリハビリを始めた群は、遅れて始めた群より入院日数が9.8日短く、90日以内の再入院の割合が3.4%低いという関連がありました（観察研究）。退院時の日常生活動作には差がありませんでした。始める時期や続け方は主治医と相談しましょう。",
+    "tags": [
+      "呼吸リハビリ",
+      "呼吸リハビリテーション",
+      "COPD",
+      "COPD増悪",
+      "早期リハビリ",
+      "呼吸器"
+    ],
+    "hashtags": [
+      "#呼吸リハビリ",
+      "#COPD"
+    ]
+  }
+}
