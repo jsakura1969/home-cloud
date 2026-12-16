@@ -500,8 +500,11 @@
     {
       "id": "air-pollution-lung",
       "title": "大気汚染と肺の健康",
-      "status": "todo",
-      "hint": "PM2.5 と呼吸器死亡の大規模コホート・GBD 【日本：治療の紹介なし】疫学のみ"
+      "status": "done",
+      "hint": "PM2.5 と呼吸器死亡の大規模コホート・GBD 【日本：治療の紹介なし】疫学のみ",
+      "date": "2026-12-16",
+      "number": 34,
+      "video": "daily/2026-12-16/short.mp4"
     }
   ]
 }

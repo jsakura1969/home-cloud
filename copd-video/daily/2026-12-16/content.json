@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-16",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "air-pollution-lung",
+  "theme": "海外の大気汚染と死亡の研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "大気汚染と肺",
+      "title": "PM2.5と<br>死亡の関係",
+      "sub": "大規模な研究<br>3つから"
+    },
+    {
+      "type": "stat",
+      "label": "PM2.5に関連する死亡（2015年）",
+      "prefix": "約",
+      "count": 420,
+      "unit": "万人",
+      "sub": "世界の死亡の7.6%と推計",
+      "note": "COPD・肺がん・肺炎と<br>心臓・脳の病気を含む推計",
+      "src": "Cohen AJ, et al. Lancet 2017｜PMID 28408086"
+    },
+    {
+      "type": "duo",
+      "label": "PM2.5が10μg/m³増えた日",
+      "cards": [
+        {
+          "name": "すべての死亡",
+          "value": "+0.68%",
+          "sub": "1日あたりの死亡",
+          "tone": "muted"
+        },
+        {
+          "name": "呼吸器の死亡",
+          "value": "+0.74%",
+          "sub": "1日あたりの死亡"
+        }
+      ],
+      "note": "24の国・地域の652都市<br>（観察研究・短期の影響）",
+      "src": "Liu C, et al. N Engl J Med 2019｜PMID 31433918"
+    },
+    {
+      "type": "stat",
+      "label": "PM2.5の年平均が10μg/m³高いと",
+      "prefix": "+",
+      "count": 7.3,
+      "unit": "%",
+      "sub": "死亡のリスク（すべての死亡）",
+      "note": "米国の高齢者など約6093万人<br>（観察研究・2000〜2012年）",
+      "src": "Di Q, et al. N Engl J Med 2017｜PMID 28657878"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "PM2.5が多いと",
+        "死亡増加と関連"
+      ],
+      "take": "息切れやせきが続くときは<br>医療機関に相談を",
+      "src": "Cohen 2017／Liu 2019／Di 2017｜PMID 28408086／PMID 31433918／PMID 28657878"
+    }
+  ],
+  "narration": [
+    "空気の汚れと死亡、海外の研究から見ます。",
+    "関連する死亡は、世界で約四百二十万人と推計されました。",
+    "濃度が上がった日は、呼吸器の死亡が〇・七四パーセント増加。",
+    "年平均が高いと、死亡のリスクが七・三パーセント高い関連でした。",
+    "息切れやせきが続くときは、医療機関に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "420",
+      "from": "4·2",
+      "derivation": "4·2 million deaths → 約420万人",
+      "source": "PMID 28408086",
+      "quote": "Exposure to PM_2·5_ caused 4·2 million (95% uncertainty interval [UI] 3·7 million to 4·8 million) deaths"
+    },
+    {
+      "scene": 1,
+      "value": "7.6",
+      "from": "7·6",
+      "derivation": "7·6% of total global deaths → 7.6%",
+      "source": "PMID 28408086",
+      "quote": "representing 7·6% of total global deaths and 4·2% of global DALYs"
+    },
+    {
+      "scene": 1,
+      "value": "2015",
+      "source": "PMID 28408086",
+      "quote": "Ambient PM_2·5_ was the fifth-ranking mortality risk factor in 2015."
+    },
+    {
+      "scene": 2,
+      "value": "10",
+      "source": "PMID 31433918",
+      "quote": "an increase of 10 μg per cubic meter in the 2-day moving average of PM_10_ concentration"
+    },
+    {
+      "scene": 2,
+      "value": "0.68",
+      "source": "PMID 31433918",
+      "quote": "The corresponding increases in daily mortality for the same change in PM_2.5_ concentration were 0.68% (95% CI, 0.59 to 0.77), 0.55% (95% CI, 0.45 to 0.66), and 0.74% (95% CI, 0.53 to 0.95)."
+    },
+    {
+      "scene": 2,
+      "value": "0.74",
+      "source": "PMID 31433918",
+      "quote": "The corresponding increases in daily mortality for the same change in PM_2.5_ concentration were 0.68% (95% CI, 0.59 to 0.77), 0.55% (95% CI, 0.45 to 0.66), and 0.74% (95% CI, 0.53 to 0.95)."
+    },
+    {
+      "scene": 2,
+      "value": "652",
+      "source": "PMID 31433918",
+      "quote": "Daily data on mortality and air pollution were collected from 652 cities in 24 countries or regions."
+    },
+    {
+      "scene": 2,
+      "value": "24",
+      "source": "PMID 31433918",
+      "quote": "Daily data on mortality and air pollution were collected from 652 cities in 24 countries or regions."
+    },
+    {
+      "scene": 3,
+      "value": "10",
+      "source": "PMID 28657878",
+      "quote": "Increases of 10 μg per cubic meter in PM_2.5_ and of 10 ppb in ozone were associated with increases in all-cause mortality of 7.3% (95% confidence interval [CI], 7.1 to 7.5)"
+    },
+    {
+      "scene": 3,
+      "value": "7.3",
+      "source": "PMID 28657878",
+      "quote": "Increases of 10 μg per cubic meter in PM_2.5_ and of 10 ppb in ozone were associated with increases in all-cause mortality of 7.3% (95% confidence interval [CI], 7.1 to 7.5)"
+    },
+    {
+      "scene": 3,
+      "value": "6093",
+      "from": "60,925,443",
+      "derivation": "60,925,443人 → 約6093万人",
+      "source": "PMID 28657878",
+      "quote": "We constructed an open cohort of all Medicare beneficiaries (60,925,443 persons) in the continental United States from the years 2000 through 2012"
+    },
+    {
+      "scene": 3,
+      "value": "2000",
+      "source": "PMID 28657878",
+      "quote": "We constructed an open cohort of all Medicare beneficiaries (60,925,443 persons) in the continental United States from the years 2000 through 2012"
+    },
+    {
+      "scene": 3,
+      "value": "2012",
+      "source": "PMID 28657878",
+      "quote": "We constructed an open cohort of all Medicare beneficiaries (60,925,443 persons) in the continental United States from the years 2000 through 2012"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "なし（治療・薬・機器は紹介しない。大気汚染の疫学のみ）",
+      "status": "not-applicable",
+      "evidence": "動画に治療・薬・ワクチン・機器は登場しない（topics.json の hint「治療の紹介なし・疫学のみ」に従った）。まとめの「医療機関に相談を」は一般的な受診の勧めで、特定の治療ではない"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "2.5",
+      "reason": "「PM2.5」は粒子の大きさ（2.5μm以下）を表す物質の名前"
+    },
+    {
+      "scene": 0,
+      "value": "3",
+      "reason": "紹介する研究の数（Cohen 2017・Liu 2019・Di 2017）"
+    },
+    {
+      "scene": 1,
+      "value": "2.5",
+      "reason": "「PM2.5」は物質の名前"
+    },
+    {
+      "scene": 2,
+      "value": "2.5",
+      "reason": "「PM2.5」は物質の名前"
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "reason": "「1日あたり」という単位（数値データではない）"
+    },
+    {
+      "scene": 3,
+      "value": "2.5",
+      "reason": "「PM2.5」は物質の名前"
+    },
+    {
+      "scene": 4,
+      "value": "2.5",
+      "reason": "「PM2.5」は物質の名前"
+    }
+  ],
+  "youtube": {
+    "title": "海外の研究でわかったPM2.5と死亡の関係【30秒でわかるエビデンス】",
+    "summary": "世界の疾病負荷研究（GBD 2015）では、PM2.5に関連する死亡は2015年に約420万人（世界の死亡の7.6%）と推計されました。24の国・地域の652都市の研究では、PM2.5が10μg/m³増えた日に1日の死亡が0.68%、呼吸器の死亡が0.74%増えていました。米国の約6093万人の研究では、年平均が10μg/m³高いと死亡のリスクが7.3%高い関連がありました（いずれも観察研究）。息切れやせきが続くときは医療機関に相談してください。",
+    "tags": [
+      "大気汚染",
+      "PM2.5",
+      "COPD",
+      "肺の健康",
+      "呼吸器",
+      "エビデンス"
+    ],
+    "hashtags": [
+      "#大気汚染",
+      "#PM25"
+    ]
+  }
+}
