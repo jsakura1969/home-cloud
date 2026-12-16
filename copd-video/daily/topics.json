@@ -504,7 +504,13 @@
       "hint": "PM2.5 と呼吸器死亡の大規模コホート・GBD 【日本：治療の紹介なし】疫学のみ",
       "date": "2026-12-16",
       "number": 34,
-      "video": "daily/2026-12-16/short.mp4"
+      "video": "daily/2026-12-16/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-12-16j",
+        "number": 34,
+        "video": "daily/2026-12-16j/short.mp4"
+      }
     }
   ]
 }

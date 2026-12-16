@@ -1,0 +1,14 @@
+PMID: 33778339
+Title: Long-term exposure to fine particulate matter and natural-cause and cause-specific mortality in Japan.
+Authors: Yorifuji T, Kashima S, Tani Y, Yamakawa J, Doi H.
+Journal: Environmental epidemiology (Philadelphia, Pa.). 2019 Jun;3(3):e051
+DOI: 10.1097/EE9.0000000000000051
+
+Abstract:
+BACKGROUND: A number of studies have linked long-term exposure to particulate matter with aerodynamic diameter <2.5 µm (PM_2.5_) with mortality, but most of these studies were conducted in Europe and North America. Studies in Asian countries had been conducted at relatively high exposures. We evaluated the association of long-term exposure to PM_2.5_ and natural-cause and cause-specific mortality in Japan, where PM_2.5_ levels are relatively low compared with levels in other Asian countries.
+
+METHODS: A cohort of 75,531 participants underwent basic health checkups in Okayama City in 2006 or 2007. We followed the participants until the end of 2016. Average PM_2.5_ levels from 2006 to 2010 were obtained and assigned to the participants by geographical location. We used the Cox proportional hazard models to estimate hazard ratios for a 5-μg/m^3^ increase in PM_2.5_ levels for natural-cause or cause-specific mortality, adjusting for potential confounders.
+
+RESULTS: PM_2.5_ exposure was associated with increased risk of mortality; the hazard ratios were 1.29 (95% confidence interval = 1.18, 1.41) for mortality from natural causes, 1.16 (1.02, 1.32) for cardiorespiratory mortality, and 1.63 (1.13, 2.34) for lung cancer mortality. PM_2.5_ exposure was more strongly associated with cardiorespiratory mortality from hypertension, pneumonia and influenza, and chronic obstructive pulmonary disease than with ischemic heart disease or cerebrovascular disease. Elderly participants and smokers tended to have higher effect estimates.
+
+CONCLUSION: Long-term exposure to PM_2.5_ can increase the risk of natural-cause, cardiorespiratory, and lung cancer mortality in Japan.

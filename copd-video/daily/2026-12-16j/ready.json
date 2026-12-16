@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-16j",
+  "topicId": "air-pollution-lung",
+  "edition": "japan",
+  "number": 34,
+  "checks": [
+    "topic air-pollution-lung（日本版）",
+    "日本のデータ 14 件",
+    "14 claims verified against 3 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.6 LUFS peak -2.9",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-16T13:45:57.190Z"
+}

@@ -1,0 +1,14 @@
+PMID: 30369511
+Title: Japanese Nationwide Study on the Association Between Short-term Exposure to Particulate Matter and Mortality.
+Authors: Michikawa T, Ueda K, Takami A, Sugata S, Yoshino A, Nitta H, Yamazaki S.
+Journal: Journal of epidemiology. 2019 Dec 05;29(12):471-477
+DOI: 10.2188/jea.JE20180122
+
+Abstract:
+BACKGROUND: From around 2012, the use of automated equipment for fine particulate matter (PM_2.5_) measurement with equivalence to a reference method has become popular nationwide in Japan. This enabled us to perform a national health effect assessment employing PM_2.5_ concentrations based on the standardized measurement method. We evaluated the association between non-accidental mortality and short-term exposure to PM_2.5_ and coarse particulate matter (PM), with the latter estimated as the difference between suspended particulate matter and PM_2.5_, for the fiscal years 2012-2014.
+
+METHODS: This was a time-stratified case-crossover study in 100 highly-populated Japanese cities. Mortality data was obtained from the Ministry of Health, Labour and Welfare. City-specific estimates of PM-mortality association were calculated by applying a conditional logistic regression analysis, and combined with a random-effects meta-analysis.
+
+RESULTS: The respective averages of daily mean concentration were 14.6 µg/m^3^ for PM_2.5_ and 6.4 µg/m^3^ for coarse PM. A 10 µg/m^3^ increase in PM_2.5_ concentrations for the average of the day of death and the previous day was associated with an increase of 1.3% (95% confidence interval (CI), 0.9-1.6%) in total non-accidental mortality. For cause-specific mortality, PM_2.5_ was positively associated with cardiovascular and respiratory mortality. After adjustment for PM_2.5_, we observed a 1.4% (95% CI, 0.2-2.6%) increase in total mortality with a 10 µg/m^3^ increase in coarse PM.
+
+CONCLUSION: The study revealed that short-term exposure to PM_2.5_ had adverse effects on total non-accidental, cardiovascular, and respiratory mortality in Japan. Coarse PM exposure also increased the risk of total mortality.

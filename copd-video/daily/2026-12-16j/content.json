@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-16j",
+  "edition": "japan",
+  "topicId": "air-pollution-lung",
+  "theme": "日本のPM2.5と死亡の研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "大気汚染と肺",
+      "title": "日本の<br>PM2.5",
+      "sub": "死亡との関係を<br>日本の研究から"
+    },
+    {
+      "type": "stat",
+      "label": "PM2.5が10μg/m³増えた日",
+      "prefix": "+",
+      "count": 1.3,
+      "unit": "%",
+      "sub": "事故以外の死亡が増加",
+      "note": "日本の100都市（2012〜2014年度）<br>平均濃度は14.6μg/m³",
+      "src": "Michikawa T, et al. J Epidemiol 2019｜PMID 30369511"
+    },
+    {
+      "type": "duo",
+      "label": "年平均が5μg/m³高いと（岡山市）",
+      "cards": [
+        {
+          "name": "病気による死亡",
+          "value": "1.29倍",
+          "sub": "ハザード比",
+          "tone": "muted"
+        },
+        {
+          "name": "肺がんの死亡",
+          "value": "1.63倍",
+          "sub": "ハザード比"
+        }
+      ],
+      "note": "健診を受けた75,531人を追跡<br>（観察研究）",
+      "src": "Yorifuji T, et al. Environ Epidemiol 2019｜PMID 33778339"
+    },
+    {
+      "type": "stat",
+      "label": "茨城県の46,974人（約10年）",
+      "big": "有意差なし",
+      "sub": "長期の濃度と死亡の関連",
+      "note": "濃度8.3〜13.1μg/m³の地域<br>研究によって結果が分かれる",
+      "src": "Michikawa T, et al. J Atheroscler Thromb 2025｜PMID 39864858"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "PM2.5と死亡",
+        "関連の報告あり"
+      ],
+      "take": "息切れやせきが続くときは<br>医療機関に相談を",
+      "src": "Michikawa 2019／Yorifuji 2019／Michikawa 2025｜PMID 30369511／PMID 33778339／PMID 39864858"
+    }
+  ],
+  "narration": [
+    "空気の汚れと死亡、日本の研究から見ます。",
+    "百都市の研究で、濃度が上がった日は死亡が一・三パーセント増加。",
+    "岡山市の研究では、肺がんの死亡が一・六三倍でした。",
+    "一方、茨城県の研究では、はっきりした差は見られませんでした。",
+    "息切れやせきが続くときは、医療機関に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "10",
+      "source": "PMID 30369511",
+      "quote": "A 10 µg/m^3^ increase in PM_2.5_ concentrations for the average of the day of death and the previous day was associated with an increase of 1.3% (95% confidence interval (CI), 0.9-1.6%) in total non-accidental mortality."
+    },
+    {
+      "scene": 1,
+      "value": "1.3",
+      "source": "PMID 30369511",
+      "quote": "A 10 µg/m^3^ increase in PM_2.5_ concentrations for the average of the day of death and the previous day was associated with an increase of 1.3% (95% confidence interval (CI), 0.9-1.6%) in total non-accidental mortality."
+    },
+    {
+      "scene": 1,
+      "value": "100",
+      "source": "PMID 30369511",
+      "quote": "This was a time-stratified case-crossover study in 100 highly-populated Japanese cities."
+    },
+    {
+      "scene": 1,
+      "value": "2012",
+      "source": "PMID 30369511",
+      "quote": "for the fiscal years 2012-2014."
+    },
+    {
+      "scene": 1,
+      "value": "2014",
+      "source": "PMID 30369511",
+      "quote": "for the fiscal years 2012-2014."
+    },
+    {
+      "scene": 1,
+      "value": "14.6",
+      "source": "PMID 30369511",
+      "quote": "The respective averages of daily mean concentration were 14.6 µg/m^3^ for PM_2.5_"
+    },
+    {
+      "scene": 2,
+      "value": "5",
+      "source": "PMID 33778339",
+      "quote": "We used the Cox proportional hazard models to estimate hazard ratios for a 5-μg/m^3^ increase in PM_2.5_ levels"
+    },
+    {
+      "scene": 2,
+      "value": "1.29",
+      "source": "PMID 33778339",
+      "quote": "the hazard ratios were 1.29 (95% confidence interval = 1.18, 1.41) for mortality from natural causes"
+    },
+    {
+      "scene": 2,
+      "value": "1.63",
+      "source": "PMID 33778339",
+      "quote": "and 1.63 (1.13, 2.34) for lung cancer mortality."
+    },
+    {
+      "scene": 2,
+      "value": "75531",
+      "from": "75,531",
+      "derivation": "75,531 participants → 75,531人（画面は桁区切りあり）",
+      "source": "PMID 33778339",
+      "quote": "A cohort of 75,531 participants underwent basic health checkups in Okayama City in 2006 or 2007."
+    },
+    {
+      "scene": 3,
+      "value": "46974",
+      "from": "46,974",
+      "derivation": "46,974 participants → 46,974人（画面は桁区切りあり）",
+      "source": "PMID 39864858",
+      "quote": "We used data of 46,974 participants (19,707 men; 27,267 women), who were enrolled in 2009 and followed up until 2019"
+    },
+    {
+      "scene": 3,
+      "value": "10",
+      "source": "PMID 39864858",
+      "quote": "During the average follow-up of 10 years, we confirmed 2,789 all-cause deaths."
+    },
+    {
+      "scene": 3,
+      "value": "8.3",
+      "source": "PMID 39864858",
+      "quote": "In this population exposed to PM_2.5_ at concentrations of 8.3-13.1 µg/m^3^, there was no evidence that long-term exposure to PM_2.5_ had adverse effects on mortality."
+    },
+    {
+      "scene": 3,
+      "value": "13.1",
+      "source": "PMID 39864858",
+      "quote": "In this population exposed to PM_2.5_ at concentrations of 8.3-13.1 µg/m^3^, there was no evidence that long-term exposure to PM_2.5_ had adverse effects on mortality."
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 30369511",
+      "reason": "日本の人口の多い100都市の研究（死亡データは厚生労働省）"
+    },
+    {
+      "source": "PMID 33778339",
+      "reason": "岡山市の健診受診者の日本のコホート"
+    },
+    {
+      "source": "PMID 39864858",
+      "reason": "茨城県健康研究（日本の地域コホート）"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "なし（治療・薬・機器は紹介しない。大気汚染の疫学のみ）",
+      "status": "not-applicable",
+      "evidence": "動画に治療・薬・ワクチン・機器は登場しない（topics.json の hint「治療の紹介なし・疫学のみ」に従った）。まとめの「医療機関に相談を」は一般的な受診の勧めで、特定の治療ではない"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "2.5",
+      "reason": "「PM2.5」は粒子の大きさ（2.5μm以下）を表す物質の名前"
+    },
+    {
+      "scene": 1,
+      "value": "2.5",
+      "reason": "「PM2.5」は物質の名前"
+    },
+    {
+      "scene": 4,
+      "value": "2.5",
+      "reason": "「PM2.5」は物質の名前"
+    }
+  ],
+  "youtube": {
+    "title": "日本の研究でわかったPM2.5と死亡の関係【30秒でわかるエビデンス】",
+    "summary": "日本の100都市の研究（2012〜2014年度）では、PM2.5が10μg/m³増えた日に事故以外の死亡が1.3%増えていました。岡山市の健診受診者75,531人の研究では、年平均が5μg/m³高いと病気による死亡のハザード比が1.29、肺がんの死亡が1.63でした。一方、茨城県の46,974人の研究（濃度8.3〜13.1μg/m³）では死亡との有意な関連は見られず、研究によって結果が分かれています（いずれも観察研究）。息切れやせきが続くときは医療機関に相談してください。",
+    "tags": [
+      "大気汚染",
+      "PM2.5",
+      "日本",
+      "肺の健康",
+      "呼吸器",
+      "エビデンス"
+    ],
+    "hashtags": [
+      "#大気汚染",
+      "#PM25"
+    ]
+  }
+}
