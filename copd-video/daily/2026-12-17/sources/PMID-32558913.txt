@@ -1,0 +1,22 @@
+PMID: 32558913
+Title: Effectiveness of a Mouth Care Program Provided by Nursing Home Staff vs Standard Care on Reducing Pneumonia Incidence: A Cluster Randomized Trial.
+Authors: Zimmerman S, Sloane PD, Ward K, Wretman CJ, Stearns SC, Poole P, Preisser JS.
+Journal: JAMA network open. 2020 Jun 1
+DOI: 10.1001/jamanetworkopen.2020.4321
+
+Abstract:
+IMPORTANCE: Pneumonia affects more than 250 000 nursing home (NH) residents annually. A strategy to reduce pneumonia is to provide daily mouth care, especially to residents with dementia.
+
+OBJECTIVE: To evaluate the effectiveness of Mouth Care Without a Battle, a program that increases staff knowledge and attitudes regarding oral hygiene, changes mouth care, and improves oral hygiene, in reducing the incidence of pneumonia among NH residents.
+
+DESIGN, SETTING, AND PARTICIPANTS: This pragmatic cluster randomized trial observing 2152 NH residents for up to 2 years was conducted from September 2014 to May 2017. Data collectors were masked to study group. The study included 14 NHs from regions of North Carolina that evidenced proportionately high rehospitalization rates for pneumonia and long-term care residents. Nursing homes were pair matched and randomly assigned to intervention or control groups.
+
+INTERVENTION: Mouth Care Without a Battle is a standardized program that teaches that mouth care is health care, provides instruction on individualized techniques and products for mouth care, and trains caregivers to provide care to residents who are resistant and in special situations. The control condition was standard mouth care.
+
+MAIN OUTCOMES AND MEASURES: Pneumonia incidence (primary) and hospitalization and mortality (secondary), obtained from medical records.
+
+RESULTS: Overall, the study enrolled 2152 residents (mean [SD] age, 79.4 [12.4] years; 1281 [66.2%] women; 1180 [62.2%] white residents). Participants included 1219 residents (56.6%) in 7 intervention NHs and 933 residents (43.4%) in 7 control NHs. During the 2-year study period, the incidence rate of pneumonia per 1000 resident-days was 0.67 and 0.72 in the intervention and control NHs, respectively. Neither the primary (unadjusted) nor secondary (covariate-adjusted) analyses found a significant reduction in pneumonia due to Mouth Care Without a Battle during 2 years (unadjusted incidence rate ratio, 0.90; upper bound of 1-sided 95% CI, 1.24; P = .27; adjusted incidence rate ratio, 0.92; upper bound of 1-sided 95% CI, 1.27; P = .30). In the second year, the rate of pneumonia was nonsignificantly higher in intervention NHs. Adjusted post hoc analyses limited to the first year found a significant reduction in pneumonia incidence in intervention NHs (IRR, 0.69; upper bound of 1-sided 95% CI, 0.94; P = .03).
+
+CONCLUSIONS AND RELEVANCE: This matched-pairs cluster randomized trial of a mouth care program compared with standard care was not effective in reducing pneumonia incidence at 2 years, although reduction was found during the first year. The lack of significant results in the second year may be associated with sustainability. Improving mouth care in US NHs may require the presence and support of dedicated oral care aides.
+
+TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT03817450.

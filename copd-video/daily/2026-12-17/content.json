@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-17",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "aspiration-pneumonia",
+  "theme": "海外の誤嚥性肺炎と口のケア研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "誤嚥性肺炎",
+      "title": "肺炎と<br>口のケア",
+      "sub": "海外の大規模な研究<br>3つから"
+    },
+    {
+      "type": "stat",
+      "label": "肺炎のうち誤嚥性肺炎の割合",
+      "count": 25,
+      "unit": "%",
+      "sub": "30日死亡は他の肺炎の2.56倍",
+      "note": "44研究・約128万人の高齢者<br>（観察研究のメタ解析）",
+      "src": "Almirall J, et al. Eur Respir Rev 2025｜PMID 41062168"
+    },
+    {
+      "type": "duo",
+      "label": "専門的な口腔ケア vs 通常のケア",
+      "cards": [
+        {
+          "name": "肺炎の発症",
+          "value": "差は不明",
+          "sub": "5018人の試験",
+          "tone": "muted"
+        },
+        {
+          "name": "肺炎による死亡",
+          "value": "0.43倍",
+          "sub": "454人・24か月"
+        }
+      ],
+      "note": "試験の偏りのリスクが高く<br>確実性は低い（コクラン）",
+      "src": "Cao Y, et al. Cochrane Database Syst Rev 2022｜PMID 36383760"
+    },
+    {
+      "type": "compare",
+      "label": "肺炎の発生（1000人・日あたり）",
+      "bars": [
+        {
+          "name": "通常のケア",
+          "value": 0.72,
+          "tone": "muted"
+        },
+        {
+          "name": "口のケア講習",
+          "value": 0.67,
+          "tone": "accent"
+        }
+      ],
+      "caption": "2年間で<b>有意差なし</b>",
+      "note": "米国の介護施設14か所・2152人",
+      "src": "Zimmerman S, et al. JAMA Netw Open 2020｜PMID 32558913"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "口のケアの",
+        "効果は検証中"
+      ],
+      "take": "むせや発熱が続くときは<br>医療機関に相談を",
+      "src": "Almirall 2025／Cao 2022／Zimmerman 2020｜PMID 41062168／PMID 36383760／PMID 32558913"
+    }
+  ],
+  "narration": [
+    "誤嚥性肺炎と口のケア、海外の研究から見ます。",
+    "肺炎の二十五パーセントが、誤嚥性肺炎と推計されました。",
+    "専門的な口腔ケアで、肺炎による死亡が減った可能性があります。",
+    "一方、米国の試験では、肺炎の発生に有意な差はありませんでした。",
+    "むせや発熱が続くときは、医療機関に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "25",
+      "source": "PMID 41062168",
+      "quote": "The pooled prevalence of ACAP was 25% (95% CI 19-31)"
+    },
+    {
+      "scene": 1,
+      "value": "30",
+      "source": "PMID 41062168",
+      "quote": "higher 30-day mortality (risk ratio 2.56, 95% CI 2.12-3.1)"
+    },
+    {
+      "scene": 1,
+      "value": "2.56",
+      "source": "PMID 41062168",
+      "quote": "higher 30-day mortality (risk ratio 2.56, 95% CI 2.12-3.1)"
+    },
+    {
+      "scene": 1,
+      "value": "44",
+      "source": "PMID 41062168",
+      "quote": "49 samples from 44 studies were included, encompassing 1 277 615 older adults (mean age 80.2 years)."
+    },
+    {
+      "scene": 1,
+      "value": "128",
+      "from": "1 277 615",
+      "derivation": "1 277 615 older adults → 約128万人",
+      "source": "PMID 41062168",
+      "quote": "49 samples from 44 studies were included, encompassing 1 277 615 older adults (mean age 80.2 years)."
+    },
+    {
+      "scene": 2,
+      "value": "5018",
+      "source": "PMID 36383760",
+      "quote": "Consistent results from five studies, with 5018 participants, provided insufficient evidence of a difference between professional oral care and usual (simple, self-administered) oral care in the incidence of pneumonia."
+    },
+    {
+      "scene": 2,
+      "value": "0.43",
+      "source": "PMID 36383760",
+      "quote": "professional oral care may reduce the risk of pneumonia-associated mortality compared with usual oral care at 24 months' follow-up (RR 0.43, 95% CI 0.25 to 0.76, 454 participants)"
+    },
+    {
+      "scene": 2,
+      "value": "454",
+      "source": "PMID 36383760",
+      "quote": "professional oral care may reduce the risk of pneumonia-associated mortality compared with usual oral care at 24 months' follow-up (RR 0.43, 95% CI 0.25 to 0.76, 454 participants)"
+    },
+    {
+      "scene": 2,
+      "value": "24",
+      "source": "PMID 36383760",
+      "quote": "professional oral care may reduce the risk of pneumonia-associated mortality compared with usual oral care at 24 months' follow-up (RR 0.43, 95% CI 0.25 to 0.76, 454 participants)"
+    },
+    {
+      "scene": 3,
+      "value": "0.67",
+      "source": "PMID 32558913",
+      "quote": "During the 2-year study period, the incidence rate of pneumonia per 1000 resident-days was 0.67 and 0.72 in the intervention and control NHs, respectively."
+    },
+    {
+      "scene": 3,
+      "value": "0.72",
+      "source": "PMID 32558913",
+      "quote": "During the 2-year study period, the incidence rate of pneumonia per 1000 resident-days was 0.67 and 0.72 in the intervention and control NHs, respectively."
+    },
+    {
+      "scene": 3,
+      "value": "1000",
+      "source": "PMID 32558913",
+      "quote": "During the 2-year study period, the incidence rate of pneumonia per 1000 resident-days was 0.67 and 0.72 in the intervention and control NHs, respectively."
+    },
+    {
+      "scene": 3,
+      "value": "2",
+      "source": "PMID 32558913",
+      "quote": "Neither the primary (unadjusted) nor secondary (covariate-adjusted) analyses found a significant reduction in pneumonia due to Mouth Care Without a Battle during 2 years"
+    },
+    {
+      "scene": 3,
+      "value": "14",
+      "source": "PMID 32558913",
+      "quote": "The study included 14 NHs from regions of North Carolina"
+    },
+    {
+      "scene": 3,
+      "value": "2152",
+      "source": "PMID 32558913",
+      "quote": "This pragmatic cluster randomized trial observing 2152 NH residents for up to 2 years was conducted from September 2014 to May 2017."
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "口腔ケア（歯みがき・入れ歯の清掃・歯科職による専門的な口腔ケア、介護職員向けの口のケア講習）",
+      "status": "not-applicable",
+      "evidence": "薬・ワクチン・機器ではないケアの方法。動画では特定の薬剤（洗口液の成分など）の名前は出さない。topics.json の hint「口腔ケアは国内で実施可」。まとめの「医療機関に相談を」は一般的な受診の勧め"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "3",
+      "reason": "紹介する研究の数（Almirall 2025・Cao 2022・Zimmerman 2020）"
+    }
+  ],
+  "youtube": {
+    "title": "海外の研究でわかった誤嚥性肺炎と口のケア【30秒でわかるエビデンス】",
+    "summary": "44研究・約128万人の高齢者のメタ解析では、肺炎のうち誤嚥性肺炎は25%と推計され、30日以内の死亡は誤嚥のない肺炎の2.56倍でした（観察研究）。介護施設のコクランレビューでは、専門的な口腔ケアで肺炎による死亡が0.43倍だった一方、肺炎の発症の差は不明で、確実性は低いとされました。米国の介護施設14か所・2152人の試験では、口のケア講習で肺炎の発生に2年間で有意差はありませんでした。むせや発熱が続くときは医療機関に相談してください。",
+    "tags": [
+      "誤嚥性肺炎",
+      "口腔ケア",
+      "肺炎",
+      "高齢者",
+      "呼吸器",
+      "エビデンス"
+    ],
+    "hashtags": [
+      "#誤嚥性肺炎",
+      "#口腔ケア"
+    ]
+  }
+}
