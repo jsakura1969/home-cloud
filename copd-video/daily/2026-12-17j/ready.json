@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-17j",
+  "topicId": "aspiration-pneumonia",
+  "edition": "japan",
+  "number": 35,
+  "checks": [
+    "topic aspiration-pneumonia（日本版）",
+    "日本のデータ 15 件",
+    "15 claims verified against 3 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.1 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-17T13:46:21.586Z"
+}

@@ -1,0 +1,14 @@
+PMID: 34329339
+Title: Characteristics of aspiration pneumonia patients in acute care hospitals: A multicenter, retrospective survey in Northern Japan.
+Authors: Suzuki J, Ikeda R, Kato K, Kakuta R, Kobayashi Y, Ohkoshi A, Ishii R, Hirano-Kawamoto A, Ohta J, Kawata R, et al.
+Journal: PloS one. 2021
+DOI: 10.1371/journal.pone.0254261
+
+Abstract:
+BACKGROUND: Pneumonia is a common cause of illness and death of the elderly in Japan. Its prevalence is escalating globally with the aging of population. To describe the latest trends in pneumonia hospitalizations, especially aspiration pneumonia (AP) cases, we assessed the clinical records of pneumonia patients admitted to core acute care hospitals in Miyagi prefecture, Japan.
+
+METHODS: A retrospective multi-institutional joint research was conducted for hospitalized pneumonia patients aged ≥20 years from January 2019 to December 2019. Clinical data of patients were collected from the medical records of eight acute care hospitals.
+
+RESULTS: Out of the 1,800 patients included in this study, 79% of the hospitalized pneumonia patients were aged above 70 years. The most common age group was in the 80s. The ratio of AP to total pneumonia cases increased with age, and 692 out of 1,800 patients had AP. In univariate analysis, these patients had significantly older ages, lower body mass index (BMI), a lower ratio of normal diet intake and homestay before hospitalization, along with more AP recurrences and comorbidities. During hospitalization, AP patients had extended fasting periods, more swallowing assessments and interventions, longer hospitalization, and higher in-hospital mortality rate than non-AP patients. A total of 7% and 2% AP patients underwent video endoscopy and video fluorography respectively. In multivariate analysis, lower BMI, lower C-reactive protein, a lower ratio of homestay before hospitalization, a higher complication rate of cerebrovascular disease, dementia, and neuromuscular disease were noted as a characteristic of AP patients. Swallowing interventions were performed for 51% of the AP patients who had been hospitalized for more than two weeks. In univariate analysis, swallowing intervention improved in-hospital mortality. Lower AP recurrence before hospitalization and a lower ratio of homestay before hospitalization were indicated as characteristics of AP patients of the swallowing intervention group from multivariate analysis. Change in dietary pattern from normal to modified diet was observed more frequently in the swallowing intervention group.
+
+CONCLUSION: AP accounts for 38.4% of all pneumonia cases in acute care hospitals in Northern Japan. The use of swallowing evaluations and interventions, which may reduce the risk of dysphagia and may associate with lowering mortality in AP patients, is still not widespread.

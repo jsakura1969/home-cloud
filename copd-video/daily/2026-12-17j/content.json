@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-17j",
+  "edition": "japan",
+  "topicId": "aspiration-pneumonia",
+  "theme": "日本の誤嚥性肺炎の統計と研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "誤嚥性肺炎",
+      "title": "日本の<br>死因の第6位",
+      "sub": "日本の統計と<br>研究から"
+    },
+    {
+      "type": "stat",
+      "label": "誤嚥性肺炎による死亡（2025年）",
+      "count": 64396,
+      "unit": "人",
+      "sub": "死因の第6位（男女とも）",
+      "note": "男性38,567人・女性25,829人<br>人口動態統計（概数）",
+      "src": "厚生労働省 令和7年 人口動態統計月報年計（概数）"
+    },
+    {
+      "type": "stat",
+      "label": "入院した肺炎のうち誤嚥性肺炎",
+      "count": 38.4,
+      "unit": "%",
+      "sub": "1,800人中692人（2019年）",
+      "note": "宮城県の急性期の8病院<br>（後ろ向き調査）",
+      "src": "Suzuki J, et al. PLoS One 2021｜PMID 34329339"
+    },
+    {
+      "type": "stat",
+      "label": "65歳以上・誤嚥性肺炎で入院",
+      "count": 14.9,
+      "unit": "%",
+      "sub": "入院中に亡くなった割合",
+      "note": "全国の入院データ46,980人<br>（2018年）",
+      "src": "Kudoh R, et al. Antibiotics 2025｜PMID 40867938"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "誤嚥性肺炎は",
+        "身近な死因"
+      ],
+      "take": "むせや発熱が続くときは<br>医療機関に相談を",
+      "src": "厚生労働省 人口動態統計／Suzuki 2021／Kudoh 2025｜PMID 34329339／PMID 40867938"
+    }
+  ],
+  "narration": [
+    "誤嚥性肺炎、日本の統計と研究から見ます。",
+    "二〇二五年は、誤嚥性肺炎で約六万四千人が亡くなりました。",
+    "宮城県の病院では、入院した肺炎の三十八・四パーセントが誤嚥性肺炎。",
+    "全国の入院データでは、十四・九パーセントが入院中に亡くなりました。",
+    "むせや発熱が続くときは、医療機関に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 0,
+      "value": "6",
+      "source": "MHLW-jinkou2025",
+      "quote": "誤嚥性肺炎 6 64 396 53.9 6 38 567 66.5 6 25 829 42.1"
+    },
+    {
+      "scene": 1,
+      "value": "64396",
+      "from": "64 396",
+      "derivation": "表の数字は空白で桁区切り（64 396 → 64,396人）",
+      "source": "MHLW-jinkou2025",
+      "quote": "誤嚥性肺炎 6 64 396 53.9 6 38 567 66.5 6 25 829 42.1"
+    },
+    {
+      "scene": 1,
+      "value": "6",
+      "source": "MHLW-jinkou2025",
+      "quote": "誤嚥性肺炎 6 64 396 53.9 6 38 567 66.5 6 25 829 42.1"
+    },
+    {
+      "scene": 1,
+      "value": "38567",
+      "from": "38 567",
+      "derivation": "男性の死亡数（38 567 → 38,567人）",
+      "source": "MHLW-jinkou2025",
+      "quote": "誤嚥性肺炎 6 64 396 53.9 6 38 567 66.5 6 25 829 42.1"
+    },
+    {
+      "scene": 1,
+      "value": "25829",
+      "from": "25 829",
+      "derivation": "女性の死亡数（25 829 → 25,829人）",
+      "source": "MHLW-jinkou2025",
+      "quote": "誤嚥性肺炎 6 64 396 53.9 6 38 567 66.5 6 25 829 42.1"
+    },
+    {
+      "scene": 1,
+      "value": "2025",
+      "source": "MHLW-jinkou2025",
+      "quote": "令和７(2025)年の結果の要約"
+    },
+    {
+      "scene": 2,
+      "value": "38.4",
+      "source": "PMID 34329339",
+      "quote": "AP accounts for 38.4% of all pneumonia cases in acute care hospitals in Northern Japan."
+    },
+    {
+      "scene": 2,
+      "value": "1800",
+      "from": "1,800",
+      "derivation": "1,800 patients → 1,800人",
+      "source": "PMID 34329339",
+      "quote": "692 out of 1,800 patients had AP"
+    },
+    {
+      "scene": 2,
+      "value": "692",
+      "source": "PMID 34329339",
+      "quote": "692 out of 1,800 patients had AP"
+    },
+    {
+      "scene": 2,
+      "value": "2019",
+      "source": "PMID 34329339",
+      "quote": "A retrospective multi-institutional joint research was conducted for hospitalized pneumonia patients aged ≥20 years from January 2019 to December 2019."
+    },
+    {
+      "scene": 2,
+      "value": "8",
+      "from": "eight",
+      "derivation": "eight acute care hospitals → 8病院",
+      "source": "PMID 34329339",
+      "quote": "Clinical data of patients were collected from the medical records of eight acute care hospitals."
+    },
+    {
+      "scene": 3,
+      "value": "65",
+      "source": "PMID 40867938",
+      "quote": "Nationwide data collected from patients aged ≥65 years who were hospitalized due to aspiration pneumonia from January 2018 to December 2018 were analyzed."
+    },
+    {
+      "scene": 3,
+      "value": "2018",
+      "source": "PMID 40867938",
+      "quote": "Nationwide data collected from patients aged ≥65 years who were hospitalized due to aspiration pneumonia from January 2018 to December 2018 were analyzed."
+    },
+    {
+      "scene": 3,
+      "value": "14.9",
+      "source": "PMID 40867938",
+      "quote": "In total, 7011 (14.9%) patients died during hospitalization."
+    },
+    {
+      "scene": 3,
+      "value": "46980",
+      "from": "46,980",
+      "derivation": "46,980 patients → 46,980人",
+      "source": "PMID 40867938",
+      "quote": "This study included 46,980 patients"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 34329339",
+      "reason": "宮城県の急性期8病院の日本の多施設調査"
+    },
+    {
+      "source": "PMID 40867938",
+      "reason": "日本の全国入院データベース（DPC）の研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "なし（治療・薬・機器は紹介しない。死亡数・入院の統計のみ）",
+      "status": "not-applicable",
+      "evidence": "動画に治療・薬・ワクチン・機器は登場しない（Kudoh 2025 は抗菌薬の研究だが、動画では入院中の死亡割合だけを使い、薬には触れない）。まとめの「医療機関に相談を」は一般的な受診の勧め"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本の統計でわかった誤嚥性肺炎【30秒でわかるエビデンス】",
+    "summary": "厚生労働省の人口動態統計（令和7年・概数）では、2025年の誤嚥性肺炎による死亡は64,396人で、死因の第6位でした（男性38,567人・女性25,829人）。宮城県の8病院の調査（2019年）では、入院した肺炎1,800人のうち692人、38.4%が誤嚥性肺炎でした。全国の入院データ（2018年、65歳以上の46,980人）では、14.9%が入院中に亡くなっていました。むせや発熱が続くときは医療機関に相談してください。",
+    "tags": [
+      "誤嚥性肺炎",
+      "肺炎",
+      "日本",
+      "人口動態統計",
+      "高齢者",
+      "エビデンス"
+    ],
+    "hashtags": [
+      "#誤嚥性肺炎",
+      "#肺炎"
+    ]
+  }
+}
