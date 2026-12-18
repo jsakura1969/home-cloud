@@ -1,0 +1,14 @@
+PMID: 28582488
+Title: Treatment Outcomes of Mycobacterium avium Complex Lung Disease: A Systematic Review and Meta-analysis.
+Authors: Kwak N, Park J, Kim E, Lee CH, Han SK, Yim JJ.
+Journal: Clinical infectious diseases : an official publication of the Infectious Diseases Society of America. 2017 Oct 1;65(7):1077-1084
+DOI: 10.1093/cid/cix517
+
+Abstract:
+BACKGROUND: The advent of macrolides has led to therapeutic advances in the treatment of Mycobacterium avium complex lung disease (MAC-LD). The aim of this study was to elucidate the treatment outcomes of macrolide-containing regimens.
+
+METHODS: We performed a systematic review and meta-analysis of published studies reporting treatment outcomes of macrolide-containing regimens for MAC-LD using the Medline, Embase, and Cochrane Library databases through 31 July 2016. The rates of treatment success, default from treatment, and adverse events of macrolide-containing regimens were assessed. Treatment success was defined as either 12 months of sustained culture negativity while on therapy or achievement of culture conversion and completion of the planned treatment without relapse.
+
+RESULTS: In total, 16 studies involving 1462 patients were included. The rate of treatment success was 60.0% (95% confidence interval [CI], 55.1%-64.8%). The proportion of patients who defaulted from the treatment was 16.0% (95% CI, 12.3%-19.7%). When a thrice-weekly dosing schedule was available, the default rate was 12.0% (95% CI, 8.9%-15.0%). Adverse events necessitating treatment discontinuation or dosage modification of macrolides were observed in 6.4% of patients (95% CI, 3.2%-9.5%), and decreased auditory acuity was the most common adverse event.
+
+CONCLUSIONS: Treatment outcomes of macrolide-containing regimens are relatively poor in terms of both the treatment success and default rates. The default rate could be reduced if a thrice-weekly dosing schedule is available. Clinicians should be aware of decreased auditory function as the most common adverse event associated with macrolide-containing regimens.

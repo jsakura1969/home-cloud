@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-18",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "ntm-mac",
+  "theme": "海外の肺MAC症の治療研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "肺MAC症",
+      "title": "治りにくい<br>肺の感染症",
+      "sub": "海外の研究<br>2つから"
+    },
+    {
+      "type": "stat",
+      "label": "マクロライドを含む標準治療の成功",
+      "count": 60,
+      "unit": "%",
+      "sub": "治療の中断は16%",
+      "note": "16研究・1462人のメタ解析",
+      "src": "Kwak N, et al. Clin Infect Dis 2017｜PMID 28582488"
+    },
+    {
+      "type": "compare",
+      "label": "6か月までに菌が陰性化（%）",
+      "bars": [
+        { "name": "標準治療のみ", "value": 8.9, "tone": "muted" },
+        { "name": "＋アミカシン吸入", "value": 29.0, "tone": "accent" }
+      ],
+      "caption": "主要評価項目で<b>有意に増加</b>",
+      "note": "6か月以上の治療でも菌が消えない<br>336人のランダム化試験（CONVERT）",
+      "src": "Griffith DE, et al. Am J Respir Crit Care Med 2018｜PMID 30216086"
+    },
+    {
+      "type": "duo",
+      "label": "呼吸器の副作用（CONVERT）",
+      "cards": [
+        { "name": "＋アミカシン吸入", "value": "87.4%", "sub": "声がれ・せきなど" },
+        { "name": "標準治療のみ", "value": "50.0%", "sub": "", "tone": "muted" }
+      ],
+      "note": "重い有害事象は20.2%と17.9%",
+      "src": "Griffith DE, et al. Am J Respir Crit Care Med 2018｜PMID 30216086"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["治療は長く", "副作用も確認"],
+      "take": "せきやたんが続くときは<br>呼吸器内科に相談を",
+      "src": "Kwak 2017／Griffith 2018｜PMID 28582488／PMID 30216086"
+    }
+  ],
+  "narration": [
+    "肺マック症の治療を、海外の研究から見ます。",
+    "標準治療の成功は、六十パーセントにとどまりました。",
+    "吸入薬を加えると、菌の陰性化が二十九パーセントに増えました。",
+    "一方、声がれやせきなど、呼吸器の副作用が増えました。",
+    "せきやたんが続くときは、呼吸器内科に相談しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "60", "source": "PMID 28582488", "quote": "The rate of treatment success was 60.0% (95% confidence interval [CI], 55.1%-64.8%)." },
+    { "scene": 1, "value": "16", "source": "PMID 28582488", "quote": "The proportion of patients who defaulted from the treatment was 16.0% (95% CI, 12.3%-19.7%)." },
+    { "scene": 1, "value": "1462", "source": "PMID 28582488", "quote": "In total, 16 studies involving 1462 patients were included." },
+    { "scene": 2, "value": "8.9", "source": "PMID 30216086", "quote": "Culture conversion was achieved by 65 of 224 patients (29.0%) with ALIS + GBT and 10 of 112 (8.9%) with GBT alone" },
+    { "scene": 2, "value": "29", "source": "PMID 30216086", "quote": "Culture conversion was achieved by 65 of 224 patients (29.0%) with ALIS + GBT and 10 of 112 (8.9%) with GBT alone" },
+    { "scene": 2, "value": "6", "source": "PMID 30216086", "quote": "The primary endpoint was culture conversion, defined as three consecutive monthly MAC-negative sputum cultures by Month 6." },
+    { "scene": 2, "value": "336", "from": "224", "derivation": "ALIS + GBT 224人 ＋ GBT-alone 112人 ＝ 336人", "source": "PMID 30216086", "quote": "Enrolled patients (ALIS + GBT, n = 224; GBT-alone, n = 112)" },
+    { "scene": 3, "value": "87.4", "source": "PMID 30216086", "quote": "Respiratory adverse events (primarily dysphonia, cough, and dyspnea) were reported in 87.4% of patients receiving ALIS + GBT and 50.0% receiving GBT alone" },
+    { "scene": 3, "value": "50.0", "source": "PMID 30216086", "quote": "Respiratory adverse events (primarily dysphonia, cough, and dyspnea) were reported in 87.4% of patients receiving ALIS + GBT and 50.0% receiving GBT alone" },
+    { "scene": 3, "value": "20.2", "source": "PMID 30216086", "quote": "serious treatment-emergent adverse events occurred in 20.2% and 17.9% of patients, respectively" },
+    { "scene": 3, "value": "17.9", "source": "PMID 30216086", "quote": "serious treatment-emergent adverse events occurred in 20.2% and 17.9% of patients, respectively" }
+  ],
+  "japan": [
+    {
+      "treatment": "アミカシン リポソーム吸入（アリケイス吸入液590mg）",
+      "status": "approved",
+      "evidence": "PMDA 2020年度承認品目一覧（新医薬品）：R3.3.23 承認、適応症「マイコバクテリウム・アビウムコンプレックス (MAC)による肺非結核性抗酸菌症」 https://www.pmda.go.jp/files/000239965.pdf （sources/PMDA-arikayce-approval.txt）"
+    },
+    {
+      "treatment": "マクロライド系薬（クラリスロマイシン：クラリス錠200・クラリシッド錠200mg）を含む標準治療",
+      "status": "approved",
+      "evidence": "PMDA 2008年度承認品目一覧（新医薬品）：H20.8.29 一変「マイコバクテリウム・アビウムコンプレックス（MAC）症を含む非結核性抗酸菌症を効能・効果とする新効能・新用量医薬品」 https://www.pmda.go.jp/files/000160211.pdf （sources/PMDA-clarithromycin-mac.txt）。動画では個別の併用薬名は出さない"
+    }
+  ],
+  "plainNumbers": [
+    { "scene": 0, "value": "2", "reason": "紹介する研究の数（Kwak 2017・Griffith 2018）" },
+    { "scene": 1, "value": "16", "reason": "メタ解析に含まれた研究の数（16 studies。claims の quote にもあり）" }
+  ],
+  "youtube": {
+    "title": "海外の研究でわかった肺MAC症の治療【30秒でわかるエビデンス】",
+    "summary": "16研究・1462人のメタ解析では、マクロライドを含む標準治療の成功は60.0%、治療の中断は16.0%でした。6か月以上の治療でも菌が消えない336人の国際共同ランダム化試験（CONVERT）では、アミカシン リポソーム吸入を加えると6か月までの菌の陰性化が8.9%から29.0%に増えました（主要評価項目）。一方、声がれ・せきなど呼吸器の副作用は87.4%と50.0%で、重い有害事象は20.2%と17.9%でした。アミカシン リポソーム吸入（アリケイス）は日本でも承認されています。せきやたんが続くときは呼吸器内科に相談してください。",
+    "tags": ["肺MAC症", "非結核性抗酸菌症", "アミカシン", "アリケイス", "呼吸器", "エビデンス"],
+    "hashtags": ["#肺MAC症", "#非結核性抗酸菌症"]
+  }
+}
