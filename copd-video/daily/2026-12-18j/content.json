@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-18j",
+  "edition": "japan",
+  "topicId": "ntm-mac",
+  "theme": "日本の肺MAC症の研究と承認薬",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "肺MAC症",
+      "title": "日本の<br>肺MAC症",
+      "sub": "日本の研究と<br>PMDAの情報から"
+    },
+    {
+      "type": "compare",
+      "label": "肺NTM症の発生（人口10万人あたり）",
+      "bars": [
+        { "name": "2013年", "value": 15.8, "tone": "muted" },
+        { "name": "2017年", "value": 19.2, "tone": "accent" }
+      ],
+      "caption": "4年で<b>17.7%増</b>と推計",
+      "note": "全国の検査室データから推計<br>原因菌の93.0%がMAC",
+      "src": "Hamaguchi Y, et al. ERJ Open Res 2025｜PMID 39963166"
+    },
+    {
+      "type": "stat",
+      "label": "新たに治療を受けた患者（2011年）",
+      "count": 11034,
+      "unit": "人",
+      "sub": "女性が69.6%・平均69.3歳",
+      "note": "全国の医療保険の請求データ<br>（NDB）から",
+      "src": "Izumi K, et al. Ann Am Thorac Soc 2019｜PMID 30339468"
+    },
+    {
+      "type": "duo",
+      "label": "日本でMAC症に承認された薬（例）",
+      "cards": [
+        { "name": "クラリスロマイシン", "value": "2008年", "sub": "飲み薬" },
+        { "name": "アリケイス", "value": "2021年", "sub": "アミカシンの吸入薬" }
+      ],
+      "note": "承認日はPMDAの承認品目一覧",
+      "src": "PMDA 承認品目一覧（2008年度・2020年度）"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["中高年の女性に", "多い感染症"],
+      "take": "せきやたんが続くときは<br>呼吸器内科に相談を",
+      "src": "Hamaguchi 2025／Izumi 2019／PMDA｜PMID 39963166／PMID 30339468"
+    }
+  ],
+  "narration": [
+    "肺マック症を、日本の研究と承認情報から見ます。",
+    "十万人あたりの発生は、十五・八から十九・二に増えたと推計。",
+    "二〇一一年は、約一万一千人が新たに治療を受けていました。",
+    "飲み薬に加え、アミカシンの吸入薬も承認されています。",
+    "せきやたんが続くときは、呼吸器内科に相談しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "15.8", "source": "PMID 39963166", "quote": "Our estimates implied a 17.7% increase in NTM-PD incidence from 15.8 (14.9-16.8) in 2013 to 19.2 (18.2-20.4) in 2017, per 100 000 population." },
+    { "scene": 1, "value": "19.2", "source": "PMID 39963166", "quote": "Our estimates implied a 17.7% increase in NTM-PD incidence from 15.8 (14.9-16.8) in 2013 to 19.2 (18.2-20.4) in 2017, per 100 000 population." },
+    { "scene": 1, "value": "17.7", "source": "PMID 39963166", "quote": "Our estimates implied a 17.7% increase in NTM-PD incidence from 15.8 (14.9-16.8) in 2013 to 19.2 (18.2-20.4) in 2017, per 100 000 population." },
+    { "scene": 1, "value": "2013", "source": "PMID 39963166", "quote": "Our estimates implied a 17.7% increase in NTM-PD incidence from 15.8 (14.9-16.8) in 2013 to 19.2 (18.2-20.4) in 2017, per 100 000 population." },
+    { "scene": 1, "value": "2017", "source": "PMID 39963166", "quote": "Our estimates implied a 17.7% increase in NTM-PD incidence from 15.8 (14.9-16.8) in 2013 to 19.2 (18.2-20.4) in 2017, per 100 000 population." },
+    { "scene": 1, "value": "4", "from": "2013", "derivation": "2013年から2017年まで → 4年", "source": "PMID 39963166", "quote": "Our estimates implied a 17.7% increase in NTM-PD incidence from 15.8 (14.9-16.8) in 2013 to 19.2 (18.2-20.4) in 2017, per 100 000 population." },
+    { "scene": 1, "value": "10", "from": "100 000", "derivation": "per 100 000 population → 人口10万人あたり", "source": "PMID 39963166", "quote": "Our estimates implied a 17.7% increase in NTM-PD incidence from 15.8 (14.9-16.8) in 2013 to 19.2 (18.2-20.4) in 2017, per 100 000 population." },
+    { "scene": 1, "value": "93.0", "source": "PMID 39963166", "quote": "Moreover, 93.0% of the identified NTM-PD cases were dominated by the Mycobacterium avium-intracellulare complex" },
+    { "scene": 2, "value": "11034", "from": "11,034", "derivation": "11,034 → 11034人", "source": "PMID 30339468", "quote": "The numbers of incident and prevalent NTM-PD cases in 2011 were 11,034 (8.6 per 100,000 person-years; 95% confidence interval [CI], 8.5-8.8)" },
+    { "scene": 2, "value": "2011", "source": "PMID 30339468", "quote": "The numbers of incident and prevalent NTM-PD cases in 2011 were 11,034 (8.6 per 100,000 person-years; 95% confidence interval [CI], 8.5-8.8)" },
+    { "scene": 2, "value": "69.6", "source": "PMID 30339468", "quote": "Among incident cases, the mean ± standard deviation age was 69.3 ± 12.3 years, and 69.6% were women." },
+    { "scene": 2, "value": "69.3", "source": "PMID 30339468", "quote": "Among incident cases, the mean ± standard deviation age was 69.3 ± 12.3 years, and 69.6% were women." },
+    { "scene": 3, "value": "2008", "from": "H20.8.29", "derivation": "平成20年8月29日 → 2008年", "source": "PMDA-clarithromycin-mac", "quote": "H20.8.29    34 クラリス錠200" },
+    { "scene": 3, "value": "2021", "from": "R3.3.23", "derivation": "令和3年3月23日 → 2021年", "source": "PMDA-arikayce-approval", "quote": "R3.3.23    52   アリケイス吸入液590 mg" },
+    { "scene": 3, "value": "2020", "source": "PMDA-arikayce-approval", "quote": "PMDA 2020年度承認品目一覧（新医薬品）該当箇所" }
+  ],
+  "japanStudies": [
+    { "source": "PMID 39963166", "reason": "日本全国の検査室データによる肺NTM症の発生率の推計（結核研究所）" },
+    { "source": "PMID 30339468", "reason": "日本の全国医療保険請求データベース（NDB）による解析（結核研究所）" }
+  ],
+  "japan": [
+    {
+      "treatment": "アミカシン リポソーム吸入（アリケイス吸入液590mg）",
+      "status": "approved",
+      "evidence": "PMDA 2020年度承認品目一覧（新医薬品）：R3.3.23 承認、適応症「マイコバクテリウム・アビウムコンプレックス (MAC)による肺非結核性抗酸菌症」 https://www.pmda.go.jp/files/000239965.pdf （sources/PMDA-arikayce-approval.txt）"
+    },
+    {
+      "treatment": "クラリスロマイシン（クラリス錠200・クラリシッド錠200mg）",
+      "status": "approved",
+      "evidence": "PMDA 2008年度承認品目一覧（新医薬品）：H20.8.29 一変「マイコバクテリウム・アビウムコンプレックス（MAC）症を含む非結核性抗酸菌症を効能・効果とする新効能・新用量医薬品」 https://www.pmda.go.jp/files/000160211.pdf （sources/PMDA-clarithromycin-mac.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本の肺MAC症、患者数と承認された薬【30秒でわかるエビデンス】",
+    "summary": "日本全国の検査室データの推計では、肺非結核性抗酸菌症の発生は人口10万人あたり15.8（2013年）から19.2（2017年）へ17.7%増え、原因菌の93.0%がMACでした。全国の医療保険の請求データでは、2011年に11,034人が新たに治療を受け、女性が69.6%、平均69.3歳でした。日本では、クラリスロマイシンが2008年にMAC症を含む非結核性抗酸菌症に、アミカシンの吸入薬（アリケイス吸入液590mg）が2021年に承認されています（PMDA）。せきやたんが続くときは呼吸器内科に相談してください。",
+    "tags": ["肺MAC症", "非結核性抗酸菌症", "アリケイス", "クラリスロマイシン", "呼吸器", "エビデンス"],
+    "hashtags": ["#肺MAC症", "#非結核性抗酸菌症"]
+  }
+}
