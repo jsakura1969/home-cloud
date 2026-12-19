@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-19",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "pediatric-asthma",
+  "theme": "海外の子どもの喘息の研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "子どもの喘息",
+      "title": "子どもと<br>吸入ステロイド",
+      "sub": "海外の研究<br>3つから"
+    },
+    {
+      "type": "stat",
+      "label": "毎日の吸入ステロイドで重い発作",
+      "count": 30,
+      "unit": "%減",
+      "sub": "6歳以下・ぜんめいをくり返す子",
+      "note": "15研究・3278人のメタ解析",
+      "src": "Kaiser SV, et al. Pediatrics 2016｜PMID 27230765"
+    },
+    {
+      "type": "compare",
+      "label": "入院（100人年あたり）",
+      "illustration": "inhaler-dpi",
+      "bars": [
+        { "name": "プラセボ", "value": 4.4, "tone": "muted" },
+        { "name": "ブデソニド", "value": 2.5, "tone": "accent" }
+      ],
+      "caption": "入院は少なかった（副次評価項目）",
+      "note": "主要評価項目の肺機能は<b>差なし</b><br>5〜12歳・1041人の試験（CAMP）",
+      "src": "CAMP Research Group. N Engl J Med 2000｜PMID 11027739"
+    },
+    {
+      "type": "duo",
+      "label": "身長の伸び（対照との差）",
+      "cards": [
+        { "name": "治療1年目", "value": "−0.48cm", "sub": "1年あたり" },
+        { "name": "治療2年目", "value": "差なし", "sub": "有意な差なし", "tone": "muted" }
+      ],
+      "note": "25試験・8471人のコクラン解析",
+      "src": "Zhang L, et al. Cochrane 2014｜PMID 25030198"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["発作は減った", "身長も見守る"],
+      "take": "量や続け方は<br>主治医に相談を",
+      "src": "Kaiser 2016／CAMP 2000／Zhang 2014｜PMID 27230765／PMID 11027739／PMID 25030198"
+    }
+  ],
+  "narration": [
+    "子どもの喘息の治療を、海外の研究で見ます。",
+    "毎日の吸入で、重い発作が三十パーセント減りました。",
+    "入院は減りましたが、肺機能は差がありませんでした。",
+    "一年目は、身長の伸びがレイテンヨンハチセンチ小さめでした。",
+    "量や続け方は、主治医に相談しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "30", "from": "0.70", "derivation": "risk ratio 0.70 → 30%減", "source": "PMID 27230765", "quote": "Fifteen studies (N = 3278) compared daily ICS with placebo and showed reduced exacerbations with daily medium-dose ICS (risk ratio [RR] 0.70; 95% confidence interval [CI], 0.61-0.79; NNT = 9)." },
+    { "scene": 1, "value": "6", "source": "PMID 27230765", "quote": "population (children ≤6 years with asthma or recurrent wheeze)" },
+    { "scene": 1, "value": "15", "from": "Fifteen", "derivation": "Fifteen studies → 15研究", "source": "PMID 27230765", "quote": "Fifteen studies (N = 3278) compared daily ICS with placebo" },
+    { "scene": 1, "value": "3278", "source": "PMID 27230765", "quote": "Fifteen studies (N = 3278) compared daily ICS with placebo" },
+    { "scene": 2, "value": "4.4", "source": "PMID 11027739", "quote": "fewer hospitalizations (2.5 vs. 4.4 per 100 person-years)" },
+    { "scene": 2, "value": "2.5", "source": "PMID 11027739", "quote": "fewer hospitalizations (2.5 vs. 4.4 per 100 person-years)" },
+    { "scene": 2, "value": "100", "source": "PMID 11027739", "quote": "fewer hospitalizations (2.5 vs. 4.4 per 100 person-years)" },
+    { "scene": 2, "value": "5", "source": "PMID 11027739", "quote": "We randomly assigned 1041 children from 5 through 12 years of age with mild-to-moderate asthma" },
+    { "scene": 2, "value": "12", "source": "PMID 11027739", "quote": "We randomly assigned 1041 children from 5 through 12 years of age with mild-to-moderate asthma" },
+    { "scene": 2, "value": "1041", "source": "PMID 11027739", "quote": "We randomly assigned 1041 children from 5 through 12 years of age with mild-to-moderate asthma" },
+    { "scene": 3, "value": "0.48", "source": "PMID 25030198", "quote": "ICS produced a statistically significant reduction in linear growth velocity (14 trials with 5717 participants, MD -0.48 cm/y, 95% CI -0.65 to -0.30, moderate quality evidence)" },
+    { "scene": 3, "value": "2", "from": "second", "derivation": "second year → 2年目", "source": "PMID 25030198", "quote": "No statistically significant difference in linear growth velocity was found between participants treated with ICS and controls during the second year of treatment" },
+    { "scene": 3, "value": "25", "source": "PMID 25030198", "quote": "We included 25 trials involving 8471 (5128 ICS-treated and 3343 control) children with mild to moderate persistent asthma." },
+    { "scene": 3, "value": "8471", "source": "PMID 25030198", "quote": "We included 25 trials involving 8471 (5128 ICS-treated and 3343 control) children with mild to moderate persistent asthma." }
+  ],
+  "japan": [
+    {
+      "treatment": "吸入ステロイド（ブデソニド：パルミコートタービュヘイラー・パルミコート吸入液）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書：パルミコートタービュヘイラー（承認番号 21900AMX00008）効能又は効果「気管支喘息」、用法及び用量「通常、小児には、ブデソニドとして1回100～200µgを1日2回吸入投与する」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/670227_2290701G1039_1_16 （sources/PMDA-pulmicort-turbuhaler.txt）／パルミコート吸入液（承認番号 21800AMY10113）「通常、小児にはブデソニドとして0.25mgを1日2回または0.5mgを1日1回、ネブライザーを用いて吸入投与する」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/670227_2290701G4020_1_13 （sources/PMDA-pulmicort-respules.txt）。動画のメタ解析は複数の吸入ステロイドを含むが、個別の製品名は出さない"
+    }
+  ],
+  "plainNumbers": [
+    { "scene": 0, "value": "3", "reason": "紹介する研究の数（Kaiser 2016・CAMP 2000・Zhang 2014）" },
+    { "scene": 3, "value": "1", "reason": "「治療1年目」「1年あたり」は期間を表す言葉（数値データではない）" }
+  ],
+  "youtube": {
+    "title": "海外の研究でみる子どもの喘息と吸入ステロイド【30秒でわかるエビデンス】",
+    "summary": "6歳以下でぜんめいをくり返す子どもの15研究・3278人のメタ解析では、毎日の吸入ステロイドで全身ステロイドが必要な発作が30%減りました（リスク比0.70）。5〜12歳の1041人を4〜6年追跡したCAMP試験では、ブデソニドで入院が100人年あたり4.4から2.5に減りましたが、主要評価項目の肺機能には差がありませんでした。25試験・8471人のコクラン解析では、治療1年目に身長の伸びが年0.48cm小さく、2年目は有意差がありませんでした。ブデソニド吸入は日本でも小児の喘息に承認されています。量や続け方は主治医に相談してください。",
+    "tags": ["子どもの喘息", "小児喘息", "吸入ステロイド", "ブデソニド", "呼吸器", "エビデンス"],
+    "hashtags": ["#小児喘息", "#喘息"]
+  }
+}
