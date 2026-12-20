@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-20j",
+  "topicId": "copd-exacerbation-prevention",
+  "edition": "japan",
+  "number": 38,
+  "checks": [
+    "topic copd-exacerbation-prevention（日本版）",
+    "日本のデータ 6 件",
+    "6 claims verified against 2 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.6 LUFS peak -1.1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-20T13:51:34.328Z"
+}

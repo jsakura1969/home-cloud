@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-20j",
+  "edition": "japan",
+  "topicId": "copd-exacerbation-prevention",
+  "theme": "日本のCOPD増悪の研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "COPDの増悪",
+      "title": "増悪の<br>危険を知る",
+      "sub": "日本の研究<br>2つから"
+    },
+    {
+      "type": "stat",
+      "label": "COPDで緊急入院 院内での死亡",
+      "count": 13.7,
+      "unit": "%",
+      "sub": "全国の入院データ 17.7万人",
+      "note": "高齢・やせ・肺炎の合併などで高かった",
+      "src": "Hasegawa W, et al. BMC Pulm Med 2014｜PMID 25253449"
+    },
+    {
+      "type": "duo",
+      "label": "増悪の回数（1人1年あたり）",
+      "cards": [
+        {
+          "name": "抗菌薬が必要",
+          "value": "0.13回",
+          "sub": "平均"
+        },
+        {
+          "name": "入院が必要",
+          "value": "0.06回",
+          "sub": "平均",
+          "tone": "muted"
+        }
+      ],
+      "note": "北海道の279人を5年間追跡<br>増悪がとても少ない集団",
+      "src": "Suzuki M, et al. Eur Respir J 2014｜PMID 24232696"
+    },
+    {
+      "type": "duo",
+      "label": "増悪が起きやすかった人",
+      "cards": [
+        {
+          "name": "体格",
+          "value": "やせ",
+          "sub": "低いBMI・体重減少"
+        },
+        {
+          "name": "生活の質",
+          "value": "低下",
+          "sub": "とくに活動の面"
+        }
+      ],
+      "note": "同じ北海道の研究",
+      "src": "Suzuki M, et al. Eur Respir J 2014｜PMID 24232696"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "体重と体調を",
+        "見守ろう"
+      ],
+      "take": "増悪を防ぐ治療は<br>主治医に相談を",
+      "src": "Hasegawa 2014／Suzuki 2014｜PMID 25253449／PMID 24232696"
+    }
+  ],
+  "narration": [
+    "日本のシーオーピーディー増悪の研究です。",
+    "緊急入院した人の、十三点七パーセントが院内で亡くなりました。",
+    "入院が必要な増悪は、平均で一年に、れいてんれいろっかいでした。",
+    "やせや生活の質の低下が、増悪の起きやすさと関連しました。",
+    "増悪を防ぐ治療は、主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "13.7",
+      "source": "PMID 25253449",
+      "quote": "All-cause in-hospital death occurred in 23,614 patients (13.7%)."
+    },
+    {
+      "scene": 1,
+      "value": "17.7",
+      "from": "177,207",
+      "derivation": "177,207人 → 17.7万人",
+      "source": "PMID 25253449",
+      "quote": "A total of 177,207 patients (mean age: 77.5 years; males: 72.9%) were identified."
+    },
+    {
+      "scene": 2,
+      "value": "0.13",
+      "source": "PMID 24232696",
+      "quote": "Exacerbation frequency (events per person per year) was 0.78 ± 1.16, 0.24 ± 0.47, 0.20 ± 0.43, 0.13 ± 0.28 and 0.06 ± 0.19 for subjective complaint and symptom, prescription, antibiotic and hospital admission definitions, respectively."
+    },
+    {
+      "scene": 2,
+      "value": "0.06",
+      "source": "PMID 24232696",
+      "quote": "Exacerbation frequency (events per person per year) was 0.78 ± 1.16, 0.24 ± 0.47, 0.20 ± 0.43, 0.13 ± 0.28 and 0.06 ± 0.19 for subjective complaint and symptom, prescription, antibiotic and hospital admission definitions, respectively."
+    },
+    {
+      "scene": 2,
+      "value": "279",
+      "source": "PMID 24232696",
+      "quote": "A total of 279 patients with COPD participated in the Hokkaido COPD cohort study"
+    },
+    {
+      "scene": 2,
+      "value": "5",
+      "source": "PMID 24232696",
+      "quote": "The aim was to investigate the clinical characteristics and determinants of COPD exacerbations in our 5-year observational cohort study which had a very low exacerbation frequency."
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 25253449",
+      "reason": "日本の全国入院データベース（DPC）を使った研究"
+    },
+    {
+      "source": "PMID 24232696",
+      "reason": "北海道大学などの日本の多施設コホート（Hokkaido COPD cohort study）"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "なし（治療・薬は紹介しない。日本の患者の研究のみ）",
+      "status": "not-applicable",
+      "evidence": "薬・ワクチン・機器は動画に出さない（「抗菌薬が必要」は増悪の重さの定義として示すだけ）"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "2",
+      "reason": "紹介する研究の数（Hasegawa 2014・Suzuki 2014）"
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "reason": "「1人1年あたり」は単位（events per person per year）"
+    }
+  ],
+  "youtube": {
+    "title": "日本の研究でみるCOPDの増悪【30秒でわかるエビデンス】",
+    "summary": "日本の全国入院データ（DPC）で、COPDで緊急入院した17万7207人を調べた研究では、13.7%が院内で亡くなり、高齢・やせ・息切れの強さ・肺炎などの合併で死亡が多くなっていました。北海道のCOPD患者279人を5年間追跡した研究では、増悪は1人1年あたり平均で、抗菌薬が必要なものが0.13回、入院が必要なものが0.06回と少なめでしたが、やせ（低いBMI・体重減少）と生活の質の低下が増悪の起きやすさと関連していました。増悪を防ぐ治療は主治医に相談してください。",
+    "tags": [
+      "COPD",
+      "慢性閉塞性肺疾患",
+      "増悪",
+      "日本",
+      "呼吸器",
+      "エビデンス"
+    ],
+    "hashtags": [
+      "#COPD",
+      "#呼吸器"
+    ]
+  }
+}

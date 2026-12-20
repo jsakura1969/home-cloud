@@ -1,0 +1,16 @@
+PMID: 25253449
+Title: Factors affecting mortality following emergency admission for chronic obstructive pulmonary disease.
+Authors: Hasegawa W, Yamauchi Y, Yasunaga H, Sunohara M, Jo T, Matsui H, Fushimi K, Takami K, Nagase T
+Affiliation (Yamauchi Y): Department of Respiratory Medicine, Graduate School of Medicine, The University of Tokyo, 7-3-1, Hongo, Bunkyo-ku 113-8655, Tokyo, Japan.
+Journal: BMC Pulm Med. 2014 Sep 24;14:151
+DOI: 10.1186/1471-2466-14-151
+MeSH: Activities of Daily Living; Adult; Age Factors; Aged; Aged, 80 and over; Body Mass Index; Comorbidity; Consciousness Disorders; Dyspnea; Emergencies; Female; Hospital Mortality; Hospitalization; Humans; Japan; Male; Middle Aged; Pulmonary Disease, Chronic Obstructive; Retrospective Studies; Risk Factors; Sex Factors
+
+Abstract:
+BACKGROUND: Chronic obstructive pulmonary disease (COPD) is a major cause of mortality worldwide. Patients with COPD frequently have systemic comorbidities that often require unscheduled hospitalization for exacerbation and deterioration of physical conditions, and can have a poor prognosis. We verified factors affecting patients' short-term mortality, using a national inpatient database in Japan.
+
+METHODS: We retrospectively collected data for COPD patients (age: >40 years) with emergency admission between July 2010 and March 2013, using the Diagnosis Procedure Combination database. We performed multivariate logistic analyses fitted with a generalized estimating equation to assess factors associated with all-cause in-hospital mortality.
+
+RESULTS: A total of 177,207 patients (mean age: 77.5 years; males: 72.9%) were identified. All-cause in-hospital death occurred in 23,614 patients (13.7%). Higher mortality was associated with older age, male sex, lower body mass index, more severe dyspnea, lower level of consciousness, and worse activities of daily life. Higher mortality was also associated with comorbid conditions, including bacterial pneumonia, aspiration pneumonia, interstitial pneumonitis, pulmonary embolism, respiratory failure, lung cancer, heart failure, cerebral infarction, liver cirrhosis, and chronic renal failure.
+
+CONCLUSIONS: Our study demonstrated that all-cause in-hospital mortality in patients with COPD who required emergency hospitalization was associated with deteriorated general conditions and comorbidities at admission. Physicians should take into account these prognostic factors to choose better treatment options for COPD patients.
