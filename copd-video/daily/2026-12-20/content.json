@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-20",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "copd-exacerbation-prevention",
+  "theme": "海外のCOPD増悪を防ぐ薬",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "COPDの増悪",
+      "title": "増悪を<br>防ぐ薬は？",
+      "sub": "海外の研究<br>2つから"
+    },
+    {
+      "type": "compare",
+      "label": "最初の増悪までの日数（中央値）",
+      "illustration": "pill",
+      "bars": [
+        {
+          "name": "プラセボ",
+          "value": 174,
+          "tone": "muted"
+        },
+        {
+          "name": "アジスロマイシン",
+          "value": 266,
+          "tone": "accent"
+        }
+      ],
+      "caption": "毎日1年間のむと<b>増悪が遅かった</b>",
+      "note": "1142人の試験<br>※増悪予防での使用は日本では未承認",
+      "src": "Albert RK, et al. N Engl J Med 2011｜PMID 21864166"
+    },
+    {
+      "type": "duo",
+      "label": "聴力の低下（同じ試験）",
+      "cards": [
+        {
+          "name": "アジスロマイシン",
+          "value": "25%",
+          "sub": "1年間で"
+        },
+        {
+          "name": "プラセボ",
+          "value": "20%",
+          "sub": "1年間で",
+          "tone": "muted"
+        }
+      ],
+      "note": "副作用にも注意<br>※増悪予防での使用は日本では未承認",
+      "src": "Albert RK, et al. N Engl J Med 2011｜PMID 21864166"
+    },
+    {
+      "type": "stat",
+      "label": "100人あたり 増悪なしの人",
+      "count": 5,
+      "unit": "人多い",
+      "sub": "ロフルミラストなどの飲み薬",
+      "note": "下痢も100人あたり7人多い<br>※ロフルミラストなどは日本では未承認",
+      "src": "Janjua S, et al. Cochrane 2020｜PMID 32356609"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "増悪は減った",
+        "副作用もある"
+      ],
+      "take": "予防の薬は<br>主治医に相談を",
+      "src": "Albert 2011／Janjua 2020｜PMID 21864166／PMID 32356609"
+    }
+  ],
+  "narration": [
+    "シーオーピーディーの増悪を防ぐ薬の研究です。",
+    "アジスロマイシンを毎日のむと、増悪までが長くなりました。",
+    "一方で、聴力の低下は少し多くなりました。",
+    "ニホン未承認ののみぐすりでも、増悪のない人が増えました。",
+    "予防の薬は、主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "174",
+      "source": "PMID 21864166",
+      "quote": "The median time to the first exacerbation was 266 days (95% confidence interval [CI], 227 to 313) among participants receiving azithromycin, as compared with 174 days (95% CI, 143 to 215) among participants receiving placebo (P<0.001)."
+    },
+    {
+      "scene": 1,
+      "value": "266",
+      "source": "PMID 21864166",
+      "quote": "The median time to the first exacerbation was 266 days (95% confidence interval [CI], 227 to 313) among participants receiving azithromycin, as compared with 174 days (95% CI, 143 to 215) among participants receiving placebo (P<0.001)."
+    },
+    {
+      "scene": 1,
+      "value": "1",
+      "source": "PMID 21864166",
+      "quote": "randomly assigned to receive azithromycin, at a dose of 250 mg daily (570 participants), or placebo (572 participants) for 1 year in addition to their usual care"
+    },
+    {
+      "scene": 1,
+      "value": "1142",
+      "source": "PMID 21864166",
+      "quote": "A total of 1577 subjects were screened; 1142 (72%) were randomly assigned to receive azithromycin"
+    },
+    {
+      "scene": 2,
+      "value": "25",
+      "source": "PMID 21864166",
+      "quote": "Hearing decrements were more common in the azithromycin group than in the placebo group (25% vs. 20%, P=0.04)."
+    },
+    {
+      "scene": 2,
+      "value": "20",
+      "source": "PMID 21864166",
+      "quote": "Hearing decrements were more common in the azithromycin group than in the placebo group (25% vs. 20%, P=0.04)."
+    },
+    {
+      "scene": 2,
+      "value": "1",
+      "source": "PMID 21864166",
+      "quote": "randomly assigned to receive azithromycin, at a dose of 250 mg daily (570 participants), or placebo (572 participants) for 1 year in addition to their usual care"
+    },
+    {
+      "scene": 3,
+      "value": "100",
+      "source": "PMID 32356609",
+      "quote": "that is, for every 100 people treated with PDE₄ inhibitors, five more remained exacerbation-free during the study period compared with those given placebo"
+    },
+    {
+      "scene": 3,
+      "value": "5",
+      "from": "five",
+      "derivation": "five more remained exacerbation-free → 5人多い",
+      "source": "PMID 32356609",
+      "quote": "that is, for every 100 people treated with PDE₄ inhibitors, five more remained exacerbation-free during the study period compared with those given placebo"
+    },
+    {
+      "scene": 3,
+      "value": "7",
+      "from": "seven",
+      "derivation": "seven more suffered from diarrhoea → 7人多い",
+      "source": "PMID 32356609",
+      "quote": "that is, for every 100 people treated with PDE₄ inhibitors, seven more suffered from diarrhoea during the study period compared with those given placebo"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "アジスロマイシン（COPD増悪予防のための長期・毎日の服用）",
+      "status": "not-approved",
+      "scene": 1,
+      "note": "※増悪予防での使用は日本では未承認",
+      "evidence": "PMDA 添付文書（ジスロマック錠250mg、承認番号 21200AMZ00160）の効能又は効果は感染症（肺炎、慢性呼吸器病変の二次感染など）で、用法は500mgを1日1回3日間など。COPD の増悪予防・長期投与の記載はない https://www.pmda.go.jp/PmdaSearch/iyakuDetail/672212_6149004F1028_3_03 （sources/PMDA-zithromac.txt）。薬自体は承認されているが、動画で示す使い方（増悪予防）は国内未承認"
+    },
+    {
+      "treatment": "アジスロマイシン（同じ試験の副作用のシーン）",
+      "status": "not-approved",
+      "scene": 2,
+      "note": "※増悪予防での使用は日本では未承認",
+      "evidence": "上と同じ（sources/PMDA-zithromac.txt）"
+    },
+    {
+      "treatment": "PDE4阻害薬の飲み薬（ロフルミラスト・シロミラスト・テトミラスト）",
+      "status": "not-approved",
+      "scene": 3,
+      "note": "※ロフルミラストなどは日本では未承認",
+      "evidence": "2026-12-20 に PMDA 医療用医薬品情報検索で「ロフルミラスト」「シロミラスト」「テトミラスト」を検索し、いずれも「条件に該当する添付文書はありませんでした」 https://www.pmda.go.jp/PmdaSearch/iyakuSearch/ （sources/PMDA-pde4-search.txt）。Arca search_medical（global_regulatory）でも国内承認の記録は見つからず"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 0,
+      "value": "2",
+      "reason": "紹介する研究の数（Albert 2011・Janjua 2020）"
+    }
+  ],
+  "youtube": {
+    "title": "海外の研究でみるCOPDの増悪を防ぐ薬【30秒でわかるエビデンス】",
+    "summary": "増悪をくり返しやすいCOPDの1142人の試験では、アジスロマイシンを1年間毎日のむと、最初の増悪までの日数（中央値）がプラセボの174日から266日に延び、増悪の回数も1人1年あたり1.83回から1.48回に減りました。一方、聴力の低下は25%（プラセボ20%）とやや多くなりました。この増悪予防の使い方は日本では承認されていません。ロフルミラストなどの飲み薬（PDE4阻害薬、日本では未承認）のコクラン解析では、100人あたり増悪のない人が5人多く、下痢も7人多くなりました。予防の薬は主治医に相談してください。",
+    "tags": [
+      "COPD",
+      "慢性閉塞性肺疾患",
+      "増悪",
+      "アジスロマイシン",
+      "ロフルミラスト",
+      "呼吸器",
+      "エビデンス"
+    ],
+    "hashtags": [
+      "#COPD",
+      "#呼吸器"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-20",
+  "topicId": "copd-exacerbation-prevention",
+  "edition": "world",
+  "number": 38,
+  "checks": [
+    "topic copd-exacerbation-prevention",
+    "10 claims verified against 4 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.8 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-20T13:45:13.752Z"
+}
