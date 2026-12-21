@@ -1,0 +1,14 @@
+PMID: 38522360
+Title: Prevalence and causes of chronic cough in Japan.
+Authors: Ishiura Y, Fujimura M, Ogawa H, Hara J, Shintani H, Hozawa S, Atsuta R, Fukumitsu K, Inoue H, Shioya T, et al.; Japan Cough Society
+Journal: Respir Investig. 2024 May;62(3):442-448
+DOI: 10.1016/j.resinv.2024.02.017
+
+Abstract:
+BACKGROUND: Chronic cough is one of the most common symptoms of respiratory diseases and can adversely affect patients' quality of life and interfere with social activities, resulting in a significant social burden. A survey is required to elucidate the frequency and treatment effect of chronic cough. However, clinical studies that cover all of Japan have not yet been conducted.
+
+METHODS: Patients who presented with a cough that lasted longer than 8 weeks and visited the respiratory clinics or hospitals affiliated with the Japan Cough Society during the 2-year study period were registered.
+
+RESULTS: A total of 379 patients were enrolled, and those who did not meet the definition of chronic cough were excluded. A total of 334 patients were analyzed: 201 patients had a single cause, and 113 patients had two or more causes. The main causative diseases were cough variant asthma in 92 patients, sinobronchial syndrome (SBS) in 36 patients, atopic cough in 31 patients, and gastroesophageal reflux (GER)-associated cough in 10 patients. The time required to treat undiagnosed patients and those with SBS was significantly longer and the treatment success rate for GER-associated cough was considerably poor.
+
+CONCLUSIONS: We confirmed that the main causes of chronic cough were cough variant asthma, SBS, atopic cough, and their complications. We also showed that complicated GER-associated cough was more likely to become refractory. This is the first nationwide study in Japan of the causes and treatment effects of chronic cough.

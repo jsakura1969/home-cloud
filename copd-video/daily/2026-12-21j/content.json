@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-21j",
+  "edition": "japan",
+  "topicId": "cough-variant-asthma",
+  "theme": "日本の長引く咳と咳ぜんそく",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "咳ぜんそく",
+      "title": "長引く咳<br>日本では？",
+      "sub": "日本の研究<br>2つから"
+    },
+    {
+      "type": "stat",
+      "label": "慢性の咳がある人（調査時点）",
+      "count": 2.89,
+      "unit": "%",
+      "sub": "日本のインターネット調査",
+      "note": "過去1年間でみると4.29%",
+      "src": "Tobe K, et al. BMJ Open Respir Res 2021｜PMID 34266852"
+    },
+    {
+      "type": "compare",
+      "label": "慢性の咳の主な原因（人）",
+      "bars": [
+        { "name": "咳ぜんそく", "value": 92, "tone": "accent" },
+        { "name": "副鼻腔気管支症候群", "value": 36, "tone": "muted" },
+        { "name": "アトピー咳嗽", "value": 31, "tone": "muted" },
+        { "name": "胃食道逆流", "value": 10, "tone": "muted" }
+      ],
+      "caption": "原因で最も多いのは<b>咳ぜんそく</b>",
+      "note": "日本咳学会の全国調査 334人",
+      "src": "Ishiura Y, et al. Respir Investig 2024｜PMID 38522360"
+    },
+    {
+      "type": "duo",
+      "label": "慢性の咳がある人のうち",
+      "cards": [
+        { "name": "医師に相談した", "value": "44.2%", "sub": "咳について" },
+        { "name": "薬を使っていない", "value": "約半数", "sub": "どの薬も", "tone": "muted" }
+      ],
+      "note": "相談していない人も多い",
+      "src": "Tobe K, et al. BMJ Open Respir Res 2021｜PMID 34266852"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["長引く咳は", "がまんしない"],
+      "take": "原因を調べて<br>医療機関で相談を",
+      "src": "Tobe 2021／Ishiura 2024｜PMID 34266852／PMID 38522360"
+    }
+  ],
+  "narration": [
+    "日本の、長引くせきと、せきぜんそくの研究です。",
+    "慢性のせきがある人は、ニテンハチキュウパーセントでした。",
+    "全国調査では、原因で最も多いのが、せきぜんそくでした。",
+    "医師に相談した人は、四十四点二パーセントにとどまりました。",
+    "長引くせきは、医療機関で相談しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "2.89", "source": "PMID 34266852", "quote": "The point prevalence of chronic cough was 2.89% and 12-month period prevalence was 4.29%." },
+    { "scene": 1, "value": "4.29", "source": "PMID 34266852", "quote": "The point prevalence of chronic cough was 2.89% and 12-month period prevalence was 4.29%." },
+    { "scene": 1, "value": "1", "from": "12-month", "derivation": "12-month period prevalence → 過去1年間", "source": "PMID 34266852", "quote": "The point prevalence of chronic cough was 2.89% and 12-month period prevalence was 4.29%." },
+    { "scene": 2, "value": "92", "source": "PMID 38522360", "quote": "The main causative diseases were cough variant asthma in 92 patients, sinobronchial syndrome (SBS) in 36 patients, atopic cough in 31 patients, and gastroesophageal reflux (GER)-associated cough in 10 patients." },
+    { "scene": 2, "value": "36", "source": "PMID 38522360", "quote": "The main causative diseases were cough variant asthma in 92 patients, sinobronchial syndrome (SBS) in 36 patients, atopic cough in 31 patients, and gastroesophageal reflux (GER)-associated cough in 10 patients." },
+    { "scene": 2, "value": "31", "source": "PMID 38522360", "quote": "The main causative diseases were cough variant asthma in 92 patients, sinobronchial syndrome (SBS) in 36 patients, atopic cough in 31 patients, and gastroesophageal reflux (GER)-associated cough in 10 patients." },
+    { "scene": 2, "value": "10", "source": "PMID 38522360", "quote": "The main causative diseases were cough variant asthma in 92 patients, sinobronchial syndrome (SBS) in 36 patients, atopic cough in 31 patients, and gastroesophageal reflux (GER)-associated cough in 10 patients." },
+    { "scene": 2, "value": "334", "source": "PMID 38522360", "quote": "A total of 334 patients were analyzed: 201 patients had a single cause, and 113 patients had two or more causes." },
+    { "scene": 3, "value": "44.2", "source": "PMID 34266852", "quote": "Only 44.2% of chronic cough patients had spoken with a physician about their cough, and half of chronic cough patients did not use any medications." }
+  ],
+  "japanStudies": [
+    { "source": "PMID 34266852", "reason": "2019年の日本の全国インターネット調査（Japan National Health and Wellness Survey）" },
+    { "source": "PMID 38522360", "reason": "日本咳学会の関連施設で登録した日本の全国調査" }
+  ],
+  "japan": [
+    { "treatment": "なし（治療・薬は紹介しない。日本の患者の研究のみ）", "status": "not-applicable", "evidence": "薬・ワクチン・機器は動画に出さない（シーン3の「薬を使っていない」は調査の回答の割合を示すだけ）" }
+  ],
+  "plainNumbers": [
+    { "scene": 0, "value": "2", "reason": "紹介する研究の数（Tobe 2021・Ishiura 2024）" }
+  ],
+  "youtube": {
+    "title": "日本の研究でみる長引く咳と咳ぜんそく【30秒でわかるエビデンス】",
+    "summary": "2019年の日本のインターネット調査では、慢性の咳（8週間以上続く咳）がある人は調査時点で2.89%、過去1年間では4.29%でした。咳について医師に相談したのは44.2%にとどまり、約半数は薬を使っていませんでした。日本咳学会の全国調査（334人）では、慢性の咳の主な原因は咳ぜんそく（92人）、副鼻腔気管支症候群（36人）、アトピー咳嗽（31人）、胃食道逆流（10人）で、咳ぜんそくが最も多くなっていました。長引く咳は医療機関で相談してください。",
+    "tags": ["咳ぜんそく", "咳喘息", "慢性咳嗽", "長引く咳", "日本", "呼吸器", "エビデンス"],
+    "hashtags": ["#咳ぜんそく", "#呼吸器"]
+  }
+}
