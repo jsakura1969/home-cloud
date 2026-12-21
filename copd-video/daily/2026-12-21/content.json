@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-21",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "cough-variant-asthma",
+  "theme": "海外の咳ぜんそくの研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "咳ぜんそく",
+      "title": "長引く咳<br>原因は？",
+      "sub": "海外の研究<br>3つから"
+    },
+    {
+      "type": "stat",
+      "label": "慢性の咳の原因で最多 咳ぜんそく",
+      "count": 32.6,
+      "unit": "%",
+      "sub": "中国の多施設調査 704人",
+      "note": "ほかに鼻の病気・好酸球性気管支炎など",
+      "src": "Lai K, et al. Chest 2013｜PMID 23238526"
+    },
+    {
+      "type": "duo",
+      "label": "慢性の咳になりやすさ（大人）",
+      "cards": [
+        { "name": "喘息がある", "value": "約3.0倍", "sub": "調整オッズ比" },
+        { "name": "喫煙を続ける", "value": "約1.8倍", "sub": "調整オッズ比", "tone": "muted" }
+      ],
+      "note": "長期の追跡研究をまとめた解析",
+      "src": "Zhang J, et al. Respirology 2022｜PMID 34658107"
+    },
+    {
+      "type": "stat",
+      "label": "モンテルカスト追加で 咳ぜんそくの再発",
+      "illustration": "pill",
+      "count": 72,
+      "unit": "%減",
+      "sub": "吸入薬（ICS＋LABA）への上乗せ",
+      "note": "大人の15試験のまとめ<br>質の高い研究はまだ少ない",
+      "src": "Xu Q, et al. Clin Respir J 2023｜PMID 37218346"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["咳だけの", "ぜんそくもある"],
+      "take": "長引く咳は<br>医療機関で相談を",
+      "src": "Lai 2013／Zhang 2022／Xu 2023｜PMID 23238526／PMID 34658107／PMID 37218346"
+    }
+  ],
+  "narration": [
+    "長引くせきの原因、せきぜんそくの研究です。",
+    "慢性のせきの原因で最も多く、三十二点六パーセントでした。",
+    "喘息がある人は、慢性のせきに約三倍なりやすい結果でした。",
+    "モンテルカストの上乗せで、再発が七十二パーセント減ったと報告。",
+    "長引くせきは、医療機関で相談しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "32.6", "source": "PMID 23238526", "quote": "Common causes included cough variant asthma (CVA) (32.6%), upper airway cough syndrome (UACS) (18.6%), eosinophilic bronchitis (EB) (17.2%), and atopic cough (AC) (13.2%)." },
+    { "scene": 1, "value": "704", "source": "PMID 23238526", "quote": "The current study evaluated 704 adult patients, including 315 men (44.7%) and 389 women (55.3%)." },
+    { "scene": 2, "value": "3.0", "from": "3.01", "derivation": "pooled aOR 3.01 → 約3.0倍", "source": "PMID 34658107", "quote": "asthma (pooled adjusted OR [aOR] = 3.01; 95% CI: 2.33-3.70; I^2^ = 0%; number of articles [N] = 3)" },
+    { "scene": 2, "value": "1.8", "from": "1.81", "derivation": "aOR 1.81 → 約1.8倍", "source": "PMID 34658107", "quote": "While continuous smoking was associated with chronic cough (aOR = 1.81; 95% CI: 1.36-2.26; I^2^ = 57%; N = 3)" },
+    { "scene": 3, "value": "72", "from": "0.28", "derivation": "recurrence rate RR 0.28 → (1−0.28)=72%減", "source": "PMID 37218346", "quote": "reduced the recurrence rate (RR = 0.28, 95% CI [0.15, 0.53], P < 0.01)" },
+    { "scene": 3, "value": "15", "source": "PMID 37218346", "quote": "A total of 15 RCTs were ultimately included in the meta-analysis." }
+  ],
+  "japan": [
+    { "treatment": "モンテルカスト（シングレアなど、飲み薬）", "status": "approved", "scene": 3, "evidence": "PMDA 添付文書（シングレア錠10mg、承認番号 22000AMX00399000）の効能又は効果は「気管支喘息」「アレルギー性鼻炎」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/181615_4490026F2059_3_03 （sources/PMDA-singulair.txt）。咳ぜんそくは喘息の一型として扱われる" },
+    { "treatment": "吸入ステロイド＋長時間作用性β2刺激薬（ICS＋LABA、例：シムビコート）", "status": "approved", "scene": 3, "evidence": "PMDA 添付文書（シムビコートタービュヘイラー）の効能又は効果に「気管支喘息（吸入ステロイド剤及び長時間作動型吸入β2刺激剤の併用が必要な場合）」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/670227_2290801G1029_1_17 （sources/PMDA-symbicort.txt）" },
+    { "treatment": "禁煙", "status": "not-applicable", "evidence": "薬・機器ではない（シーン2は喫煙の継続とせきの関連のみ）" }
+  ],
+  "plainNumbers": [
+    { "scene": 0, "value": "3", "reason": "紹介する研究の数（Lai 2013・Zhang 2022・Xu 2023）" }
+  ],
+  "youtube": {
+    "title": "海外の研究でみる咳ぜんそく【30秒でわかるエビデンス】",
+    "summary": "中国の5地域の多施設調査（大人704人）では、慢性の咳の原因で最も多かったのが咳ぜんそく（32.6%）でした。大人を長く追跡した研究のメタ解析では、喘息がある人は慢性の咳になりやすく（調整オッズ比3.01）、喫煙の継続も関連しました（1.81）。大人の咳ぜんそくの15試験のメタ解析では、吸入薬（ICS＋LABA）にモンテルカストを上乗せすると再発が減った（リスク比0.28）と報告されていますが、質の高い研究はまだ少ないとされています。長引く咳は医療機関で相談してください。",
+    "tags": ["咳ぜんそく", "咳喘息", "慢性咳嗽", "長引く咳", "喘息", "モンテルカスト", "呼吸器", "エビデンス"],
+    "hashtags": ["#咳ぜんそく", "#呼吸器"]
+  }
+}

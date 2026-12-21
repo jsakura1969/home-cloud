@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-21",
+  "topicId": "cough-variant-asthma",
+  "edition": "world",
+  "number": 39,
+  "checks": [
+    "topic cough-variant-asthma",
+    "6 claims verified against 5 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.4 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-21T13:43:47.518Z"
+}

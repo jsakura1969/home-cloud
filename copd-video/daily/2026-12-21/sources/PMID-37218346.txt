@@ -1,0 +1,16 @@
+PMID: 37218346
+Title: Efficacy and safety of montelukast adjuvant therapy in adults with cough variant asthma: A systematic review and meta-analysis.
+Authors: Xu Q, Lu T, Song Z, Zhu P, Wu Y, Zhang L, Yang K, Zhang Z
+Journal: Clin Respir J. 2023 Oct;17(10):986-997
+DOI: 10.1111/crj.13629
+
+Abstract:
+BACKGROUND: Montelukast is a highly selective and specific cysteinyl leukotriene receptor antagonist used in the treatment of asthma. Whether montelukast as adjuvant therapy can significantly and safely treat adults with cough variant asthma (CVA) remains inconclusive.
+
+AIMS: This meta-analysis systematically evaluated the efficacy and safety of montelukast as an adjuvant treatment for adults with CVA.
+
+MATERIALS AND METHODS: Randomized controlled trials (RCTs) on montelukast combined with inhaled corticosteroids (ICS) and long-acting β2 agonists (LABAs) to treat CVA in adults, from inception to March 6, 2023, were retrieved from the CNKI, Wanfang, VIP, CBM, PubMed, Embase, Cochrane Library, and Web of Science databases and Clinical Trials website. Review Manager (version 5.4) and Stata (version 15.0) were used to conduct the meta-analysis.
+
+RESULTS: A total of 15 RCTs were ultimately included in the meta-analysis. It was established that montelukast as adjuvant therapy raised the total effective rate (RR = 1.20, 95% confidence interval [CI] [1.13, 1.27], P < 0.01) and improved the FEV1% (SMD = 0.91, 95% CI [0.40, 1.41], P < 0.01), PEF% (SMD = 0.63, 95% CI [0.38, 0.88], P < 0.01), FEV1 (SMD = 1.15, 95% CI [0.53, 1.77], P < 0.01), PEF (SMD = 0.64, 95% CI [0.42, 0.86], P < 0.01), and FEV1/FVC% (SMD = 0.76, 95% CI [0.51, 1.01], P < 0.01) and reduced the recurrence rate (RR = 0.28, 95% CI [0.15, 0.53], P < 0.01). The incidence of adverse reactions was higher in the montelukast auxiliary group compared to the control group but with no statistical difference (RR = 1.32, 95% CI [0.89, 1.96], P = 0.17).
+
+CONCLUSION: Existing evidence indicated that the use of montelukast as an adjuvant therapy had therapeutic efficacy superior to ICS + LABA alone for the treatment of adult patients with CVA. However, further research is needed, especially a combination of high-quality long-term prospective studies and carefully designed RCTs.
