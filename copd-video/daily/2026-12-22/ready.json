@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-22",
+  "topicId": "lung-cancer-targeted",
+  "edition": "world",
+  "number": 40,
+  "checks": [
+    "topic lung-cancer-targeted",
+    "10 claims verified against 6 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.8 LUFS peak -2.9",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-22T14:05:41.182Z"
+}
