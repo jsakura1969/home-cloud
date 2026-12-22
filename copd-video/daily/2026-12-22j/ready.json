@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-22j",
+  "topicId": "lung-cancer-targeted",
+  "edition": "japan",
+  "number": 40,
+  "checks": [
+    "topic lung-cancer-targeted（日本版）",
+    "日本のデータ 9 件",
+    "9 claims verified against 4 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.3 LUFS peak -1.1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-22T14:09:17.837Z"
+}
