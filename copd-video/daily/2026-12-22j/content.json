@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-22j",
+  "edition": "japan",
+  "topicId": "lung-cancer-targeted",
+  "theme": "日本の肺がん分子標的薬の研究",
+  "scenes": [
+    { "type": "hook", "kicker": "肺がんの分子標的薬", "title": "遺伝子で<br>薬を選ぶ", "sub": "日本の統計と<br>研究から" },
+    {
+      "type": "stat",
+      "label": "肺がんによる死亡（2025年・日本）",
+      "count": 73930,
+      "unit": "人",
+      "sub": "死亡総数の4.7%（概数）",
+      "note": "気管・気管支及び肺の悪性新生物",
+      "src": "厚生労働省 令和7年 人口動態統計月報年計（概数）"
+    },
+    {
+      "type": "compare",
+      "label": "がんが進行せずに過ごせた期間（か月）",
+      "illustration": "pill",
+      "bars": [
+        { "name": "点滴の抗がん剤", "value": 5.4, "tone": "muted" },
+        { "name": "ゲフィチニブ", "value": 10.8, "tone": "accent" }
+      ],
+      "caption": "<b>EGFR変異</b>のある進行肺がん",
+      "note": "日本の試験 230人・中央値<br>生存期間には有意差なし",
+      "src": "Maemondo M, et al. N Engl J Med 2010｜PMID 20573926"
+    },
+    {
+      "type": "duo",
+      "label": "オシメルチニブの副作用（日本人65人）",
+      "cards": [
+        { "name": "発疹・ざ瘡等", "value": "69.2%", "sub": "皮膚の症状", "tone": "muted" },
+        { "name": "間質性肺疾患", "value": "12.3%", "sub": "息切れ・咳・発熱に注意" }
+      ],
+      "note": "国際共同試験に参加した日本人の集計",
+      "src": "PMDA タグリッソ錠 添付文書（FLAURA試験）"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["薬選びの前に", "遺伝子検査"],
+      "take": "治療中の息切れや発熱は<br>すぐ主治医に連絡を",
+      "src": "厚生労働省 人口動態統計／PMID 20573926／PMDA 添付文書"
+    }
+  ],
+  "narration": [
+    "日本の、肺がんの分子標的薬のデータです。",
+    "令和七年、肺がんで約七万四千人が亡くなりました。",
+    "ゲフィチニブは、進行せずに過ごせた期間が十点八か月。",
+    "オシメルチニブでは、間質性肺疾患が十二点三パーセント。",
+    "治療中の息切れや発熱は、すぐ主治医に連絡しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "73930", "from": "73 930", "derivation": "表の桁区切り「73 930」→ 73930人（令和7年・概数）", "source": "MHLW-jinkou2025-tables", "quote": "02110        気管，気管支及び肺の悪性新生物＜腫瘍＞               73 930      75 569       61.9      62.8       4.7" },
+    { "scene": 1, "value": "4.7", "source": "MHLW-jinkou2025-tables", "quote": "02110        気管，気管支及び肺の悪性新生物＜腫瘍＞               73 930      75 569       61.9      62.8       4.7" },
+    { "scene": 1, "value": "2025", "source": "MHLW-jinkou2025-tables", "quote": "Title: 厚生労働省 令和7年(2025) 人口動態統計月報年計（概数）の概況 統計表" },
+    { "scene": 2, "value": "10.8", "source": "PMID 20573926", "quote": "The gefitinib group had a significantly longer median progression-free survival (10.8 months, vs. 5.4 months in the chemotherapy group; hazard ratio, 0.30; 95% confidence interval, 0.22 to 0.41; P<0.001)" },
+    { "scene": 2, "value": "5.4", "source": "PMID 20573926", "quote": "The gefitinib group had a significantly longer median progression-free survival (10.8 months, vs. 5.4 months in the chemotherapy group; hazard ratio, 0.30; 95% confidence interval, 0.22 to 0.41; P<0.001)" },
+    { "scene": 2, "value": "230", "source": "PMID 20573926", "quote": "We randomly assigned 230 patients with metastatic, non-small-cell lung cancer and EGFR mutations who had not previously received chemotherapy to receive gefitinib or carboplatin-paclitaxel." },
+    { "scene": 3, "value": "69.2", "source": "PMDA-tagrisso", "quote": "認められ、主な副作用は、発疹・ざ瘡等45例（69.2%）、下痢37例（56.9%）、爪" },
+    { "scene": 3, "value": "12.3", "source": "PMDA-tagrisso", "quote": "の障害（爪囲炎を含む）35例（53.8%）、間質性肺疾患8例（12.3%）等であっ" },
+    { "scene": 3, "value": "65", "source": "PMDA-tagrisso", "quote": "日本人集団では65例中64例（98.5%）に副作用が" }
+  ],
+  "japanStudies": [
+    { "source": "PMID 20573926", "reason": "North-East Japan Study Group による日本の多施設ランダム化比較試験（NEJ002）" }
+  ],
+  "japan": [
+    { "treatment": "ゲフィチニブ（イレッサ錠）", "status": "approved", "scene": 2, "evidence": "PMDA 添付文書（2026年12月改訂 第5版、承認番号 21400AMY00188）の効能又は効果は「EGFR 遺伝子変異陽性の手術不能又は再発非小細胞肺癌」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/670227_4291013F1027_1_35 （sources/PMDA-iressa.txt）" },
+    { "treatment": "オシメルチニブ（タグリッソ錠）", "status": "approved", "scene": 3, "evidence": "PMDA 添付文書（2026年12月改訂 第10版、承認番号 22800AMX00385／22800AMX00386）の効能又は効果に「EGFR 遺伝子変異陽性の手術不能又は再発非小細胞肺癌」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/670227_4291045F1027_1_17 （sources/PMDA-tagrisso.txt）" }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本のデータでみる肺がんの分子標的薬【30秒でわかるエビデンス】",
+    "summary": "令和7年の人口動態統計（概数）では、肺がんによる死亡は73,930人でした。EGFR変異のある進行非小細胞肺がん230人の日本の試験（NEJ002）では、がんが進行せずに過ごせた期間（中央値）はゲフィチニブ10.8か月、点滴の抗がん剤5.4か月でした。生存期間には統計的に有意な差がありませんでした。タグリッソ（オシメルチニブ）の添付文書では、FLAURA試験の日本人65人で間質性肺疾患が12.3%と報告されています。治療中の息切れ・咳・発熱は、すぐ主治医に連絡してください。",
+    "tags": ["肺がん", "分子標的薬", "EGFR", "ゲフィチニブ", "オシメルチニブ", "間質性肺疾患", "日本", "エビデンス"],
+    "hashtags": ["#肺がん", "#呼吸器"]
+  }
+}

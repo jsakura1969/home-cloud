@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-22",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "lung-cancer-targeted",
+  "theme": "海外の肺がん分子標的薬の研究",
+  "scenes": [
+    { "type": "hook", "kicker": "肺がんの分子標的薬", "title": "遺伝子で<br>薬を選ぶ", "sub": "EGFR変異のある<br>肺がんの研究" },
+    {
+      "type": "duo",
+      "label": "EGFR変異がある割合",
+      "cards": [
+        { "name": "中国", "value": "38.4%", "sub": "非小細胞肺がん" },
+        { "name": "ヨーロッパ", "value": "14.1%", "sub": "非小細胞肺がん", "tone": "muted" }
+      ],
+      "note": "456研究をまとめた解析<br>地域で割合に差",
+      "src": "Zhang YL, et al. Oncotarget 2016｜PMID 27738317"
+    },
+    {
+      "type": "compare",
+      "label": "がんが進行せずに過ごせた期間（か月）",
+      "illustration": "pill",
+      "bars": [
+        { "name": "従来のEGFR薬", "value": 10.2, "tone": "muted" },
+        { "name": "オシメルチニブ", "value": 18.9, "tone": "accent" }
+      ],
+      "caption": "進行・死亡のリスクが<b>54%低下</b>",
+      "note": "FLAURA試験 556人・中央値",
+      "src": "FLAURA試験 N Engl J Med 2018｜PMID 29151359"
+    },
+    {
+      "type": "compare",
+      "label": "生存期間の中央値（か月）",
+      "illustration": "pill",
+      "bars": [
+        { "name": "従来のEGFR薬", "value": 31.8, "tone": "muted" },
+        { "name": "オシメルチニブ", "value": 38.6, "tone": "accent" }
+      ],
+      "caption": "死亡のリスクが<b>20%低下</b>",
+      "note": "FLAURA試験の副次評価項目",
+      "src": "FLAURA試験 N Engl J Med 2020｜PMID 31751012"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["薬選びの前に", "遺伝子検査"],
+      "take": "副作用もあるため<br>主治医と相談を",
+      "src": "Zhang 2016／FLAURA 2018・2020｜PMID 27738317／PMID 29151359／PMID 31751012"
+    }
+  ],
+  "narration": [
+    "遺伝子の変化に合わせて選ぶ、肺がんの薬の研究です。",
+    "イージーエフアール変異の割合は、地域で差がありました。",
+    "オシメルチニブは、進行せずに過ごせた期間が十八点九か月。",
+    "生存期間の中央値は、三十八点六か月と報告されました。",
+    "薬の選び方は、検査の結果をもとに主治医と相談しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "38.4", "source": "PMID 27738317", "quote": "ranging from 38.4% (95% CI: 36.5% to 40.3%) in China to 14.1% (95% CI: 12.7% to 15.5%) in Europe." },
+    { "scene": 1, "value": "14.1", "source": "PMID 27738317", "quote": "ranging from 38.4% (95% CI: 36.5% to 40.3%) in China to 14.1% (95% CI: 12.7% to 15.5%) in Europe." },
+    { "scene": 1, "value": "456", "source": "PMID 27738317", "quote": "A total of 456 studies were included, reporting 30,466 patients with EGFR mutation among 115,815 NSCLC patients." },
+    { "scene": 2, "value": "18.9", "source": "PMID 29151359", "quote": "The median progression-free survival was significantly longer with osimertinib than with standard EGFR-TKIs (18.9 months vs. 10.2 months; hazard ratio for disease progression or death, 0.46; 95% confidence interval [CI], 0.37 to 0.57; P<0.001)." },
+    { "scene": 2, "value": "10.2", "source": "PMID 29151359", "quote": "The median progression-free survival was significantly longer with osimertinib than with standard EGFR-TKIs (18.9 months vs. 10.2 months; hazard ratio for disease progression or death, 0.46; 95% confidence interval [CI], 0.37 to 0.57; P<0.001)." },
+    { "scene": 2, "value": "54", "from": "0.46", "derivation": "hazard ratio 0.46 → (1−0.46)=54%低下", "source": "PMID 29151359", "quote": "hazard ratio for disease progression or death, 0.46; 95% confidence interval [CI], 0.37 to 0.57; P<0.001)" },
+    { "scene": 2, "value": "556", "source": "PMID 29151359", "quote": "we randomly assigned 556 patients with previously untreated, EGFR mutation-positive (exon 19 deletion or L858R) advanced NSCLC" },
+    { "scene": 3, "value": "38.6", "source": "PMID 31751012", "quote": "The median overall survival was 38.6 months (95% confidence interval [CI], 34.5 to 41.8) in the osimertinib group and 31.8 months (95% CI, 26.6 to 36.0) in the comparator group (hazard ratio for death, 0.80; 95.05% CI, 0.64 to 1.00; P = 0.046)." },
+    { "scene": 3, "value": "31.8", "source": "PMID 31751012", "quote": "The median overall survival was 38.6 months (95% confidence interval [CI], 34.5 to 41.8) in the osimertinib group and 31.8 months (95% CI, 26.6 to 36.0) in the comparator group (hazard ratio for death, 0.80; 95.05% CI, 0.64 to 1.00; P = 0.046)." },
+    { "scene": 3, "value": "20", "from": "0.80", "derivation": "hazard ratio for death 0.80 → (1−0.80)=20%低下", "source": "PMID 31751012", "quote": "(hazard ratio for death, 0.80; 95.05% CI, 0.64 to 1.00; P = 0.046)" }
+  ],
+  "japan": [
+    { "treatment": "オシメルチニブ（タグリッソ錠）", "status": "approved", "scene": 2, "evidence": "PMDA 添付文書（2026年12月改訂 第10版、承認番号 22800AMX00385／22800AMX00386）の効能又は効果に「EGFR 遺伝子変異陽性の手術不能又は再発非小細胞肺癌」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/670227_4291045F1027_1_17 （sources/PMDA-tagrisso.txt）" },
+    { "treatment": "ゲフィチニブ（イレッサ錠、FLAURA試験の対照薬）", "status": "approved", "scene": 2, "evidence": "PMDA 添付文書（2026年12月改訂 第5版、承認番号 21400AMY00188）の効能又は効果は「EGFR 遺伝子変異陽性の手術不能又は再発非小細胞肺癌」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/670227_4291013F1027_1_35 （sources/PMDA-iressa.txt）" },
+    { "treatment": "エルロチニブ（タルセバ錠、FLAURA試験の対照薬）", "status": "approved", "scene": 2, "evidence": "PMDA 添付文書（2025年4月改訂 第6版）の効能又は効果に「EGFR 遺伝子変異陽性の切除不能な再発・進行性で、がん化学療法未治療の非小細胞肺癌」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/450900_4291016F1020_2_01 （sources/PMDA-tarceva.txt）" }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "海外の研究でみる肺がんの分子標的薬【30秒でわかるエビデンス】",
+    "summary": "456研究のメタ解析では、非小細胞肺がんでEGFR変異がある割合は中国38.4%、ヨーロッパ14.1%と地域で差がありました。EGFR変異のある進行非小細胞肺がん556人のFLAURA試験では、がんが進行せずに過ごせた期間（中央値）はオシメルチニブ18.9か月、従来のEGFR薬（ゲフィチニブまたはエルロチニブ）10.2か月でした。副次評価項目の生存期間（中央値）は38.6か月と31.8か月でした。間質性肺疾患などの副作用もあるため、治療は遺伝子検査の結果をもとに主治医と相談してください。",
+    "tags": ["肺がん", "分子標的薬", "EGFR", "オシメルチニブ", "遺伝子検査", "呼吸器", "エビデンス"],
+    "hashtags": ["#肺がん", "#呼吸器"]
+  }
+}
