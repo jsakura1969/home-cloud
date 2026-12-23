@@ -1,0 +1,108 @@
+URL: https://id-info.jihs.go.jp/surveillance/idwr/annual/2024/syulist/Syu_12_1.xlsx
+Title: 国立健康危機管理研究機構(JIHS) 感染症発生動向調査事業年報 2024年（令和6年）確定報告データ 第12-1表
+（Excel のセルの値を、見出し＋値の1行ずつに書き出したもの。全国の行のみ）
+['第１２－１表．報告数・定点当たり報告数，年齢階級・性別・都道府県・全定点把握対象疾患別  -2024-', '（マイコプラズマ肺炎）']
+['12-1  SENTINEL-REPORTING DISEASES (WEEKLY & MONTHLY) Number of cases and cases per sentinel by age group, sex, and prefecture-2024', '(Mycoplasma pneumonia)']
+行: 総    数(total No.)
+総　数(total No.) 報告数(No. of cases) 総数(total No.): 22524
+総　数(total No.) 報告数(No. of cases) 男(male): 12004
+総　数(total No.) 報告数(No. of cases) 女(female): 10520
+総　数(total No.) 定点当たり(/sentinel) 総数(total No.): 46.827442827443
+総　数(total No.) 定点当たり(/sentinel) 男(male): 24.956340956341
+総　数(total No.) 定点当たり(/sentinel) 女(female): 21.871101871102
+０歳(0 y.o.) 報告数(No. of cases) 総数(total No.): 197
+０歳(0 y.o.) 報告数(No. of cases) 男(male): 122
+０歳(0 y.o.) 報告数(No. of cases) 女(female): 75
+０歳(0 y.o.) 定点当たり(/sentinel) 総数(total No.): 0.409563409563
+０歳(0 y.o.) 定点当たり(/sentinel) 男(male): 0.253638253638
+０歳(0 y.o.) 定点当たり(/sentinel) 女(female): 0.155925155925
+１～４歳(1～ 4 y.o.) 報告数(No. of cases) 総数(total No.): 3744
+１～４歳(1～ 4 y.o.) 報告数(No. of cases) 男(male): 1952
+１～４歳(1～ 4 y.o.) 報告数(No. of cases) 女(female): 1792
+１～４歳(1～ 4 y.o.) 定点当たり(/sentinel) 総数(total No.): 7.783783783784
+１～４歳(1～ 4 y.o.) 定点当たり(/sentinel) 男(male): 4.058212058212
+１～４歳(1～ 4 y.o.) 定点当たり(/sentinel) 女(female): 3.725571725572
+５～９歳(5～ 9 y.o.) 報告数(No. of cases) 総数(total No.): 8435
+５～９歳(5～ 9 y.o.) 報告数(No. of cases) 男(male): 4492
+５～９歳(5～ 9 y.o.) 報告数(No. of cases) 女(female): 3943
+５～９歳(5～ 9 y.o.) 定点当たり(/sentinel) 総数(total No.): 17.536382536383
+５～９歳(5～ 9 y.o.) 定点当たり(/sentinel) 男(male): 9.338877338877
+５～９歳(5～ 9 y.o.) 定点当たり(/sentinel) 女(female): 8.197505197505
+１０～１４歳(10～ 14 y.o.) 報告数(No. of cases) 総数(total No.): 6523
+１０～１４歳(10～ 14 y.o.) 報告数(No. of cases) 男(male): 3723
+１０～１４歳(10～ 14 y.o.) 報告数(No. of cases) 女(female): 2800
+１０～１４歳(10～ 14 y.o.) 定点当たり(/sentinel) 総数(total No.): 13.561330561331
+１０～１４歳(10～ 14 y.o.) 定点当たり(/sentinel) 男(male): 7.740124740125
+１０～１４歳(10～ 14 y.o.) 定点当たり(/sentinel) 女(female): 5.821205821206
+１５～１９歳(15～ 19 y.o.) 報告数(No. of cases) 総数(total No.): 1316
+１５～１９歳(15～ 19 y.o.) 報告数(No. of cases) 男(male): 728
+１５～１９歳(15～ 19 y.o.) 報告数(No. of cases) 女(female): 588
+１５～１９歳(15～ 19 y.o.) 定点当たり(/sentinel) 総数(total No.): 2.735966735967
+１５～１９歳(15～ 19 y.o.) 定点当たり(/sentinel) 男(male): 1.513513513514
+１５～１９歳(15～ 19 y.o.) 定点当たり(/sentinel) 女(female): 1.222453222453
+２０～２４歳(20～ 24 y.o.) 報告数(No. of cases) 総数(total No.): 361
+２０～２４歳(20～ 24 y.o.) 報告数(No. of cases) 男(male): 161
+２０～２４歳(20～ 24 y.o.) 報告数(No. of cases) 女(female): 200
+２０～２４歳(20～ 24 y.o.) 定点当たり(/sentinel) 総数(total No.): 0.75051975052
+２０～２４歳(20～ 24 y.o.) 定点当たり(/sentinel) 男(male): 0.334719334719
+２０～２４歳(20～ 24 y.o.) 定点当たり(/sentinel) 女(female): 0.4158004158
+２５～２９歳(25～ 29 y.o.) 報告数(No. of cases) 総数(total No.): 295
+２５～２９歳(25～ 29 y.o.) 報告数(No. of cases) 男(male): 128
+２５～２９歳(25～ 29 y.o.) 報告数(No. of cases) 女(female): 167
+２５～２９歳(25～ 29 y.o.) 定点当たり(/sentinel) 総数(total No.): 0.613305613306
+２５～２９歳(25～ 29 y.o.) 定点当たり(/sentinel) 男(male): 0.266112266112
+２５～２９歳(25～ 29 y.o.) 定点当たり(/sentinel) 女(female): 0.347193347193
+３０～３４歳(30～ 34 y.o.) 報告数(No. of cases) 総数(total No.): 311
+３０～３４歳(30～ 34 y.o.) 報告数(No. of cases) 男(male): 131
+３０～３４歳(30～ 34 y.o.) 報告数(No. of cases) 女(female): 180
+３０～３４歳(30～ 34 y.o.) 定点当たり(/sentinel) 総数(total No.): 0.64656964657
+３０～３４歳(30～ 34 y.o.) 定点当たり(/sentinel) 男(male): 0.272349272349
+３０～３４歳(30～ 34 y.o.) 定点当たり(/sentinel) 女(female): 0.37422037422
+３５～３９歳(35～ 39 y.o.) 報告数(No. of cases) 総数(total No.): 307
+３５～３９歳(35～ 39 y.o.) 報告数(No. of cases) 男(male): 107
+３５～３９歳(35～ 39 y.o.) 報告数(No. of cases) 女(female): 200
+３５～３９歳(35～ 39 y.o.) 定点当たり(/sentinel) 総数(total No.): 0.638253638254
+３５～３９歳(35～ 39 y.o.) 定点当たり(/sentinel) 男(male): 0.222453222453
+３５～３９歳(35～ 39 y.o.) 定点当たり(/sentinel) 女(female): 0.4158004158
+４０～４４歳(40～ 44 y.o.) 報告数(No. of cases) 総数(total No.): 273
+４０～４４歳(40～ 44 y.o.) 報告数(No. of cases) 男(male): 97
+４０～４４歳(40～ 44 y.o.) 報告数(No. of cases) 女(female): 176
+４０～４４歳(40～ 44 y.o.) 定点当たり(/sentinel) 総数(total No.): 0.567567567568
+４０～４４歳(40～ 44 y.o.) 定点当たり(/sentinel) 男(male): 0.201663201663
+４０～４４歳(40～ 44 y.o.) 定点当たり(/sentinel) 女(female): 0.365904365904
+４５～４９歳(45～ 49 y.o.) 報告数(No. of cases) 総数(total No.): 158
+４５～４９歳(45～ 49 y.o.) 報告数(No. of cases) 男(male): 66
+４５～４９歳(45～ 49 y.o.) 報告数(No. of cases) 女(female): 92
+４５～４９歳(45～ 49 y.o.) 定点当たり(/sentinel) 総数(total No.): 0.328482328482
+４５～４９歳(45～ 49 y.o.) 定点当たり(/sentinel) 男(male): 0.137214137214
+４５～４９歳(45～ 49 y.o.) 定点当たり(/sentinel) 女(female): 0.191268191268
+５０～５４歳(50～ 54 y.o.) 報告数(No. of cases) 総数(total No.): 137
+５０～５４歳(50～ 54 y.o.) 報告数(No. of cases) 男(male): 59
+５０～５４歳(50～ 54 y.o.) 報告数(No. of cases) 女(female): 78
+５０～５４歳(50～ 54 y.o.) 定点当たり(/sentinel) 総数(total No.): 0.284823284823
+５０～５４歳(50～ 54 y.o.) 定点当たり(/sentinel) 男(male): 0.122661122661
+５０～５４歳(50～ 54 y.o.) 定点当たり(/sentinel) 女(female): 0.162162162162
+５５～５９歳(55～ 59 y.o.) 報告数(No. of cases) 総数(total No.): 53
+５５～５９歳(55～ 59 y.o.) 報告数(No. of cases) 男(male): 21
+５５～５９歳(55～ 59 y.o.) 報告数(No. of cases) 女(female): 32
+５５～５９歳(55～ 59 y.o.) 定点当たり(/sentinel) 総数(total No.): 0.110187110187
+５５～５９歳(55～ 59 y.o.) 定点当たり(/sentinel) 男(male): 0.043659043659
+５５～５９歳(55～ 59 y.o.) 定点当たり(/sentinel) 女(female): 0.066528066528
+６０～６４歳(60～ 64 y.o.) 報告数(No. of cases) 総数(total No.): 70
+６０～６４歳(60～ 64 y.o.) 報告数(No. of cases) 男(male): 30
+６０～６４歳(60～ 64 y.o.) 報告数(No. of cases) 女(female): 40
+６０～６４歳(60～ 64 y.o.) 定点当たり(/sentinel) 総数(total No.): 0.14553014553
+６０～６４歳(60～ 64 y.o.) 定点当たり(/sentinel) 男(male): 0.06237006237
+６０～６４歳(60～ 64 y.o.) 定点当たり(/sentinel) 女(female): 0.08316008316
+６５～６９歳(65～ 69 y.o.) 報告数(No. of cases) 総数(total No.): 80
+６５～６９歳(65～ 69 y.o.) 報告数(No. of cases) 男(male): 37
+６５～６９歳(65～ 69 y.o.) 報告数(No. of cases) 女(female): 43
+６５～６９歳(65～ 69 y.o.) 定点当たり(/sentinel) 総数(total No.): 0.16632016632
+６５～６９歳(65～ 69 y.o.) 定点当たり(/sentinel) 男(male): 0.076923076923
+６５～６９歳(65～ 69 y.o.) 定点当たり(/sentinel) 女(female): 0.089397089397
+７０歳～(70 y.o. ～) 報告数(No. of cases) 総数(total No.): 264
+７０歳～(70 y.o. ～) 報告数(No. of cases) 男(male): 150
+７０歳～(70 y.o. ～) 報告数(No. of cases) 女(female): 114
+７０歳～(70 y.o. ～) 定点当たり(/sentinel) 総数(total No.): 0.548856548857
+７０歳～(70 y.o. ～) 定点当たり(/sentinel) 男(male): 0.31185031185
+７０歳～(70 y.o. ～) 定点当たり(/sentinel) 女(female): 0.237006237006

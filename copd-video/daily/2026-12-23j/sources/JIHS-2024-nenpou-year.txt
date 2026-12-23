@@ -1,0 +1,161 @@
+URL: https://id-info.jihs.go.jp/surveillance/idwr/annual/2024/syulist/Syu_21_3.xlsx
+Title: 国立健康危機管理研究機構(JIHS) 感染症発生動向調査事業年報 2024年（令和6年）確定報告データ 第21-3表
+（Excel のセルの値を、見出し＋値の1行ずつに書き出したもの。全国の行のみ）
+['第２１－３表．報告数・定点当たり報告数，経年・性別・都道府県・全定点把握対象疾患別', '（マイコプラズマ肺炎）']
+行: 総    数(total No.)
+1999年(4月～12月) 報告数(No. of cases) 総数(total No.): 1134
+1999年(4月～12月) 報告数(No. of cases) 男(male): 546
+1999年(4月～12月) 報告数(No. of cases) 女(female): 588
+1999年(4月～12月) 定点当たり(/sentinel) 総数(total No.): 2.48684210526315
+1999年(4月～12月) 定点当たり(/sentinel) 男(male): 1.19736842105263
+1999年(4月～12月) 定点当たり(/sentinel) 女(female): 1.28947368421052
+2000年 報告数(No. of cases) 総数(total No.): 2090
+2000年 報告数(No. of cases) 男(male): 947
+2000年 報告数(No. of cases) 女(female): 1143
+2000年 定点当たり(/sentinel) 総数(total No.): 4.55337690631808
+2000年 定点当たり(/sentinel) 男(male): 2.06318082788671
+2000年 定点当たり(/sentinel) 女(female): 2.49019607843137
+2001年 報告数(No. of cases) 総数(total No.): 4263
+2001年 報告数(No. of cases) 男(male): 2033
+2001年 報告数(No. of cases) 女(female): 2230
+2001年 定点当たり(/sentinel) 総数(total No.): 9.07021276595744
+2001年 定点当たり(/sentinel) 男(male): 4.32553191489361
+2001年 定点当たり(/sentinel) 女(female): 4.74468085106382
+2002年 報告数(No. of cases) 総数(total No.): 4282
+2002年 報告数(No. of cases) 男(male): 1972
+2002年 報告数(No. of cases) 女(female): 2310
+2002年 定点当たり(/sentinel) 総数(total No.): 9.05285412262156
+2002年 定点当たり(/sentinel) 男(male): 4.169133192389
+2002年 定点当たり(/sentinel) 女(female): 4.88372093023255
+2003年 報告数(No. of cases) 総数(total No.): 5691
+2003年 報告数(No. of cases) 男(male): 2694
+2003年 報告数(No. of cases) 女(female): 2997
+2003年 定点当たり(/sentinel) 総数(total No.): 12.0828025477707
+2003年 定点当たり(/sentinel) 男(male): 5.71974522292993
+2003年 定点当たり(/sentinel) 女(female): 6.36305732484076
+2004年 報告数(No. of cases) 総数(total No.): 6014
+2004年 報告数(No. of cases) 男(male): 2825
+2004年 報告数(No. of cases) 女(female): 3189
+2004年 定点当たり(/sentinel) 総数(total No.): 12.6610526315789
+2004年 定点当たり(/sentinel) 男(male): 5.94736842105263
+2004年 定点当たり(/sentinel) 女(female): 6.71368421052631
+2005年 報告数(No. of cases) 総数(total No.): 7077
+2005年 報告数(No. of cases) 男(male): 3215
+2005年 報告数(No. of cases) 女(female): 3862
+2005年 定点当たり(/sentinel) 総数(total No.): 15.0254777070063
+2005年 定点当たり(/sentinel) 男(male): 6.82590233545647
+2005年 定点当たり(/sentinel) 女(female): 8.19957537154989
+2006年 報告数(No. of cases) 総数(total No.): 9505
+2006年 報告数(No. of cases) 男(male): 4415
+2006年 報告数(No. of cases) 女(female): 5090
+2006年 定点当たり(/sentinel) 総数(total No.): 21.900921658986
+2006年 定点当たり(/sentinel) 男(male): 10.172811059908
+2006年 定点当たり(/sentinel) 女(female): 11.728110599078
+2007年 報告数(No. of cases) 総数(total No.): 9565
+2007年 報告数(No. of cases) 男(male): 4349
+2007年 報告数(No. of cases) 女(female): 5216
+2007年 定点当たり(/sentinel) 総数(total No.): 20.79347826087
+2007年 定点当たり(/sentinel) 男(male): 9.454347826087
+2007年 定点当たり(/sentinel) 女(female): 11.339130434783
+2008年 報告数(No. of cases) 総数(total No.): 9738
+2008年 報告数(No. of cases) 男(male): 4414
+2008年 報告数(No. of cases) 女(female): 5324
+2008年 定点当たり(/sentinel) 総数(total No.): 21.0323974
+2008年 定点当たり(/sentinel) 男(male): 9.53347732
+2008年 定点当たり(/sentinel) 女(female): 11.4989201
+2009年 報告数(No. of cases) 総数(total No.): 8465
+2009年 報告数(No. of cases) 男(male): 3844
+2009年 報告数(No. of cases) 女(female): 4621
+2009年 定点当たり(/sentinel) 総数(total No.): 18.2435345
+2009年 定点当たり(/sentinel) 男(male): 8.28448276
+2009年 定点当たり(/sentinel) 女(female): 9.95905172
+2010年 報告数(No. of cases) 総数(total No.): 10448
+2010年 報告数(No. of cases) 男(male): 4617
+2010年 報告数(No. of cases) 女(female): 5831
+2010年 定点当たり(/sentinel) 総数(total No.): 22.5658747
+2010年 定点当たり(/sentinel) 男(male): 9.97192225
+2010年 定点当たり(/sentinel) 女(female): 12.5939525
+2011年 報告数(No. of cases) 総数(total No.): 17027
+2011年 報告数(No. of cases) 男(male): 7913
+2011年 報告数(No. of cases) 女(female): 9114
+2011年 定点当たり(/sentinel) 総数(total No.): 36.6961207
+2011年 定点当たり(/sentinel) 男(male): 17.0538793
+2011年 定点当たり(/sentinel) 女(female): 19.6422414
+2012年 報告数(No. of cases) 総数(total No.): 23346
+2012年 報告数(No. of cases) 男(male): 10969
+2012年 報告数(No. of cases) 女(female): 12377
+2012年 定点当たり(/sentinel) 総数(total No.): 49.9914347
+2012年 定点当たり(/sentinel) 男(male): 23.4882227
+2012年 定点当たり(/sentinel) 女(female): 26.503212
+2013年 報告数(No. of cases) 総数(total No.): 11337
+2013年 報告数(No. of cases) 男(male): 5059
+2013年 報告数(No. of cases) 女(female): 6278
+2013年 定点当たり(/sentinel) 総数(total No.): 24.0700637
+2013年 定点当たり(/sentinel) 男(male): 10.7409766
+2013年 定点当たり(/sentinel) 女(female): 13.329087
+2014年 報告数(No. of cases) 総数(total No.): 6476
+2014年 報告数(No. of cases) 男(male): 3053
+2014年 報告数(No. of cases) 女(female): 3423
+2014年 定点当たり(/sentinel) 総数(total No.): 13.6336842
+2014年 定点当たり(/sentinel) 男(male): 6.42736842
+2014年 定点当たり(/sentinel) 女(female): 7.20631579
+2015年 報告数(No. of cases) 総数(total No.): 10384
+2015年 報告数(No. of cases) 男(male): 5101
+2015年 報告数(No. of cases) 女(female): 5283
+2015年 定点当たり(/sentinel) 総数(total No.): 21.769392
+2015年 定点当たり(/sentinel) 男(male): 10.6939203
+2015年 定点当たり(/sentinel) 女(female): 11.0754717
+2016年 報告数(No. of cases) 総数(total No.): 19721
+2016年 報告数(No. of cases) 男(male): 9886
+2016年 報告数(No. of cases) 女(female): 9835
+2016年 定点当たり(/sentinel) 総数(total No.): 41.3438155
+2016年 定点当たり(/sentinel) 男(male): 20.7253669
+2016年 定点当たり(/sentinel) 女(female): 20.6184486
+2017年 報告数(No. of cases) 総数(total No.): 8366
+2017年 報告数(No. of cases) 男(male): 4205
+2017年 報告数(No. of cases) 女(female): 4161
+2017年 定点当たり(/sentinel) 総数(total No.): 17.538784067086
+2017年 定点当たり(/sentinel) 男(male): 8.81551362683438
+2017年 定点当たり(/sentinel) 女(female): 8.72327044025157
+2018年 報告数(No. of cases) 総数(total No.): 5598
+2018年 報告数(No. of cases) 男(male): 2748
+2018年 報告数(No. of cases) 女(female): 2850
+2018年 定点当たり(/sentinel) 総数(total No.): 11.6625
+2018年 定点当たり(/sentinel) 男(male): 5.725
+2018年 定点当たり(/sentinel) 女(female): 5.9375
+2019年 報告数(No. of cases) 総数(total No.): 6080
+2019年 報告数(No. of cases) 男(male): 2887
+2019年 報告数(No. of cases) 女(female): 3193
+2019年 定点当たり(/sentinel) 総数(total No.): 12.6931106471816
+2019年 定点当たり(/sentinel) 男(male): 6.02713987473904
+2019年 定点当たり(/sentinel) 女(female): 6.66597077244259
+2020年 報告数(No. of cases) 総数(total No.): 3534
+2020年 報告数(No. of cases) 男(male): 1723
+2020年 報告数(No. of cases) 女(female): 1811
+2020年 定点当たり(/sentinel) 総数(total No.): 7.39330543933054
+2020年 定点当たり(/sentinel) 男(male): 3.60460251046025
+2020年 定点当たり(/sentinel) 女(female): 3.78870292887029
+2021年 報告数(No. of cases) 総数(total No.): 680
+2021年 報告数(No. of cases) 男(male): 317
+2021年 報告数(No. of cases) 女(female): 363
+2021年 定点当たり(/sentinel) 総数(total No.): 1.422594142259
+2021年 定点当たり(/sentinel) 男(male): 0.663179916318
+2021年 定点当たり(/sentinel) 女(female): 0.759414225941
+2022年 報告数(No. of cases) 総数(total No.): 395
+2022年 報告数(No. of cases) 男(male): 171
+2022年 報告数(No. of cases) 女(female): 224
+2022年 定点当たり(/sentinel) 総数(total No.): 0.828092243186583
+2022年 定点当たり(/sentinel) 男(male): 0.358490566037736
+2022年 定点当たり(/sentinel) 女(female): 0.469601677148847
+2023年 報告数(No. of cases) 総数(total No.): 1075
+2023年 報告数(No. of cases) 男(male): 524
+2023年 報告数(No. of cases) 女(female): 551
+2023年 定点当たり(/sentinel) 総数(total No.): 2.244258872651
+2023年 定点当たり(/sentinel) 男(male): 1.093945720251
+2023年 定点当たり(/sentinel) 女(female): 1.150313152401
+2024年 報告数(No. of cases) 総数(total No.): 22524
+2024年 報告数(No. of cases) 男(male): 12004
+2024年 報告数(No. of cases) 女(female): 10520
+2024年 定点当たり(/sentinel) 総数(total No.): 46.8274428274428
+2024年 定点当たり(/sentinel) 男(male): 24.956340956341
+2024年 定点当たり(/sentinel) 女(female): 21.8711018711019

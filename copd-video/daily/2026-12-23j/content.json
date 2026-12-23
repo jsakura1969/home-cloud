@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-23j",
+  "edition": "japan",
+  "topicId": "mycoplasma",
+  "theme": "日本のマイコプラズマ肺炎",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "マイコプラズマ肺炎",
+      "title": "2024年に<br>大きく流行",
+      "sub": "日本の統計と<br>研究から"
+    },
+    {
+      "type": "duo",
+      "label": "マイコプラズマ肺炎の報告数（人/年）",
+      "cards": [
+        {
+          "name": "2023年",
+          "value": "1,075",
+          "sub": "流行の前の年",
+          "tone": "muted"
+        },
+        {
+          "name": "2024年",
+          "value": "22,524",
+          "sub": "5〜9歳が最多"
+        }
+      ],
+      "note": "全国約500か所の病院からの報告<br>（国内の患者全員の数ではない）",
+      "src": "JIHS 感染症発生動向調査 2024年 年報／IDWR 2024年第35号"
+    },
+    {
+      "type": "duo",
+      "label": "マクロライド系が効きにくい菌の割合",
+      "cards": [
+        {
+          "name": "大分の小児病院",
+          "value": "86.4%",
+          "sub": "陽性の462人中"
+        },
+        {
+          "name": "10か所の診療所",
+          "value": "38.7%",
+          "sub": "判定した137人中",
+          "tone": "muted"
+        }
+      ],
+      "note": "2024年からの流行期の子ども<br>施設によって差が大きい",
+      "src": "Miyake A, et al. Jpn J Infect Dis 2026｜PMID 41621951／Baba-Morozumi M, et al. Microbiol Spectr 2026｜PMID 43136207"
+    },
+    {
+      "type": "compare",
+      "label": "治療を始めてからの発熱の日数（平均）",
+      "bars": [
+        {
+          "name": "効きやすい菌",
+          "value": 1.9,
+          "tone": "muted"
+        },
+        {
+          "name": "効きにくい菌",
+          "value": 5.2,
+          "tone": "accent"
+        }
+      ],
+      "caption": "効きにくい菌では<b>熱が長引いた</b>",
+      "note": "肺炎の子ども109人の観察研究",
+      "src": "Ishiguro N, et al. PLoS One 2017｜PMID 28288170"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "熱が続いたら",
+        "もう一度受診"
+      ],
+      "take": "長引く咳や熱は<br>早めに医師に相談を",
+      "src": "JIHS 2024年 年報／PMID 41621951／PMID 43136207／PMID 28288170"
+    }
+  ],
+  "narration": [
+    "日本のマイコプラズマ肺炎のデータです。",
+    "二千二十四年は、約二万二千五百人の報告がありました。",
+    "薬が効きにくい菌の割合は、施設によって大きく違いました。",
+    "効きにくい菌では、治療を始めてからの発熱が平均ゴーテンニニチ。",
+    "薬を飲んでも熱が続くときは、もう一度受診しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 0,
+      "value": "2024",
+      "source": "JIHS-2024-nenpou-year",
+      "quote": "2024年 報告数(No. of cases) 総数(total No.): 22524"
+    },
+    {
+      "scene": 1,
+      "value": "2023",
+      "source": "JIHS-2024-nenpou-year",
+      "quote": "2023年 報告数(No. of cases) 総数(total No.): 1075"
+    },
+    {
+      "scene": 1,
+      "value": "1075",
+      "source": "JIHS-2024-nenpou-year",
+      "quote": "2023年 報告数(No. of cases) 総数(total No.): 1075"
+    },
+    {
+      "scene": 1,
+      "value": "2024",
+      "source": "JIHS-2024-nenpou-year",
+      "quote": "2024年 報告数(No. of cases) 総数(total No.): 22524"
+    },
+    {
+      "scene": 1,
+      "value": "22524",
+      "source": "JIHS-2024-nenpou-year",
+      "quote": "2024年 報告数(No. of cases) 総数(total No.): 22524"
+    },
+    {
+      "scene": 1,
+      "value": "5",
+      "source": "JIHS-2024-nenpou-age",
+      "quote": "(5～ 9 y.o.) 報告数(No. of cases) 総数(total No.): 8435"
+    },
+    {
+      "scene": 1,
+      "value": "9",
+      "source": "JIHS-2024-nenpou-age",
+      "quote": "(5～ 9 y.o.) 報告数(No. of cases) 総数(total No.): 8435"
+    },
+    {
+      "scene": 1,
+      "value": "500",
+      "source": "JIHS-idwr2024-35",
+      "quote": "全国約500カ所の基幹定点医療機関（小児科および内科医療を提供する300床以上の病院）から毎週患者数（入院・外来の総数）が報告されている。"
+    },
+    {
+      "scene": 2,
+      "value": "86.4",
+      "source": "PMID 41621951",
+      "quote": "Between April 1 and September 30, 2024, we tested 679 patients - 462 (68.0%) were positive and 399 (86.4%) were macrolide resistant."
+    },
+    {
+      "scene": 2,
+      "value": "462",
+      "source": "PMID 41621951",
+      "quote": "Between April 1 and September 30, 2024, we tested 679 patients - 462 (68.0%) were positive and 399 (86.4%) were macrolide resistant."
+    },
+    {
+      "scene": 2,
+      "value": "2024",
+      "source": "PMID 41621951",
+      "quote": "Between April 1 and September 30, 2024, we tested 679 patients - 462 (68.0%) were positive and 399 (86.4%) were macrolide resistant."
+    },
+    {
+      "scene": 2,
+      "value": "38.7",
+      "source": "PMID 43136207",
+      "quote": "137 were classified by PCR into ML-susceptible MP (MSMP; n = 84, 61.3%) and ML-resistant MP (MRMP; n = 53, 38.7%)"
+    },
+    {
+      "scene": 2,
+      "value": "137",
+      "source": "PMID 43136207",
+      "quote": "137 were classified by PCR into ML-susceptible MP (MSMP; n = 84, 61.3%) and ML-resistant MP (MRMP; n = 53, 38.7%)"
+    },
+    {
+      "scene": 2,
+      "value": "10",
+      "source": "PMID 43136207",
+      "quote": "Nasopharyngeal samples were collected from pediatric patients with suspected MP infection at 10 clinics."
+    },
+    {
+      "scene": 3,
+      "value": "5.2",
+      "source": "PMID 28288170",
+      "quote": "Mean durations of fever following commencement of treatment in patients infected with MRMP and MSMP were 5.2 and 1.9 days, respectively (log-rank test, P < 0.0001)."
+    },
+    {
+      "scene": 3,
+      "value": "1.9",
+      "source": "PMID 28288170",
+      "quote": "Mean durations of fever following commencement of treatment in patients infected with MRMP and MSMP were 5.2 and 1.9 days, respectively (log-rank test, P < 0.0001)."
+    },
+    {
+      "scene": 3,
+      "value": "109",
+      "from": "59",
+      "derivation": "59人（効きにくい菌）＋50人（効きやすい菌）＝109人",
+      "source": "PMID 28288170",
+      "quote": "were evaluated in 59 patients with pneumonia caused by MRMP and in 50 patients with pneumonia caused by MSMP."
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 41621951",
+      "reason": "大分こども病院の患者を対象にした日本の研究"
+    },
+    {
+      "source": "PMID 43136207",
+      "reason": "日本の10診療所の小児を対象にした研究"
+    },
+    {
+      "source": "PMID 28288170",
+      "reason": "北海道の小児を対象にした多施設の前向き観察研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "マクロライド系抗菌薬：アジスロマイシン（ジスロマック錠250mg）",
+      "status": "approved",
+      "scene": 2,
+      "evidence": "PMDA 添付文書の適応菌種に「マイコプラズマ属」、適応症に「肺炎」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6149004F1028_3_03 （sources/PMDA-zithromac.txt）"
+    },
+    {
+      "treatment": "マクロライド系抗菌薬：クラリスロマイシン（クラリシッド錠200mg）",
+      "status": "approved",
+      "scene": 2,
+      "evidence": "PMDA 添付文書（2026年3月改訂 第5版）の適応菌種に「マイコプラズマ属」、適応症に「肺炎」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530213_6149003F2020_3_05 （sources/PMDA-klaricid.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本のマイコプラズマ肺炎：2024年の流行と薬が効きにくい菌【30秒でわかるエビデンス】",
+    "summary": "JIHSの年報（確定値）では、全国約500か所の病院から報告されたマイコプラズマ肺炎は2023年1,075人、2024年22,524人で、2024年は5〜9歳が最多でした。マクロライド系の薬が効きにくい菌の割合は、大分の小児病院で86.4%、10か所の診療所の研究で38.7%と、施設によって差がありました。肺炎の子ども109人の観察研究（2013〜2015年）では、治療を始めてからの発熱は効きにくい菌で平均5.2日、効きやすい菌で1.9日でした。薬を飲んでも熱が続くときは、もう一度受診してください。",
+    "tags": [
+      "マイコプラズマ肺炎",
+      "マイコプラズマ",
+      "耐性菌",
+      "感染症発生動向調査",
+      "子どもの肺炎",
+      "日本",
+      "エビデンス"
+    ],
+    "hashtags": [
+      "#マイコプラズマ",
+      "#呼吸器"
+    ]
+  }
+}
