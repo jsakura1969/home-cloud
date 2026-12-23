@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-23",
+  "topicId": "mycoplasma",
+  "edition": "world",
+  "number": 41,
+  "checks": [
+    "topic mycoplasma",
+    "10 claims verified against 7 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.5 LUFS peak -1.1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-23T13:46:44.350Z"
+}

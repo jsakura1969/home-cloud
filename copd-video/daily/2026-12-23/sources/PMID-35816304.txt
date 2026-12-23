@@ -1,0 +1,22 @@
+PMID: 35816304
+Title: Global Trends in the Proportion of Macrolide-Resistant Mycoplasma pneumoniae Infections: A Systematic Review and Meta-analysis.
+Authors: Kim K, Jung S, Kim M, Park S, Yang HJ, Lee E
+Journal: JAMA network open. 2022 Jul 01;5(7):e2220949
+DOI: 10.1001/jamanetworkopen.2022.20949
+
+Abstract:
+IMPORTANCE: The proportion of macrolide-resistant Mycoplasma pneumoniae (MRMP) infections has changed, and it differs according to geographical region.
+
+OBJECTIVE: To analyze the global patterns, including the temporal trends, regional variations, and variant types, in the proportion of MRMP infections in this systematic review and meta-anaysis.
+
+DATA SOURCES: PubMed, Cochrane Library, and Embase databases were searched for observational studies from inception to September 10, 2021.
+
+STUDY SELECTION: Observational studies reporting the proportion of MRMP infections were screened independently by 2 authors. The presence of MRMP infection was defined as any case of M pneumoniae infection positive for any variants associated with macrolide resistance identified using respiratory samples.
+
+DATA EXTRACTION AND SYNTHESIS: Data were extracted independently and in duplicate by 2 reviewers. The Preferred Reporting Items for Systematic Reviews and Meta-analyses (PRISMA) guideline was used. Random-effects meta-analyses were used to estimate the proportion of MRMP infections.
+
+MAIN OUTCOMES AND MEASURES: The global patterns in the proportion of MRMP infections were estimated, and the temporal trends and variant types of MRMP infection with regional differences were investigated.
+
+RESULTS: This study included 153 studies from 150 articles (27 408 samples in 26 countries) in the meta-analysis. The global patterns in the proportion of MRMP infections showed an increasing trend with regional differences. The proportion of MRMP infections was highest in the Western Pacific regions (53.4%; 95% CI, 47.4%-60.3%), followed by the South East Asian region (9.8%; 95% CI, 0.8%-100%), the region of the Americas (8.4%; 95% CI, 6.1%-11.6%), and the European region (5.1%; 95% CI, 3.3%-8.0%). The most commonly identified variant of MRMP infection was A2063G (96.8%; 95% CI, 95.8%-97.7%), followed by A2064G (4.8%; 95% CI, 3.5%-6.7%). The proportion of MRMP infections was the highest in studies including only children (37.0%; 95% CI, 29.8%-46.1%), followed by those including only adults (15.9%; 95% CI, 6.4%-39.7%) and those including both children and adults (16.7%; 95% CI, 10.1%-27.6%).
+
+CONCLUSIONS AND RELEVANCE: This study provides global trends in the proportion of MRMP infections and suggests that strategies to prevent the spread of MRMP infection and to treat MRMP infections are needed to decrease disease burden.

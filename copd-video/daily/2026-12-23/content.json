@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-23",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "mycoplasma",
+  "theme": "海外のマイコプラズマ肺炎の研究",
+  "scenes": [
+    { "type": "hook", "kicker": "マイコプラズマ肺炎", "title": "薬が効き<br>にくい菌", "sub": "海外の研究を<br>まとめた解析から" },
+    {
+      "type": "duo",
+      "label": "マクロライド系が効きにくい菌の割合",
+      "cards": [
+        { "name": "西太平洋地域", "value": "53.4%", "sub": "地域別で最も高い" },
+        { "name": "南北アメリカ", "value": "8.4%", "sub": "地域で大きな差", "tone": "muted" },
+        { "name": "ヨーロッパ", "value": "5.1%", "sub": "地域で大きな差", "tone": "muted" }
+      ],
+      "note": "26か国・153研究の解析",
+      "src": "Kim K, et al. JAMA Netw Open 2022｜PMID 35816304"
+    },
+    {
+      "type": "stat",
+      "label": "効きにくい菌の肺炎と発熱（子ども）",
+      "big": "1.97日",
+      "sub": "発熱の期間が長かった",
+      "note": "効きやすい菌の肺炎との平均差<br>65研究・20,141人の解析",
+      "src": "Yang S, et al. Eur J Clin Microbiol Infect Dis 2025｜PMID 40106136"
+    },
+    {
+      "type": "stat",
+      "label": "マクロライド系と比べた発熱の長さ",
+      "illustration": "pill",
+      "big": "1.64日",
+      "sub": "テトラサイクリン系で発熱が短かった<br>（効きにくい菌の子ども・5研究）",
+      "note": "※ドキシサイクリンは、マイコプラズマに<br>対し日本では承認されていません",
+      "src": "Bolormaa E, et al. Pediatr Infect Dis J 2025｜PMID 39383346"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": ["熱が続いたら", "もう一度受診"],
+      "take": "薬の選び方は年齢でも違います<br>主治医と相談を",
+      "src": "PMID 35816304／PMID 40106136／PMID 39383346"
+    }
+  ],
+  "narration": [
+    "マイコプラズマ肺炎の、薬が効きにくい菌の研究です。",
+    "効きにくい菌の割合は、西太平洋地域で五十三点四パーセント。",
+    "その菌による肺炎の子どもは、発熱が約二日長いと報告されました。",
+    "テトラサイクリン系の薬では、発熱が約イッテンロクニチ短い結果でした。",
+    "薬を飲んでも熱が続くときは、もう一度受診しましょう。"
+  ],
+  "claims": [
+    { "scene": 1, "value": "53.4", "source": "PMID 35816304", "quote": "The proportion of MRMP infections was highest in the Western Pacific regions (53.4%; 95% CI, 47.4%-60.3%)" },
+    { "scene": 1, "value": "8.4", "source": "PMID 35816304", "quote": "the region of the Americas (8.4%; 95% CI, 6.1%-11.6%), and the European region (5.1%; 95% CI, 3.3%-8.0%)" },
+    { "scene": 1, "value": "5.1", "source": "PMID 35816304", "quote": "the region of the Americas (8.4%; 95% CI, 6.1%-11.6%), and the European region (5.1%; 95% CI, 3.3%-8.0%)" },
+    { "scene": 1, "value": "26", "source": "PMID 35816304", "quote": "This study included 153 studies from 150 articles (27 408 samples in 26 countries) in the meta-analysis." },
+    { "scene": 1, "value": "153", "source": "PMID 35816304", "quote": "This study included 153 studies from 150 articles (27 408 samples in 26 countries) in the meta-analysis." },
+    { "scene": 2, "value": "1.97", "source": "PMID 40106136", "quote": "MRMP resistance was significantly associated with prolonged fever duration (MD: 1.97, 95% CI: 1.10, 2.84)" },
+    { "scene": 2, "value": "65", "source": "PMID 40106136", "quote": "A total of 65 studies encompassing 20,141 patients were included in this analysis." },
+    { "scene": 2, "value": "20141", "source": "PMID 40106136", "quote": "A total of 65 studies encompassing 20,141 patients were included in this analysis." },
+    { "scene": 3, "value": "1.64", "source": "PMID 39383346", "quote": "The pooled estimate of 5 studies showed that the mean duration of febrile days and hospital stay was longer in the macrolides group than tetracycline group [weighted mean difference = 1.64 days, 95% confidence interval (CI): 0.68-2.59" },
+    { "scene": 3, "value": "5", "source": "PMID 39383346", "quote": "The pooled estimate of 5 studies showed that the mean duration of febrile days and hospital stay was longer in the macrolides group than tetracycline group" }
+  ],
+  "japan": [
+    { "treatment": "ミノサイクリン（ミノマイシン錠、テトラサイクリン系）", "status": "approved", "scene": 3, "evidence": "PMDA 添付文書（2026年6月改訂 第4版）の適応菌種に「肺炎マイコプラズマ（マイコプラズマ・ニューモニエ）」、適応症に「肺炎」。9.7 小児等に、8歳未満では歯牙の着色等の注意と「他の薬剤が使用できないか、無効の場合にのみ適用を考慮すること」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6152005F1052_3_07 （sources/PMDA-minomycin.txt）" },
+    { "treatment": "ドキシサイクリン（ビブラマイシン錠、テトラサイクリン系）", "status": "not-approved", "scene": 3, "note": "※ドキシサイクリンは、マイコプラズマに<br>対し日本では承認されていません", "evidence": "国内で販売されているが、PMDA 添付文書（2024年3月改訂 第2版）の適応菌種にマイコプラズマの記載がない https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6152004F1074_3_04 （sources/PMDA-vibramycin.txt）" },
+    { "treatment": "アジスロマイシン（ジスロマック錠250mg、マクロライド系）", "status": "approved", "scene": 3, "evidence": "PMDA 添付文書の適応菌種に「マイコプラズマ属」、適応症に「肺炎」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6149004F1028_3_03 （sources/PMDA-zithromac.txt）" },
+    { "treatment": "クラリスロマイシン（クラリシッド錠200mg、マクロライド系）", "status": "approved", "scene": 3, "evidence": "PMDA 添付文書（2026年3月改訂 第5版）の適応菌種に「マイコプラズマ属」、適応症に「肺炎」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530213_6149003F2020_3_05 （sources/PMDA-klaricid.txt）" }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "海外の研究でみるマイコプラズマ肺炎と薬が効きにくい菌【30秒でわかるエビデンス】",
+    "summary": "26か国・153研究の解析では、マクロライド系の抗菌薬が効きにくいマイコプラズマの割合は、西太平洋地域53.4%、ヨーロッパ5.1%と地域で差がありました。効きにくい菌の肺炎の子どもは、発熱の期間が平均1.97日長いと報告されています。テトラサイクリン系ではマクロライド系より発熱が1.64日短い結果でしたが、著者はさらに研究が必要としています。ドキシサイクリンは、マイコプラズマに対し日本では承認されていません。テトラサイクリン系は8歳未満では歯の着色などに注意が必要な薬です。薬は主治医と相談してください。",
+    "tags": ["マイコプラズマ肺炎", "マイコプラズマ", "耐性菌", "抗菌薬", "子どもの肺炎", "呼吸器", "エビデンス"],
+    "hashtags": ["#マイコプラズマ", "#呼吸器"]
+  }
+}
