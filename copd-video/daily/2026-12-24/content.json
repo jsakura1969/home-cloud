@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-24",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "pertussis-adult",
+  "theme": "海外の大人の百日咳の研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "大人の百日咳",
+      "title": "長引く咳<br>百日咳かも",
+      "sub": "大人もかかる病気です<br>海外の研究から"
+    },
+    {
+      "type": "compare",
+      "label": "百日咳で合併症が出た人の割合（%）",
+      "bars": [
+        {
+          "name": "思春期",
+          "value": 16,
+          "tone": "muted"
+        },
+        {
+          "name": "大人",
+          "value": 28,
+          "tone": "accent"
+        }
+      ],
+      "caption": "大人のほうが<b>合併症が多かった</b>",
+      "note": "カナダの患者664人の研究",
+      "src": "De Serres G, et al. J Infect Dis 2000｜PMID 10882595"
+    },
+    {
+      "type": "duo",
+      "label": "百日咳との関連（病気のない人と比べて）",
+      "cards": [
+        {
+          "name": "喘息のある人",
+          "value": "2.29",
+          "sub": "オッズ比"
+        },
+        {
+          "name": "COPDのある人",
+          "value": "2.00",
+          "sub": "オッズ比"
+        }
+      ],
+      "note": "10研究・1,860万人超のまとめ<br>観察研究のため、原因とは言い切れない",
+      "src": "Liu X, et al. Respir Med 2026｜PMID 42309234"
+    },
+    {
+      "type": "stat",
+      "label": "百日咳ワクチンの有効率（比較試験）",
+      "illustration": "injection",
+      "big": "92%",
+      "sub": "15〜65歳の2,781人の試験<br>（95%信頼区間 32〜99%）",
+      "note": "※この試験のワクチンは<br>日本では承認されていません",
+      "src": "Ward JI, et al. N Engl J Med 2005｜PMID 16221778"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "長引く咳は",
+        "早めに受診"
+      ],
+      "take": "喘息やCOPDのある人は<br>ワクチンも主治医に相談を",
+      "src": "PMID 10882595／PMID 42309234／PMID 16221778"
+    }
+  ],
+  "narration": [
+    "長引く咳は、大人の百日咳かもしれません。",
+    "合併症は、思春期の十六パーセントに対し、大人は二十八パーセント。",
+    "喘息やシーオーピーディーのある人は、百日咳との関連が報告されました。",
+    "日本では未承認のワクチンですが、試験での有効率は九十二パーセント。",
+    "咳が長引くときは、早めに受診しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "28",
+      "source": "PMID 10882595",
+      "quote": "Complications were more frequent in adults than in adolescents (28% vs. 16%)."
+    },
+    {
+      "scene": 1,
+      "value": "16",
+      "source": "PMID 10882595",
+      "quote": "Complications were more frequent in adults than in adolescents (28% vs. 16%)."
+    },
+    {
+      "scene": 1,
+      "value": "664",
+      "source": "PMID 10882595",
+      "quote": "was assessed in 664 adolescent and adult cases."
+    },
+    {
+      "scene": 2,
+      "value": "2.29",
+      "source": "PMID 42309234",
+      "quote": "Asthma was associated with increased pertussis risk (pooled OR = 2.29, 95% CI 1.94-2.69; I^2^ = 89%), and COPD showed a similar association (pooled OR = 2.00, 95% CI 1.53-2.62; I^2^ = 94%)."
+    },
+    {
+      "scene": 2,
+      "value": "2.00",
+      "source": "PMID 42309234",
+      "quote": "Asthma was associated with increased pertussis risk (pooled OR = 2.29, 95% CI 1.94-2.69; I^2^ = 89%), and COPD showed a similar association (pooled OR = 2.00, 95% CI 1.53-2.62; I^2^ = 94%)."
+    },
+    {
+      "scene": 2,
+      "value": "10",
+      "source": "PMID 42309234",
+      "quote": "Ten studies (7 cohort, 3 case-control) including >18.6 million participants were analyzed.",
+      "from": "Ten",
+      "derivation": "Ten studies → 10研究"
+    },
+    {
+      "scene": 2,
+      "value": "1860",
+      "source": "PMID 42309234",
+      "quote": "Ten studies (7 cohort, 3 case-control) including >18.6 million participants were analyzed.",
+      "from": "18.6",
+      "derivation": "18.6 million → 1,860万人"
+    },
+    {
+      "scene": 3,
+      "value": "92",
+      "source": "PMID 16221778",
+      "quote": "vaccine protection was 92 percent (95 percent confidence interval, 32 to 99 percent)"
+    },
+    {
+      "scene": 3,
+      "value": "95",
+      "source": "PMID 16221778",
+      "quote": "vaccine protection was 92 percent (95 percent confidence interval, 32 to 99 percent)"
+    },
+    {
+      "scene": 3,
+      "value": "32",
+      "source": "PMID 16221778",
+      "quote": "vaccine protection was 92 percent (95 percent confidence interval, 32 to 99 percent)"
+    },
+    {
+      "scene": 3,
+      "value": "99",
+      "source": "PMID 16221778",
+      "quote": "vaccine protection was 92 percent (95 percent confidence interval, 32 to 99 percent)"
+    },
+    {
+      "scene": 3,
+      "value": "2781",
+      "source": "PMID 16221778",
+      "quote": "assessed in 2781 healthy subjects between the ages of 15 and 65 years"
+    },
+    {
+      "scene": 3,
+      "value": "15",
+      "source": "PMID 16221778",
+      "quote": "assessed in 2781 healthy subjects between the ages of 15 and 65 years"
+    },
+    {
+      "scene": 3,
+      "value": "65",
+      "source": "PMID 16221778",
+      "quote": "assessed in 2781 healthy subjects between the ages of 15 and 65 years"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "試験で使われた3成分の無細胞百日せきワクチン（単味。思春期・成人用）",
+      "status": "not-approved",
+      "scene": 3,
+      "note": "※この試験のワクチンは<br>日本では承認されていません",
+      "evidence": "JIHS の IASR 2026年1月号と厚労省のファクトシートでは、海外の思春期・成人用（Tdap）は国内で製造販売承認されておらず、国内の追加接種には DPT（トリビック）を使うと記載。単味の百日せきワクチンの国内承認も確認できない https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol47/551/551r01.html （sources/JIHS-iasr551-vaccine.txt、sources/MHLW-pertussis-factsheet.txt）"
+    },
+    {
+      "treatment": "沈降精製百日せきジフテリア破傷風混合ワクチン（トリビック）",
+      "status": "approved",
+      "scene": 3,
+      "evidence": "PMDA 添付文書（2026年4月改訂 第7版）：効能は百日せき、ジフテリア及び破傷風の予防。用法の注意に「成人への追加免疫は、通常、1 回 0.5mL を接種」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/630144_636140BA3022_1_18 （sources/PMDA-tribik.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "海外の研究でみる大人の百日咳：長引く咳とワクチン【30秒でわかるエビデンス】",
+    "summary": "カナダの患者664人の研究では、百日咳の合併症は思春期16%に対し大人で28%でした。10研究のまとめでは、喘息（オッズ比2.29）やCOPD（2.00）と百日咳の関連が報告されています（観察研究）。15〜65歳2,781人の比較試験で、百日咳ワクチンの有効率は92%（95%信頼区間32〜99%）でしたが、長引く咳全体の頻度には差がありませんでした。この試験のワクチンは日本では承認されていません。日本には、大人の追加接種に使える別のワクチンがあります。接種は主治医と相談してください。",
+    "tags": [
+      "百日咳",
+      "大人の百日咳",
+      "長引く咳",
+      "ワクチン",
+      "喘息",
+      "COPD"
+    ],
+    "hashtags": [
+      "#百日咳",
+      "#長引く咳"
+    ]
+  }
+}

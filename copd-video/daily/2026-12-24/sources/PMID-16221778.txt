@@ -1,0 +1,14 @@
+PMID: 16221778
+Title: Efficacy of an acellular pertussis vaccine among adolescents and adults.
+Authors: Ward JI, Cherry JD, Chang SJ, Partridge S, Lee H, Treanor J, Greenberg DP, Keitel W, Barenkamp S, Bernstein DI, Edelman R, Edwards K, APERT Study Group
+Journal: The New England journal of medicine. 2005 Oct;353(15):1555-63
+DOI: 10.1056/NEJMoa050824
+
+Abstract:
+BACKGROUND: Pertussis immunization of adults may be necessary to improve the control of a rising burden of disease and infection. This trial of an acellular pertussis vaccine among adolescents and adults evaluated the incidence of pertussis, vaccine safety, immunogenicity, and protective efficacy.
+
+METHODS: Bordetella pertussis infections and illnesses were prospectively assessed in 2781 healthy subjects between the ages of 15 and 65 years who were enrolled in a national multicenter, randomized, double-blind trial of an acellular pertussis vaccine. Subjects received either a dose of a tricomponent acellular pertussis vaccine or a hepatitis A vaccine (control) and were monitored for 2.5 years for illnesses with cough that lasted for more than 5 days. Each illness was evaluated with use of a nasopharyngeal aspirate for culture and polymerase-chain-reaction assay, and serum samples from patients in both acute and convalescent stages of illness were analyzed for changes in antibodies to nine B. pertussis antigens.
+
+RESULTS: Of the 2781 subjects, 1391 received the acellular pertussis vaccine and 1390 received the control vaccine. The groups had similar ages and demographic characteristics, and the median duration of follow-up was 22 months. The acellular pertussis vaccine was safe and immunogenic. There were 2672 prolonged illnesses with cough, but the incidence of this nonspecific outcome did not vary between the groups, even when stratified according to age, season, and duration of cough. On the basis of the primary pertussis case definition, vaccine protection was 92 percent (95 percent confidence interval, 32 to 99 percent). Among unimmunized controls with illness, 0.7 percent to 5.7 percent had B. pertussis infection, and the percentage increased with the duration of cough. On the basis of other case definitions, the incidence of pertussis in the controls ranged from 370 to 450 cases per 100,000 person-years.
+
+CONCLUSIONS: The acellular pertussis vaccine was protective among adolescents and adults, and its routine use might reduce the overall disease burden and transmission to children.
