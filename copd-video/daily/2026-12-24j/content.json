@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-24j",
+  "edition": "japan",
+  "topicId": "pertussis-adult",
+  "theme": "日本の大人の百日咳",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "大人の百日咳",
+      "title": "2025年に<br>報告が急増",
+      "sub": "日本の統計と<br>研究から"
+    },
+    {
+      "type": "duo",
+      "label": "百日咳の報告数（全年齢・人/年）",
+      "cards": [
+        {
+          "name": "2024年",
+          "value": "4,080",
+          "sub": "流行の前の年",
+          "tone": "muted"
+        },
+        {
+          "name": "2025年",
+          "value": "89,387",
+          "sub": "うち20歳以上は<br>18,050人"
+        }
+      ],
+      "note": "最も多いのは10代。大人は症状が軽く<br>気づかれないこともある",
+      "src": "Euro Surveill 2026（国の届出データ）｜PMID 43100181"
+    },
+    {
+      "type": "compare",
+      "label": "百日咳にかかっていた人の割合（%）",
+      "bars": [
+        {
+          "name": "喘息以外の長引く咳",
+          "value": 10,
+          "tone": "muted"
+        },
+        {
+          "name": "喘息の大人",
+          "value": 36,
+          "tone": "accent"
+        }
+      ],
+      "caption": "喘息の大人で<b>割合が高かった</b>",
+      "note": "名古屋の病院の107人と31人（小さな研究）",
+      "src": "Nishiyama H, et al. Respir Investig 2024｜PMID 39018657"
+    },
+    {
+      "type": "stat",
+      "label": "大人が追加接種に使えるワクチン",
+      "illustration": "injection",
+      "big": "0.5mL",
+      "sub": "トリビックを通常1回接種<br>（百日せき・ジフテリア・破傷風）",
+      "note": "※海外のTdapワクチンは<br>日本では承認されていません",
+      "src": "PMDA 添付文書 トリビック／JIHS IASR 2026年1月号"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "長引く咳は",
+        "早めに受診"
+      ],
+      "take": "赤ちゃんが近くにいる人は<br>特に早めの相談を",
+      "src": "PMID 43100181／PMID 39018657／PMDA 添付文書／JIHS IASR"
+    }
+  ],
+  "narration": [
+    "日本の、大人の百日咳のデータです。",
+    "二千二十五年の報告は約八万九千人。約一万八千人が大人でした。",
+    "名古屋の研究では、喘息の大人の三十六パーセントが百日咳でした。",
+    "大人の追加接種には、トリビックというワクチンがあります。",
+    "咳が長引くときは、早めに受診しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 0,
+      "value": "2025",
+      "source": "PMID 43100181",
+      "quote": "reported pertussis cases diagnosed in 2025 (n = 89,387) was the highest since 2018"
+    },
+    {
+      "scene": 1,
+      "value": "2024",
+      "source": "PMID 43100181",
+      "quote": "2024 (n = 4,080)\t\t2025 (n = 89,387)"
+    },
+    {
+      "scene": 1,
+      "value": "4080",
+      "source": "PMID 43100181",
+      "quote": "2024 (n = 4,080)\t\t2025 (n = 89,387)"
+    },
+    {
+      "scene": 1,
+      "value": "2025",
+      "source": "PMID 43100181",
+      "quote": "2024 (n = 4,080)\t\t2025 (n = 89,387)"
+    },
+    {
+      "scene": 1,
+      "value": "89387",
+      "source": "PMID 43100181",
+      "quote": "2024 (n = 4,080)\t\t2025 (n = 89,387)"
+    },
+    {
+      "scene": 1,
+      "value": "20",
+      "source": "PMID 43100181",
+      "quote": "20–64 years\t2,577\t21.3\t3,557\t21.1\t815\t29.1\t273\t38.7\t171\t34.8\t273\t27.2\t846\t20.7\t15,136\t16.9"
+    },
+    {
+      "scene": 1,
+      "value": "18050",
+      "source": "PMID 43100181",
+      "quote": "20–64 years\t2,577\t21.3\t3,557\t21.1\t815\t29.1\t273\t38.7\t171\t34.8\t273\t27.2\t846\t20.7\t15,136\t16.9",
+      "from": "15,136",
+      "derivation": "20〜64歳 15,136人＋65歳以上 2,914人＝18,050人"
+    },
+    {
+      "scene": 1,
+      "value": "18050",
+      "source": "PMID 43100181",
+      "quote": "≥ 65 years\t413\t3.4\t587\t3.5\t113\t4.0\t29\t4.1\t42\t8.5\t40\t4.0\t114\t2.8\t2,914\t3.3",
+      "from": "2,914",
+      "derivation": "20〜64歳 15,136人＋65歳以上 2,914人＝18,050人"
+    },
+    {
+      "scene": 1,
+      "value": "10",
+      "source": "PMID 43100181",
+      "quote": "The increase was greatest among 10–19-year-olds"
+    },
+    {
+      "scene": 2,
+      "value": "36",
+      "source": "PMID 39018657",
+      "quote": "The prevalence of pertussis infection was significantly higher in patients with asthma than in those with non-asthmatic subacute/chronic cough (36% vs 10%; P = 0.004)."
+    },
+    {
+      "scene": 2,
+      "value": "10",
+      "source": "PMID 39018657",
+      "quote": "The prevalence of pertussis infection was significantly higher in patients with asthma than in those with non-asthmatic subacute/chronic cough (36% vs 10%; P = 0.004)."
+    },
+    {
+      "scene": 2,
+      "value": "107",
+      "source": "PMID 39018657",
+      "quote": "adult patients with asthma (n = 107) and with non-asthmatic subacute/chronic cough (n = 31) were enrolled."
+    },
+    {
+      "scene": 2,
+      "value": "31",
+      "source": "PMID 39018657",
+      "quote": "adult patients with asthma (n = 107) and with non-asthmatic subacute/chronic cough (n = 31) were enrolled."
+    },
+    {
+      "scene": 3,
+      "value": "0.5",
+      "source": "PMDA-tribik",
+      "quote": "た、成人への追加免疫は、通常、1 回 0.5mL を接種す"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "source": "PMDA-tribik",
+      "quote": "た、成人への追加免疫は、通常、1 回 0.5mL を接種す"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 43100181",
+      "reason": "日本の感染症発生動向調査（全数届出、2018〜2025年）の解析"
+    },
+    {
+      "source": "PMID 39018657",
+      "reason": "名古屋市立大学を受診した日本の成人患者の前向き横断研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "沈降精製百日せきジフテリア破傷風混合ワクチン（トリビック）",
+      "status": "approved",
+      "scene": 3,
+      "evidence": "PMDA 添付文書（2026年4月改訂 第7版）：効能は百日せき、ジフテリア及び破傷風の予防。用法の注意に「成人への追加免疫は、通常、1 回 0.5mL を接種」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/630144_636140BA3022_1_18 （sources/PMDA-tribik.txt）"
+    },
+    {
+      "treatment": "海外の思春期・成人用 Tdap ワクチン",
+      "status": "not-approved",
+      "scene": 3,
+      "note": "※海外のTdapワクチンは<br>日本では承認されていません",
+      "evidence": "JIHS IASR 2026年1月号「日本では製造販売承認されておらず, DPTを用いる」 https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol47/551/551r01.html （sources/JIHS-iasr551-vaccine.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本の大人の百日咳：2025年の急増と追加接種【30秒でわかるエビデンス】",
+    "summary": "国の届出データの解析では、百日咳の報告は2024年4,080人、2025年89,387人で、2025年のうち20歳以上は18,050人（15,136人＋2,914人）でした。最も多いのは10代です。検査や届出が増えた影響もありますが、実際の患者も増えたと分析されています。名古屋の大人の研究（107人と31人）では、百日咳の割合は喘息の人で36%、喘息以外の長引く咳の人で10%でした。大人の追加接種にはトリビックがあります（通常0.5mLを1回）。海外のTdapワクチンは日本では承認されていません。接種は医師と相談してください。",
+    "tags": [
+      "百日咳",
+      "大人の百日咳",
+      "長引く咳",
+      "トリビック",
+      "ワクチン",
+      "喘息",
+      "日本"
+    ],
+    "hashtags": [
+      "#百日咳",
+      "#長引く咳"
+    ]
+  }
+}

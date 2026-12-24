@@ -1,0 +1,15 @@
+PMID: 39018657
+Title: Prevalence and clinical relevance of comorbid pertussis infection in adult patients with asthma: A prospective, cross-sectional study.
+Authors: Nishiyama H, Tajiri T, Kurokawa R, Suzuki T, Ito K, Mori Y, Fukumitsu K, Fukuda S, Kanemitsu Y, Uemura T, Ohkubo H, Maeno K, Ito Y, Oguri T, Takemura M, Niimi A
+Journal: Respiratory investigation. 2024 Sep;62(5):811-816
+DOI: 10.1016/j.resinv.2024.07.006
+Affiliation: Department of Respiratory Medicine, Allergy and Clinical Immunology, Nagoya City University Graduate School of Medical Sciences, 1 Kawasumi, Mizuho-cho, Mizuho-ku, Nagoya, Aichi, 467-8601, Japan.
+
+Abstract:
+BACKGROUND: Viral or atypical bacterial respiratory infections are involved in the new development and the pathogenesis of asthma. Though an association between pertussis and asthma has been expected, few studies have reported it consistently. We assessed the prevalence and clinical relevance of pertussis infection in adult patients with asthma.
+
+METHODS: In this prospective, cross-sectional study, newly referred, adult patients with asthma (n = 107) and with non-asthmatic subacute/chronic cough (n = 31) were enrolled. The prevalence of pertussis in patients with asthma and in those with non-asthmatic subacute/chronic cough was assessed. Next, the prevalence of newly diagnosed asthma was compared between asthmatic patients with and without pertussis. Finally, demographic characteristics of patients, blood test results, pulmonary function test results, and questionnaire scores were compared between the two patient groups.
+
+RESULTS: The prevalence of pertussis infection was significantly higher in patients with asthma than in those with non-asthmatic subacute/chronic cough (36% vs 10%; P = 0.004). The prevalence of newly diagnosed asthma was significantly higher in asthmatic patients with pertussis than in those without (74.4% vs 50.0%; P = 0.014). The physical, psychological, and total scores of the Leicester Cough Questionnaire were significantly lower in asthmatic patients with pertussis than in those without (all P < 0.05). The acid-reflux, dyspeptic, and total scores of the Frequency Scale for Symptoms of Gastroesophageal Reflux Disease (GERD) (FSSG) were significantly higher in asthmatic patients with pertussis than in those without (all P ≤ 0.05). The FSSG acid-reflux score was negatively correlated with the cough-specific quality of life (QOL) score only in asthmatic patients with pertussis (rho = -0.68, P = 0.01).
+
+CONCLUSIONS: The prevalence of pertussis infection was significantly higher in adult patients with asthma than in those with non-asthmatic subacute/chronic cough. In patients with asthma, comorbid pertussis infection may play a role in newly diagnosed asthma and may contribute to impaired cough-specific QOL partly due to worsening acid-reflux symptoms of GERD.

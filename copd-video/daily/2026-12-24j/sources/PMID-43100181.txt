@@ -1,0 +1,16 @@
+PMID: 43100181
+Title: A true and large increase in pertussis incidence in 2025 based on an assessment of the national surveillance data, Japan, 2018 to 2025.
+Authors: Shinozaki K, Arima Y, Otsuka N, Tsukada K, Takahashi T, Suzuki M, Kamigaki T
+Journal: Euro surveillance : bulletin Europeen sur les maladies transmissibles = European communicable disease bulletin. 2026 Nov;31(47):
+DOI: 10.2807/1560-7917.ES.2026.31.47.2600193
+
+Abstract:
+BACKGROUNDFollowing the global resurgence of pertussis after the COVID-19 pandemic, Japan saw a remarkable surge in reported pertussis cases in 2025.AIMTo describe the epidemiological trends of pertussis in Japan in 2018-2025 and assess whether the increase in reported pertussis cases in 2025 reflected a true rise in incidence.METHODSWe conducted a retrospective study using data on reported pertussis cases diagnosed from 1 January 2018 to 31 December 2025, which were obtained from the National Epidemiological Surveillance of Infectious Diseases system. We assessed surveillance timeliness and performed analyses restricted to severe cases and continuously reporting medical facilities.RESULTSThe cumulative number of reported pertussis cases diagnosed in 2025 (n = 89,387) was the highest since 2018, greatly exceeding the annual counts during 2018-2024 (mean: 5,435; range: 492-16,847). The unprecedented increase was nationwide, with 7,848 medical facilities reporting an average of 11.39 cases per facility, well above that of previous years (mean: 3.22; range: 2.12-4.69). The increase was greatest among 10-19-year-olds, but the number in infants (< 1 year) also increased substantially. While surveillance timeliness had improved in 2025-suggesting enhanced ascertainment-marked increases were also confirmed when restricted to severe cases (across all age groups), fatal cases and continuously reporting facilities.CONCLUSIONAlthough a crude comparison of notification rates likely overestimated the magnitude of increase, our pluralistic assessment collectively indicated a true and large increase in pertussis incidence in Japan in 2025. We highlight the need for continuous, timely and vigilant monitoring, using multiple indicators.
+
+Full text excerpts (PubMed Central PMC13821036, Table 1: Characteristics of reported pertussis cases diagnosed in weeks 1-52/53, Japan, 2018-2025; columns are n and % for each year 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025):
+Characteristics	2018 (n = 12,118)		2019 (n = 16,847)		2020 (n = 2,800)		2021 (n = 705)		2022 (n = 492)		2023 (n = 1,002)		2024 (n = 4,080)		2025 (n = 89,387)
+20–64 years	2,577	21.3	3,557	21.1	815	29.1	273	38.7	171	34.8	273	27.2	846	20.7	15,136	16.9
+≥ 65 years	413	3.4	587	3.5	113	4.0	29	4.1	42	8.5	40	4.0	114	2.8	2,914	3.3
+
+Introduction (excerpt):
+In adolescents and adults, symptoms are often mild, and pertussis may go unrecognised. In Japan, pertussis has been a notifiable disease since 2018.
