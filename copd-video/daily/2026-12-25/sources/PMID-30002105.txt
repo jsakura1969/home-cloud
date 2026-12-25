@@ -1,0 +1,9 @@
+PMID: 30002105
+Title: Recurrence rates in primary spontaneous pneumothorax: a systematic review and meta-analysis.
+Authors: Walker SP, Bibby AC, Halford P, Stadon L, White P, Maskell NA
+Affiliation (first author): Academic Respiratory Unit, School of Clinical Sciences, University of Bristol, Bristol, UK.
+Journal: The European respiratory journal. 2018 Sep;52(3):
+DOI: 10.1183/13993003.00864-2018
+
+Abstract:
+Primary spontaneous pneumothorax (PSP) recurrence rates vary widely in the published literature, with limited data describing the factors that influence recurrence. The aims of this systematic review were to determine an estimation of PSP recurrence rates and describe risk factors for recurrence.A systematic review was conducted of all studies reporting PSP recurrence. Electronic searches were performed to identify English language publications of randomised trials and observational studies. The population was adults with PSP, who underwent conservative management, pleural aspiration or chest drainage. The outcome of interest was recurrence. Articles were screened and data extracted from eligible studies by two reviewers.Of 3607 identified studies, 29 were eligible for inclusion, comprising 13 548 patients. Pooled 1-year and overall recurrence rates were 29.0% (95% CI 20.9-37.0%) and 32.1% (95% CI 27.0-37.2%), respectively. Female sex was associated with increased recurrence (OR 3.03, 95% CI 1.24-7.41), while smoking cessation was associated with a four-fold decrease in risk (OR 0.26, 95% CI 0.10-0.63). I^2^ for random effects meta-analysis was 94% (p<0.0001), reflecting high heterogeneity between studies.This systematic review demonstrates a 32% PSP recurrence rate, with greatest risk in the first year. Female sex was associated with higher risk, suggesting possible sex-specific pathophysiology.

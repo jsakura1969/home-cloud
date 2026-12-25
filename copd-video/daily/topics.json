@@ -635,8 +635,17 @@
     {
       "id": "pneumothorax",
       "title": "気胸",
-      "status": "todo",
-      "hint": "自然気胸の外来治療と手術の RCT（Hallifax 2020 Lancet など）。日本版：日本の DPC 研究 【日本：手技は国内で実施可】"
+      "status": "done",
+      "hint": "自然気胸の外来治療と手術の RCT（Hallifax 2020 Lancet など）。日本版：日本の DPC 研究 【日本：手技は国内で実施可】",
+      "date": "2026-12-25",
+      "number": 43,
+      "video": "daily/2026-12-25/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-12-25j",
+        "number": 43,
+        "video": "daily/2026-12-25j/short.mp4"
+      }
     },
     {
       "id": "chronic-cough-drug",

@@ -1,0 +1,5 @@
+PMID 32622394 の全文（PMC7607300、PubMed MCP で取得）から、器具に関する箇所の抜粋（本文のまま）
+
+Patients were randomly assigned (1:1) to either insertion of an ambulatory device (Rocket Pleural Vent, Rocket Medical, Watford, UK) or standard care (aspiration, standard chest tube insertion, or both) as per BTS guidelines.[4]
+
+The ambulatory device used in this trial was the Pleural Vent (Rocket Medical). Ambulatory treatment might be just as effective with any ambulatory treatment strategy (eg, a chest drain attached to a one-way valve), but other devices were not tested in this study.

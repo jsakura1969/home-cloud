@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-25",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "pneumothorax",
+  "theme": "海外の気胸の研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "気胸（ききょう）",
+      "title": "急な胸の痛み<br>気胸かも",
+      "sub": "肺から空気がもれる病気です<br>海外の研究から"
+    },
+    {
+      "type": "compare",
+      "label": "8週間以内に肺がふくらんだ人（%）",
+      "bars": [
+        {
+          "name": "すぐ処置",
+          "value": 98.5,
+          "tone": "muted"
+        },
+        {
+          "name": "まず経過観察",
+          "value": 94.4,
+          "tone": "accent"
+        }
+      ],
+      "caption": "主解析では<b>劣らなかった</b>",
+      "note": "初めての気胸316人の試験。データ不足を<br>失敗とみなす解析では、劣る可能性も残った",
+      "src": "Brown SGA, et al. N Engl J Med 2020｜PMID 31995686"
+    },
+    {
+      "type": "duo",
+      "label": "入院日数（30日間の中央値）",
+      "cards": [
+        {
+          "name": "通常の治療",
+          "value": "4日",
+          "sub": "空気を抜く処置や管",
+          "tone": "muted"
+        },
+        {
+          "name": "外来用の器具",
+          "value": "0日",
+          "sub": "有害事象は55%<br>（通常は39%）"
+        }
+      ],
+      "note": "※この試験の器具は<br>日本では承認されていません",
+      "src": "Hallifax RJ, et al. Lancet 2020｜PMID 32622394"
+    },
+    {
+      "type": "duo",
+      "label": "気胸の再発（手術以外で治療した大人）",
+      "cards": [
+        {
+          "name": "1年以内の再発",
+          "value": "29.0%",
+          "sub": "29研究のまとめ",
+          "tone": "muted"
+        },
+        {
+          "name": "禁煙した人の再発",
+          "value": "0.26",
+          "sub": "オッズ比<br>1未満は「少ない」"
+        }
+      ],
+      "note": "13,548人のデータ。研究ごとの差が大きく<br>禁煙の効果とは言い切れない",
+      "src": "Walker SP, et al. Eur Respir J 2018｜PMID 30002105"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "急な胸痛は",
+        "早めに受診"
+      ],
+      "take": "治療の選び方と禁煙は<br>主治医に相談を",
+      "src": "PMID 31995686／PMID 32622394／PMID 30002105"
+    }
+  ],
+  "narration": [
+    "急な胸の痛みや息切れは、気胸かもしれません。",
+    "初めての気胸では、経過観察も処置に劣らないと報告されました。",
+    "日本では未承認の器具ですが、入院は四日から零日に。有害事象は増えました。",
+    "一年以内の再発は二十九パーセント。禁煙した人では少なめでした。",
+    "急に胸が痛んだら、早めに受診しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "8",
+      "source": "PMID 31995686",
+      "quote": "reexpansion within 8 weeks occurred in 129 of 131 patients (98.5%) with interventional management and in 118 of 125 (94.4%) with conservative management"
+    },
+    {
+      "scene": 1,
+      "value": "98.5",
+      "source": "PMID 31995686",
+      "quote": "reexpansion within 8 weeks occurred in 129 of 131 patients (98.5%) with interventional management and in 118 of 125 (94.4%) with conservative management"
+    },
+    {
+      "scene": 1,
+      "value": "94.4",
+      "source": "PMID 31995686",
+      "quote": "reexpansion within 8 weeks occurred in 129 of 131 patients (98.5%) with interventional management and in 118 of 125 (94.4%) with conservative management"
+    },
+    {
+      "scene": 1,
+      "value": "316",
+      "source": "PMID 31995686",
+      "quote": "A total of 316 patients underwent randomization"
+    },
+    {
+      "scene": 2,
+      "value": "30",
+      "source": "PMID 32622394",
+      "quote": "At day 30, the median hospitalisation was significantly shorter in the 114 patients with available data who received ambulatory treatment (0 days [IQR 0-3]) than in the 113 with available data who received standard care (4 days [IQR 0-8]"
+    },
+    {
+      "scene": 2,
+      "value": "4",
+      "source": "PMID 32622394",
+      "quote": "At day 30, the median hospitalisation was significantly shorter in the 114 patients with available data who received ambulatory treatment (0 days [IQR 0-3]) than in the 113 with available data who received standard care (4 days [IQR 0-8]"
+    },
+    {
+      "scene": 2,
+      "value": "0",
+      "source": "PMID 32622394",
+      "quote": "At day 30, the median hospitalisation was significantly shorter in the 114 patients with available data who received ambulatory treatment (0 days [IQR 0-3]) than in the 113 with available data who received standard care (4 days [IQR 0-8]"
+    },
+    {
+      "scene": 2,
+      "value": "55",
+      "source": "PMID 32622394",
+      "quote": "including 64 (55%) of 117 patients in the ambulatory care arm and 46 (39%) of 119 in the standard care arm"
+    },
+    {
+      "scene": 2,
+      "value": "39",
+      "source": "PMID 32622394",
+      "quote": "including 64 (55%) of 117 patients in the ambulatory care arm and 46 (39%) of 119 in the standard care arm"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "source": "PMID 30002105",
+      "quote": "Pooled 1-year and overall recurrence rates were 29.0% (95% CI 20.9-37.0%) and 32.1% (95% CI 27.0-37.2%), respectively."
+    },
+    {
+      "scene": 3,
+      "value": "29.0",
+      "source": "PMID 30002105",
+      "quote": "Pooled 1-year and overall recurrence rates were 29.0% (95% CI 20.9-37.0%) and 32.1% (95% CI 27.0-37.2%), respectively."
+    },
+    {
+      "scene": 3,
+      "value": "29",
+      "source": "PMID 30002105",
+      "quote": "29 were eligible for inclusion, comprising 13 548 patients"
+    },
+    {
+      "scene": 3,
+      "value": "13548",
+      "source": "PMID 30002105",
+      "quote": "29 were eligible for inclusion, comprising 13 548 patients",
+      "from": "13 548",
+      "derivation": "13 548 patients → 13,548人"
+    },
+    {
+      "scene": 3,
+      "value": "0.26",
+      "source": "PMID 30002105",
+      "quote": "smoking cessation was associated with a four-fold decrease in risk (OR 0.26, 95% CI 0.10-0.63)"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "外来用の気胸の器具（Rocket Pleural Vent）",
+      "status": "not-approved",
+      "scene": 2,
+      "note": "※この試験の器具は<br>日本では承認されていません",
+      "evidence": "PMDA の医療機器情報検索（2026-12-25）で「Pleural」「プルーラル」は該当なし、「Rocket」「ロケット」は別の製品だけで、国内の承認を確認できない https://www.pmda.go.jp/PmdaSearch/kikiSearch/ （sources/PMDA-device-search.txt）"
+    },
+    {
+      "treatment": "別の製品：ソラシックベント（逆流防止弁一体型カテーテル）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書 承認番号 20700BZY00139000。気胸等の患者の胸腔内に留置して排気・排液を行う https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/370118_20700BZY00139000_A_01_15 （sources/PMDA-thoracicvent.txt）"
+    },
+    {
+      "treatment": "経過観察・空気を抜く処置・胸の管（手技）",
+      "status": "not-applicable",
+      "evidence": "特定の薬・機器ではない"
+    },
+    {
+      "treatment": "禁煙",
+      "status": "not-applicable",
+      "evidence": "薬・機器ではない"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "海外の研究でみる気胸：経過観察・外来治療・再発【30秒でわかるエビデンス】",
+    "summary": "初めての自然気胸316人の試験では、8週間以内に肺がふくらんだ割合は処置98.5%、経過観察94.4%で、主解析では劣りませんでした（データ不足を失敗とみなす解析では基準を満たさず）。英国の試験では、外来用の器具で入院日数の中央値が4日から0日に減りましたが、有害事象は増えました（55%対39%）。この試験の器具は日本では承認されていません（別の気胸用の器具は承認あり）。29研究のまとめでは1年以内の再発は29.0%、禁煙した人の再発は少なめでした（観察研究を含む）。急な胸痛や息切れは早めに受診してください。",
+    "tags": [
+      "気胸",
+      "自然気胸",
+      "胸痛",
+      "息切れ",
+      "禁煙",
+      "再発"
+    ],
+    "hashtags": [
+      "#気胸",
+      "#胸痛"
+    ]
+  }
+}
