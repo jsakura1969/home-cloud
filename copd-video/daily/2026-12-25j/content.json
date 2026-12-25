@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-25j",
+  "edition": "japan",
+  "topicId": "pneumothorax",
+  "theme": "日本の気胸の研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "気胸（ききょう）",
+      "title": "若い人にも<br>高齢者にも",
+      "sub": "肺から空気がもれる病気です<br>日本の研究から"
+    },
+    {
+      "type": "duo",
+      "label": "健診で見つかった、症状のない気胸",
+      "cards": [
+        {
+          "name": "男子学生",
+          "value": "0.050%",
+          "sub": "女子より多かった"
+        },
+        {
+          "name": "女子学生",
+          "value": "0.018%",
+          "sub": "人数は少なめ",
+          "tone": "muted"
+        }
+      ],
+      "note": "東京大学の健診（胸部X線 101,709件）<br>男子では、背が高くやせ型の人に多かった",
+      "src": "Mitani A, et al. BMC Pulm Med 2017｜PMID 29216862"
+    },
+    {
+      "type": "stat",
+      "label": "50歳以上の気胸で、肺の病気があった人",
+      "count": 91,
+      "unit": "%",
+      "sub": "肺気腫 42%<br>間質性肺炎 27%",
+      "note": "神奈川の大学病院に入院した136人の研究",
+      "src": "Takahashi F, et al. Geriatr Gerontol Int 2020｜PMID 32770645"
+    },
+    {
+      "type": "compare",
+      "label": "再発した人の、治療後1年の再発率（%）",
+      "bars": [
+        {
+          "name": "手術以外",
+          "value": 57.9,
+          "tone": "muted"
+        },
+        {
+          "name": "手術",
+          "value": 13.5,
+          "tone": "accent"
+        }
+      ],
+      "caption": "手術を受けた人で<b>再発が少なかった</b>",
+      "note": "東京の1病院の観察研究（28人と24人）<br>くじ引きの比較試験ではない",
+      "src": "Tsuboshima K, et al. Gen Thorac Cardiovasc Surg 2021｜PMID 33180257"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "急な胸痛は",
+        "早めに受診"
+      ],
+      "take": "再発した人は、手術も含めて<br>主治医に相談を",
+      "src": "PMID 29216862／PMID 32770645／PMID 33180257"
+    }
+  ],
+  "narration": [
+    "日本の、気胸の研究です。",
+    "大学の健診では、症状のない気胸が、男子学生に多く見つかりました。",
+    "五十歳以上では、九十一パーセントに肺の病気がありました。",
+    "再発した人の一年以内の再発は、手術で少なかったと報告されています。",
+    "急な胸の痛みや息切れは、早めに受診しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "0.050",
+      "source": "PMID 29216862",
+      "quote": "The incidence of asymptomatic PSP was significantly higher in men than in women (0.050% vs 0.018%)."
+    },
+    {
+      "scene": 1,
+      "value": "0.018",
+      "source": "PMID 29216862",
+      "quote": "The incidence of asymptomatic PSP was significantly higher in men than in women (0.050% vs 0.018%)."
+    },
+    {
+      "scene": 1,
+      "value": "101709",
+      "source": "PMID 29216862",
+      "quote": "101,709 chest X-rays were performed during medical check-ups for students at the University of Tokyo"
+    },
+    {
+      "scene": 2,
+      "value": "50",
+      "source": "PMID 32770645",
+      "quote": "Among 136 consecutive patients aged ≥50 years with spontaneous pneumothorax"
+    },
+    {
+      "scene": 2,
+      "value": "136",
+      "source": "PMID 32770645",
+      "quote": "Among 136 consecutive patients aged ≥50 years with spontaneous pneumothorax"
+    },
+    {
+      "scene": 2,
+      "value": "91",
+      "source": "PMID 32770645",
+      "quote": "124 (91%) had underlying lung diseases, including pulmonary emphysema (42%) and interstitial pneumonia (27%)"
+    },
+    {
+      "scene": 2,
+      "value": "42",
+      "source": "PMID 32770645",
+      "quote": "124 (91%) had underlying lung diseases, including pulmonary emphysema (42%) and interstitial pneumonia (27%)"
+    },
+    {
+      "scene": 2,
+      "value": "27",
+      "source": "PMID 32770645",
+      "quote": "124 (91%) had underlying lung diseases, including pulmonary emphysema (42%) and interstitial pneumonia (27%)"
+    },
+    {
+      "scene": 3,
+      "value": "57.9",
+      "source": "PMID 33180257",
+      "quote": "The post-treatment one-year recurrence rate was 13.5 and 57.9% in patients who underwent surgery and secondary conservative treatment, respectively"
+    },
+    {
+      "scene": 3,
+      "value": "13.5",
+      "source": "PMID 33180257",
+      "quote": "The post-treatment one-year recurrence rate was 13.5 and 57.9% in patients who underwent surgery and secondary conservative treatment, respectively"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "source": "PMID 33180257",
+      "quote": "The post-treatment one-year recurrence rate was 13.5 and 57.9% in patients who underwent surgery and secondary conservative treatment, respectively",
+      "from": "one",
+      "derivation": "one-year → 1年"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "source": "PMID 33180257",
+      "quote": "treated at a single site between September 2015 and March 2019",
+      "from": "single",
+      "derivation": "single site → 1病院"
+    },
+    {
+      "scene": 3,
+      "value": "28",
+      "source": "PMID 33180257",
+      "quote": "compared based on those who underwent surgery (n = 24) and those who underwent secondary conservative therapy (n = 28)"
+    },
+    {
+      "scene": 3,
+      "value": "24",
+      "source": "PMID 33180257",
+      "quote": "compared based on those who underwent surgery (n = 24) and those who underwent secondary conservative therapy (n = 28)"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 29216862",
+      "reason": "東京大学の学生健診（2011〜2016年）の胸部X線の解析"
+    },
+    {
+      "source": "PMID 32770645",
+      "reason": "東海大学の病院に入院した50歳以上の患者の後ろ向き研究"
+    },
+    {
+      "source": "PMID 33180257",
+      "reason": "日産厚生会玉川病院（東京）の自然気胸患者の後ろ向き研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "気胸の手術（胸腔鏡下肺切除術など）",
+      "status": "not-applicable",
+      "evidence": "手技。厚生労働省の診療報酬の留意事項に「K513 胸腔鏡下肺切除術 対象疾患は、気胸及び良性肺腫瘍である」とあり、令和8年度の表にも同じ手術が載っている https://www.mhlw.go.jp/web/t_doc?dataId=00tb5908&dataType=1&pageNo=10 （sources/MHLW-k513.txt、sources/MHLW-r8-codes.txt）"
+    },
+    {
+      "treatment": "手術以外の治療（経過観察・胸の管など）",
+      "status": "not-applicable",
+      "evidence": "特定の薬・機器ではない"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本の気胸の研究：若い人と高齢者、再発と手術【30秒でわかるエビデンス】",
+    "summary": "東京大学の学生健診（胸部X線 101,709件）では、症状のない気胸が男子の0.050%、女子の0.018%に見つかりました。50歳以上で入院した136人の研究では、91%に肺気腫などの肺の病気がありました。東京の1病院の観察研究では、再発した人の治療後1年の再発率は手術13.5%（24人）、手術以外57.9%（28人）でした。小さな研究で、くじ引きの比較試験ではありません。急な胸の痛みや息切れは早めに受診し、治療は主治医と相談してください。",
+    "tags": [
+      "気胸",
+      "自然気胸",
+      "胸痛",
+      "息切れ",
+      "肺気腫",
+      "胸腔鏡手術",
+      "日本"
+    ],
+    "hashtags": [
+      "#気胸",
+      "#胸痛"
+    ]
+  }
+}
