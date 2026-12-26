@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-26j",
+  "topicId": "chronic-cough-drug",
+  "edition": "japan",
+  "number": 44,
+  "checks": [
+    "topic chronic-cough-drug（日本版）",
+    "日本のデータ 17 件",
+    "17 claims verified against 4 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.3 LUFS peak -1.2",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-26T13:47:57.017Z"
+}

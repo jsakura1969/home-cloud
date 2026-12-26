@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-26j",
+  "edition": "japan",
+  "topicId": "chronic-cough-drug",
+  "theme": "日本の長引くせきと薬",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "慢性のせき（慢性咳嗽）",
+      "title": "そのせき<br>長くない？",
+      "sub": "8週間を超えて続くせき<br>日本の調査と薬のデータ"
+    },
+    {
+      "type": "stat",
+      "label": "この1年に慢性のせきがあった大人",
+      "count": 4.29,
+      "unit": "%",
+      "sub": "慢性のせきの人で<br>医師に話した人は44.2%",
+      "note": "2019年のインターネット調査",
+      "src": "Tobe K, et al. BMJ Open Respir Res 2021｜PMID 34266852"
+    },
+    {
+      "type": "compare",
+      "label": "慢性のせきの主な原因（人）",
+      "bars": [
+        {
+          "name": "咳ぜんそく",
+          "value": 92,
+          "tone": "accent"
+        },
+        {
+          "name": "副鼻腔気管支症候群",
+          "value": 36,
+          "tone": "accent2"
+        },
+        {
+          "name": "アトピー咳嗽",
+          "value": 31,
+          "tone": "accent2"
+        },
+        {
+          "name": "胃食道逆流",
+          "value": 10,
+          "tone": "muted"
+        }
+      ],
+      "caption": "最も多いのは<b>咳ぜんそく</b>",
+      "note": "専門の医療機関を受診した334人の全国調査<br>原因が2つ以上の人は113人",
+      "src": "Ishiura Y, et al. Respir Investig 2024｜PMID 38522360"
+    },
+    {
+      "type": "duo",
+      "label": "治療しても続くせきの薬（リフヌア錠）",
+      "cards": [
+        {
+          "name": "せきの回数",
+          "value": "18.5%減",
+          "sub": "偽薬と比べて（国際試験・12週）"
+        },
+        {
+          "name": "味覚の副作用",
+          "value": "63.1%",
+          "sub": "多くは軽度〜中等度"
+        },
+        {
+          "name": "途中で中止",
+          "value": "20%",
+          "sub": "有害事象で（日本人・1年）",
+          "tone": "muted"
+        }
+      ],
+      "note": "原因を治す薬ではなく、症状を抑える薬",
+      "src": "PMDA 添付文書 リフヌア錠／Niimi A, et al. Allergol Int 2022｜PMID 35752582"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "長引くせきは",
+        "原因を調べる"
+      ],
+      "take": "薬の効果と味の変化は<br>主治医に相談を",
+      "src": "PMID 34266852／PMID 38522360／PMDA 添付文書"
+    }
+  ],
+  "narration": [
+    "八週間を超えるせきは、慢性のせきです。",
+    "日本の調査では、この一年に四パーセントあまりが経験しました。",
+    "専門の医療機関では、原因は咳ぜんそくが最多でした。",
+    "治療しても続くせきには薬もありますが、味覚の副作用が六割に出ました。",
+    "長引くせきは、まず受診して原因を調べましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 0,
+      "value": "8",
+      "source": "PMID 34266852",
+      "quote": "Cough lasting 3-8 weeks and more than 8 weeks are defined as subacute/prolonged cough and chronic cough, respectively"
+    },
+    {
+      "scene": 1,
+      "value": "1",
+      "source": "PMID 34266852",
+      "quote": "The point prevalence of chronic cough was 2.89% and 12-month period prevalence was 4.29%",
+      "from": "12-month",
+      "derivation": "12-month → 1年"
+    },
+    {
+      "scene": 1,
+      "value": "4.29",
+      "source": "PMID 34266852",
+      "quote": "The point prevalence of chronic cough was 2.89% and 12-month period prevalence was 4.29%"
+    },
+    {
+      "scene": 1,
+      "value": "44.2",
+      "source": "PMID 34266852",
+      "quote": "Only 44.2% of chronic cough patients had spoken with a physician about their cough"
+    },
+    {
+      "scene": 1,
+      "value": "2019",
+      "source": "PMID 34266852",
+      "quote": "Data from a cross-sectional online 2019 Japan National Health and Wellness Survey"
+    },
+    {
+      "scene": 2,
+      "value": "92",
+      "source": "PMID 38522360",
+      "quote": "The main causative diseases were cough variant asthma in 92 patients, sinobronchial syndrome (SBS) in 36 patients, atopic cough in 31 patients, and gastroesophageal reflux (GER)-associated cough in 10 patients"
+    },
+    {
+      "scene": 2,
+      "value": "36",
+      "source": "PMID 38522360",
+      "quote": "The main causative diseases were cough variant asthma in 92 patients, sinobronchial syndrome (SBS) in 36 patients, atopic cough in 31 patients, and gastroesophageal reflux (GER)-associated cough in 10 patients"
+    },
+    {
+      "scene": 2,
+      "value": "31",
+      "source": "PMID 38522360",
+      "quote": "The main causative diseases were cough variant asthma in 92 patients, sinobronchial syndrome (SBS) in 36 patients, atopic cough in 31 patients, and gastroesophageal reflux (GER)-associated cough in 10 patients"
+    },
+    {
+      "scene": 2,
+      "value": "10",
+      "source": "PMID 38522360",
+      "quote": "The main causative diseases were cough variant asthma in 92 patients, sinobronchial syndrome (SBS) in 36 patients, atopic cough in 31 patients, and gastroesophageal reflux (GER)-associated cough in 10 patients"
+    },
+    {
+      "scene": 2,
+      "value": "334",
+      "source": "PMID 38522360",
+      "quote": "A total of 334 patients were analyzed: 201 patients had a single cause, and 113 patients had two or more causes"
+    },
+    {
+      "scene": 2,
+      "value": "113",
+      "source": "PMID 38522360",
+      "quote": "A total of 334 patients were analyzed: 201 patients had a single cause, and 113 patients had two or more causes"
+    },
+    {
+      "scene": 2,
+      "value": "2",
+      "source": "PMID 38522360",
+      "quote": "113 patients had two or more causes",
+      "from": "two",
+      "derivation": "two or more → 2つ以上"
+    },
+    {
+      "scene": 3,
+      "value": "18.5",
+      "source": "PMDA-lyfnua",
+      "quote": "率（%） -18.5（-32.9～-0.9）"
+    },
+    {
+      "scene": 3,
+      "value": "12",
+      "source": "PMDA-lyfnua",
+      "quote": "主要評価項目である12週時の24時間の咳嗽頻度（1時間あたりの回数）"
+    },
+    {
+      "scene": 3,
+      "value": "63.1",
+      "source": "PMDA-lyfnua",
+      "quote": "減退、味覚障害）の発現割合は63.1%であった。大多数は、"
+    },
+    {
+      "scene": 3,
+      "value": "20",
+      "source": "PMID 35752582",
+      "quote": "Discontinuations due to AEs occurred in 6 (7%) and 17 (20%) participants receiving gefapixant 15 or 45 mg BID, respectively"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "source": "PMID 35752582",
+      "quote": "to receive gefapixant 15 or 45 mg BID for 52 weeks",
+      "from": "52",
+      "derivation": "52 weeks → 約1年間"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 34266852",
+      "reason": "日本の成人を対象にした2019年のインターネット調査"
+    },
+    {
+      "source": "PMID 38522360",
+      "reason": "日本咳嗽学会の関連施設による全国調査"
+    },
+    {
+      "source": "PMID 35752582",
+      "reason": "日本人169人の第3相試験"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "ゲーファピキサント（リフヌア錠45mg）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書（リフヌア錠45mg、承認番号 30400AMX00008000、2025年6月改訂 第5版）。効能又は効果は「難治性の慢性咳嗽」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/170050_2290001F1028_1_06 （sources/PMDA-lyfnua.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本の長引くせき：原因と薬リフヌアのデータ【30秒でわかるエビデンス】",
+    "summary": "2019年の日本のインターネット調査では、この1年に慢性のせき（8週間超）があった人は4.29%、慢性のせきの人のうち医師に話した人は44.2%でした。専門の医療機関を受診した334人の全国調査では、原因は咳ぜんそくが最多でした。治療しても続くせきに承認されているリフヌア錠45mgは、国際試験でせきの回数が偽薬より18.5%減りましたが、味覚の副作用は63.1%（添付文書）、日本人の1年間の試験では20%が有害事象で中止しました。長引くせきは受診して原因を調べてください。",
+    "tags": [
+      "慢性咳嗽",
+      "長引く咳",
+      "せき",
+      "咳ぜんそく",
+      "リフヌア",
+      "味覚障害",
+      "日本"
+    ],
+    "hashtags": [
+      "#長引く咳",
+      "#咳ぜんそく"
+    ]
+  }
+}
