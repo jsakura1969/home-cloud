@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-26",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "chronic-cough-drug",
+  "theme": "海外の長引くせきの薬",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "慢性のせき（慢性咳嗽）",
+      "title": "治療しても<br>止まらぬせき",
+      "sub": "8週間を超えて続くせきの薬<br>ゲーファピキサントの研究"
+    },
+    {
+      "type": "duo",
+      "label": "偽薬と比べて、せきの回数が減った割合",
+      "illustration": "pill",
+      "cards": [
+        {
+          "name": "試験1（12週）",
+          "value": "18.5%",
+          "sub": "COUGH-1（730人）"
+        },
+        {
+          "name": "試験2（24週）",
+          "value": "14.6%",
+          "sub": "COUGH-2（1,314人）"
+        }
+      ],
+      "note": "治療しても続く、または原因不明のせきの人<br>45mgを1日2回。15mgでは有意差なし",
+      "src": "McGarvey LP, et al. Lancet 2022｜PMID 35248186"
+    },
+    {
+      "type": "stat",
+      "label": "起きている間のせきの減り方（偽薬比）",
+      "count": 17.6,
+      "unit": "%減",
+      "sub": "患者にとって大切な差の目安は20%<br>→ 効果は「小さい」と評価",
+      "note": "9つの試験、2,980人のまとめ",
+      "src": "Kum E, et al. JAMA 2023｜PMID 37694849"
+    },
+    {
+      "type": "duo",
+      "label": "副作用と承認の状況",
+      "cards": [
+        {
+          "name": "味の副作用",
+          "value": "32人増",
+          "sub": "100人あたり<br>（偽薬と比べて）"
+        },
+        {
+          "name": "米国・カナダ",
+          "value": "未承認",
+          "sub": "欧州連合・英国<br>スイス・日本は承認",
+          "tone": "muted"
+        }
+      ],
+      "note": "承認の状況は2024年12月の総説による",
+      "src": "Kum E, et al. JAMA 2023｜PMID 37694849／Peters AT, et al. Ann Allergy Asthma Immunol 2025｜PMID 39722320"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "効果は控えめ",
+        "味の変化に注意"
+      ],
+      "take": "まず原因を調べることが大切<br>長引くせきは受診を",
+      "src": "PMID 35248186／PMID 37694849／PMID 39722320"
+    }
+  ],
+  "narration": [
+    "治療しても止まらない、せきの薬の研究です。",
+    "せきの回数は、偽薬より十五から十九パーセント減りました。",
+    "九つの試験のまとめでは、効果は小さいと評価されました。",
+    "味の異常は百人あたり三十二人増えました。アメリカでは未承認です。",
+    "長引くせきは、まず受診して原因を調べましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 0,
+      "value": "8",
+      "source": "PMID 39722320",
+      "quote": "Chronic cough (CC) in adults is defined as a cough lasting more than 8 weeks"
+    },
+    {
+      "scene": 1,
+      "value": "12",
+      "source": "PMID 35248186",
+      "quote": "Gefapixant 45 mg twice per day showed significant reductions in 24-h cough frequency compared with placebo at week 12 in COUGH-1 (18·5% [95% CI 32·9-0·9]; p=0·041) and at week 24 in COUGH-2 (14·6% [26·1-1·4]; p=0·031)"
+    },
+    {
+      "scene": 1,
+      "value": "18.5",
+      "source": "PMID 35248186",
+      "quote": "Gefapixant 45 mg twice per day showed significant reductions in 24-h cough frequency compared with placebo at week 12 in COUGH-1 (18·5% [95% CI 32·9-0·9]; p=0·041) and at week 24 in COUGH-2 (14·6% [26·1-1·4]; p=0·031)",
+      "from": "18·5",
+      "derivation": "18·5%（ランセット誌の小数点表記）→ 18.5%"
+    },
+    {
+      "scene": 1,
+      "value": "24",
+      "source": "PMID 35248186",
+      "quote": "Gefapixant 45 mg twice per day showed significant reductions in 24-h cough frequency compared with placebo at week 12 in COUGH-1 (18·5% [95% CI 32·9-0·9]; p=0·041) and at week 24 in COUGH-2 (14·6% [26·1-1·4]; p=0·031)"
+    },
+    {
+      "scene": 1,
+      "value": "14.6",
+      "source": "PMID 35248186",
+      "quote": "Gefapixant 45 mg twice per day showed significant reductions in 24-h cough frequency compared with placebo at week 12 in COUGH-1 (18·5% [95% CI 32·9-0·9]; p=0·041) and at week 24 in COUGH-2 (14·6% [26·1-1·4]; p=0·031)",
+      "from": "14·6",
+      "derivation": "14·6%（ランセット誌の小数点表記）→ 14.6%"
+    },
+    {
+      "scene": 1,
+      "value": "730",
+      "source": "PMID 35248186",
+      "quote": "COUGH-1 randomly assigned and treated 730 participants"
+    },
+    {
+      "scene": 1,
+      "value": "1314",
+      "source": "PMID 35248186",
+      "quote": "COUGH-2 randomly assigned and treated 1314 participants"
+    },
+    {
+      "scene": 1,
+      "value": "45",
+      "source": "PMID 35248186",
+      "quote": "Gefapixant 45 mg twice per day showed significant reductions in 24-h cough frequency compared with placebo at week 12 in COUGH-1 (18·5% [95% CI 32·9-0·9]; p=0·041) and at week 24 in COUGH-2 (14·6% [26·1-1·4]; p=0·031)"
+    },
+    {
+      "scene": 1,
+      "value": "15",
+      "source": "PMID 35248186",
+      "quote": "Gefapixant 15 mg twice per day did not show a significant reduction in cough frequency versus placebo in both studies"
+    },
+    {
+      "scene": 1,
+      "value": "2",
+      "source": "PMID 35248186",
+      "quote": "Gefapixant 45 mg twice per day showed significant reductions in 24-h cough frequency compared with placebo at week 12 in COUGH-1 (18·5% [95% CI 32·9-0·9]; p=0·041) and at week 24 in COUGH-2 (14·6% [26·1-1·4]; p=0·031)",
+      "from": "twice",
+      "derivation": "twice per day → 1日2回"
+    },
+    {
+      "scene": 2,
+      "value": "17.6",
+      "source": "PMID 37694849",
+      "quote": "gefapixant (45 mg twice daily) had small effects on awake cough frequency (17.6% reduction [95% CI, 10.6%-24.0%], moderate certainty)"
+    },
+    {
+      "scene": 2,
+      "value": "20",
+      "source": "PMID 37694849",
+      "quote": "Cough frequency (measured using the VitaloJAK cough monitor; MID, 20%)"
+    },
+    {
+      "scene": 2,
+      "value": "9",
+      "source": "PMID 37694849",
+      "quote": "Nine RCTs including 2980 patients were included in the primary analysis",
+      "from": "Nine",
+      "derivation": "Nine RCTs → 9つの試験"
+    },
+    {
+      "scene": 2,
+      "value": "2980",
+      "source": "PMID 37694849",
+      "quote": "Nine RCTs including 2980 patients were included in the primary analysis"
+    },
+    {
+      "scene": 3,
+      "value": "32",
+      "source": "PMID 37694849",
+      "quote": "taste-related adverse events (32 more per 100 patients [95% CI, 22-46 more], high certainty)"
+    },
+    {
+      "scene": 3,
+      "value": "100",
+      "source": "PMID 37694849",
+      "quote": "taste-related adverse events (32 more per 100 patients [95% CI, 22-46 more], high certainty)"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "ゲーファピキサント（リフヌア錠45mg）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書（リフヌア錠45mg、承認番号 30400AMX00008000、2025年6月改訂 第5版）。効能又は効果は「難治性の慢性咳嗽」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/170050_2290001F1028_1_06 （sources/PMDA-lyfnua.txt）"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 1,
+      "value": "1",
+      "reason": "「試験1」「1日」「COUGH-1」の1（数値データではない）"
+    },
+    {
+      "scene": 3,
+      "value": "2024",
+      "reason": "総説の電子出版の年（PMID 39722320、2024年12月24日）"
+    },
+    {
+      "scene": 3,
+      "value": "12",
+      "reason": "総説の電子出版の月（12月）"
+    }
+  ],
+  "youtube": {
+    "title": "海外の長引くせきの薬：ゲーファピキサントの効果と副作用【30秒でわかるエビデンス】",
+    "summary": "治療しても続くせき・原因不明のせきの人を対象にした2つの国際試験で、ゲーファピキサント45mgを1日2回のむと、せきの回数は偽薬と比べて18.5%（12週）、14.6%（24週）減りました。9試験2,980人のまとめでは、効果は「小さい」と評価され、味に関する副作用は100人あたり32人増えました。日本では「難治性の慢性咳嗽」に承認されています（リフヌア錠45mg）。米国・カナダでは未承認と報告されています（2024年12月の総説）。長引くせきは、まず受診して原因を調べてください。",
+    "tags": [
+      "慢性咳嗽",
+      "長引く咳",
+      "せき",
+      "ゲーファピキサント",
+      "リフヌア",
+      "味覚障害"
+    ],
+    "hashtags": [
+      "#長引く咳",
+      "#慢性咳嗽"
+    ]
+  }
+}

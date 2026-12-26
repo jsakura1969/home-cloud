@@ -1,0 +1,8 @@
+PMID: 39722320
+Title: Therapeutic and mechanistic advances in chronic cough.
+Authors: Peters AT, Altman KW, Dicpinigaitis P, Drake MG, Satia I, Patel GB
+Journal: Annals of allergy, asthma & immunology : official publication of the American College of Allergy, Asthma, & Immunology. 2025 Jun;134(6):639-648
+DOI: 10.1016/j.anai.2024.12.021
+
+Abstract:
+Cough is one of the most common reasons patients seek medical care in the outpatient setting. Chronic cough (CC) in adults is defined as a cough lasting more than 8 weeks, with a global prevalence of approximately 10%. CC significantly impairs quality of life, affecting physical, social, and psychological well-being. In most cases, CC is attributed to 1 or more of the following 3 key conditions: upper airway cough syndrome, gastroesophageal or laryngopharyngeal reflux, and asthma or non-asthmatic eosinophilic bronchitis-assuming a normal chest x-ray result and no use of angiotensin-converting enzyme inhibitors. If the cough persists despite thorough guideline-based evaluation and treatment, it is classified as refractory CC (RCC). RCC is thought to arise from neuronal dysregulation involving both peripheral and central mechanisms, termed cough hypersensitivity syndrome. This is typically characterized by a tickle or itch sensation in the throat, leading to an urge to cough in response to seemingly harmless stimuli. Current treatment options for RCC include "off-label" use of centrally acting neuromodulators and speech therapy. In addition, a new peripherally acting oral P2×3 receptor antagonist, gefapixant, has been approved in the European Union, United Kingdom, Switzerland, and Japan, though not in the United States or Canada. Emerging treatments hold promise for improving management in the future.
