@@ -1,0 +1,16 @@
+PMID: 21781135
+Title: Prevalence and impact of rhinitis in asthma. SACRA, a cross-sectional nation-wide study in Japan.
+Authors: Ohta K, Bousquet PJ, Aizawa H, Akiyama K, Adachi M, Ichinose M, Ebisawa M, Tamura G, Nagai A, Nishima S, Fukuda T, Morikawa A, Okamoto Y, Kohno Y, Saito H, Takenaka H, Grouse L, Bousquet J
+Journal: Allergy. 2011 Oct;66(10):1287-95
+DOI: 10.1111/j.1398-9995.2011.02676.x
+
+Abstract:
+BACKGROUND: Asthma and rhinitis are common co-morbidities everywhere in the world but nation-wide studies assessing rhinitis in asthmatics using questionnaires based on guidelines are not available.
+
+OBJECTIVE: To assess the prevalence, classification, and severity of rhinitis using the Allergic Rhinitis and its Impact on Asthma (ARIA) criteria in Japanese patients with diagnosed and treated asthma.
+
+METHODS: The study was performed from March to August 2009. Patients in physicians' waiting rooms, or physicians themselves, filled out questionnaires on rhinitis and asthma based on ARIA and Global Initiative for Asthma (GINA) diagnostic guides. The patients answered questions on the severity of the diseases and a Visual Analog Scale. Their physicians made the diagnosis of rhinitis.
+
+RESULTS: In this study, 1910 physicians enrolled 29,518 asthmatics; 15,051 (51.0%) questionnaires were administered by physician, and 26,680 (90.4%) patients were evaluable. Self- and physician-administered questionnaires gave similar results. Rhinitis was diagnosed in 68.5% of patients with self-administered questionnaires and 66.2% with physician-administered questionnaires. In this study, 994 (7.6%) patients with self-administered and 561 (5.2%) patients with physician-administered questionnaires indicated rhinitis symptoms on the questionnaires without a physician's diagnosis of rhinitis. Most patients with the physician's diagnosis of rhinitis had moderate/severe rhinitis. Asthma control was significantly impaired in patients with a physician's diagnosis of rhinitis for all GINA clinical criteria except exacerbations. There were significantly more patients with uncontrolled asthma as defined by GINA in those with a physician's diagnosis of rhinitis (25.4% and 29.7%) by comparison with those without rhinitis (18.0% and 22.8%).
+
+CONCLUSION: Rhinitis is common in asthma and impairs asthma control.

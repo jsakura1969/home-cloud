@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-27j",
+  "edition": "japan",
+  "topicId": "asthma-rhinitis",
+  "theme": "日本の喘息と鼻炎・花粉症",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "喘息とアレルギー性鼻炎",
+      "title": "喘息の人<br>鼻は大丈夫？",
+      "sub": "日本の花粉症の調査と<br>喘息の患者さんの全国研究"
+    },
+    {
+      "type": "compare",
+      "label": "花粉症がある人の割合（%）",
+      "bars": [
+        {
+          "name": "1998年",
+          "value": 19.6,
+          "tone": "muted"
+        },
+        {
+          "name": "2019年",
+          "value": 42.5,
+          "tone": "accent"
+        }
+      ],
+      "caption": "約20年で<b>2倍以上</b>に増えた",
+      "note": "関係学会による約2万人の調査",
+      "src": "花粉症に関する関係閣僚会議 2023（厚生労働省 掲載）"
+    },
+    {
+      "type": "stat",
+      "label": "喘息の患者さんで鼻炎と診断された人",
+      "count": 68.5,
+      "unit": "%",
+      "sub": "喘息の人の<br>およそ3人に2人",
+      "note": "2009年の全国調査（患者さんが記入した群）<br>解析の対象は全体で26,680人",
+      "src": "Ohta K, et al. Allergy 2011｜PMID 21781135"
+    },
+    {
+      "type": "compare",
+      "label": "喘息がコントロール不良の人（%）",
+      "bars": [
+        {
+          "name": "鼻炎なし",
+          "value": 18.0,
+          "tone": "muted"
+        },
+        {
+          "name": "鼻炎あり",
+          "value": 25.4,
+          "tone": "accent"
+        }
+      ],
+      "caption": "鼻炎がある人に<b>多かった</b>",
+      "note": "同じ全国調査。原因かどうかは不明<br>別の研究：スギ花粉症の人は花粉期に悪化",
+      "src": "Ohta K, et al. Allergy 2011｜PMID 21781135／Hojo M, et al. Allergol Int 2015｜PMID 25838090"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "鼻の症状も",
+        "主治医に相談"
+      ],
+      "take": "花粉の季節の前に<br>喘息と鼻の治療を確認しよう",
+      "src": "PMID 21781135／PMID 25838090／厚生労働省"
+    }
+  ],
+  "narration": [
+    "喘息の人は、鼻の症状にも注意が必要です。",
+    "日本の花粉症は、約二十年で二倍以上に増えました。",
+    "全国調査では、喘息の人の約三人に二人に鼻炎がありました。",
+    "鼻炎がある人は、喘息のコントロール不良が多いと報告されました。",
+    "花粉の季節の前に、主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "19.6",
+      "source": "MHLW-kafunsho2023",
+      "quote": "平成 10 年（1998 年）時点において花粉症全体で 19.6％"
+    },
+    {
+      "scene": 1,
+      "value": "1998",
+      "source": "MHLW-kafunsho2023",
+      "quote": "平成 10 年（1998 年）時点において花粉症全体で 19.6％"
+    },
+    {
+      "scene": 1,
+      "value": "2019",
+      "source": "MHLW-kafunsho2023",
+      "quote": "令和元年（2019 年）時点において花粉"
+    },
+    {
+      "scene": 1,
+      "value": "42.5",
+      "source": "MHLW-kafunsho2023",
+      "quote": "症全体で 42.5％、スギ花粉症で 38.8％と、約 10 年ごとに 10 ポイント程"
+    },
+    {
+      "scene": 1,
+      "value": "20",
+      "source": "MHLW-kafunsho2023",
+      "quote": "平成 10 年（1998 年）時点において花粉症全体で 19.6％",
+      "from": "1998",
+      "derivation": "1998年から2019年まで21年 → 約20年"
+    },
+    {
+      "scene": 1,
+      "value": "2",
+      "source": "MHLW-kafunsho2023",
+      "quote": "関係学会 1 が約２万人を対象に行った調査",
+      "from": "２",
+      "derivation": "「約2万人」（全角の２）。「2倍以上」は 42.5÷19.6＝約2.17倍"
+    },
+    {
+      "scene": 2,
+      "value": "68.5",
+      "source": "PMID 21781135",
+      "quote": "Rhinitis was diagnosed in 68.5% of patients with self-administered questionnaires"
+    },
+    {
+      "scene": 2,
+      "value": "3",
+      "source": "PMID 21781135",
+      "quote": "Rhinitis was diagnosed in 68.5% of patients with self-administered questionnaires",
+      "from": "68.5",
+      "derivation": "68.5% → およそ3人に2人"
+    },
+    {
+      "scene": 2,
+      "value": "2",
+      "source": "PMID 21781135",
+      "quote": "Rhinitis was diagnosed in 68.5% of patients with self-administered questionnaires",
+      "from": "68.5",
+      "derivation": "68.5% → およそ3人に2人"
+    },
+    {
+      "scene": 2,
+      "value": "2009",
+      "source": "PMID 21781135",
+      "quote": "The study was performed from March to August 2009"
+    },
+    {
+      "scene": 2,
+      "value": "26680",
+      "source": "PMID 21781135",
+      "quote": "In this study, 1910 physicians enrolled 29,518 asthmatics; 15,051 (51.0%) questionnaires were administered by physician, and 26,680 (90.4%) patients were evaluable",
+      "from": "26,680",
+      "derivation": "26,680人"
+    },
+    {
+      "scene": 3,
+      "value": "18",
+      "source": "PMID 21781135",
+      "quote": "There were significantly more patients with uncontrolled asthma as defined by GINA in those with a physician's diagnosis of rhinitis (25.4% and 29.7%) by comparison with those without rhinitis (18.0% and 22.8%)",
+      "from": "18.0",
+      "derivation": "18.0% → 棒グラフの値 18"
+    },
+    {
+      "scene": 3,
+      "value": "18.0",
+      "source": "PMID 21781135",
+      "quote": "There were significantly more patients with uncontrolled asthma as defined by GINA in those with a physician's diagnosis of rhinitis (25.4% and 29.7%) by comparison with those without rhinitis (18.0% and 22.8%)"
+    },
+    {
+      "scene": 3,
+      "value": "25.4",
+      "source": "PMID 21781135",
+      "quote": "There were significantly more patients with uncontrolled asthma as defined by GINA in those with a physician's diagnosis of rhinitis (25.4% and 29.7%) by comparison with those without rhinitis (18.0% and 22.8%)"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 21781135",
+      "reason": "日本の喘息患者を対象にした全国横断研究（SACRA）"
+    },
+    {
+      "source": "PMID 25838090",
+      "reason": "東京の医療機関での喘息患者451人の前向き観察研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "喘息・鼻炎の治療（一般的な呼びかけのみ）",
+      "status": "not-applicable",
+      "evidence": "特定の薬・ワクチン・機器は取り上げていない"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本の喘息と鼻炎・花粉症：喘息の人の鼻炎はどれくらい？【30秒でわかるエビデンス】",
+    "summary": "日本の花粉症がある人は、関係学会の約2万人の調査で1998年の19.6%から2019年の42.5%に増えました。2009年の喘息患者の全国調査では、68.5%が鼻炎と診断され、コントロール不良の喘息は鼻炎がある人で25.4%、ない人で18.0%でした（いずれも患者さんが記入した群。関連を見た研究で、原因かどうかは分かりません）。鼻の症状も主治医に相談してください。",
+    "tags": [
+      "喘息",
+      "アレルギー性鼻炎",
+      "花粉症",
+      "スギ花粉症",
+      "日本"
+    ],
+    "hashtags": [
+      "#喘息",
+      "#花粉症"
+    ]
+  }
+}

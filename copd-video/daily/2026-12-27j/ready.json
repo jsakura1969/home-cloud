@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-27j",
+  "topicId": "asthma-rhinitis",
+  "edition": "japan",
+  "number": 45,
+  "checks": [
+    "topic asthma-rhinitis（日本版）",
+    "日本のデータ 14 件",
+    "14 claims verified against 3 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.3 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-27T13:43:40.616Z"
+}
