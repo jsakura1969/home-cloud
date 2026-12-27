@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-27",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "asthma-rhinitis",
+  "theme": "海外の喘息と鼻炎の研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "喘息とアレルギー性鼻炎",
+      "title": "鼻と肺は<br>つながる？",
+      "sub": "鼻炎がある人の喘息と<br>鼻の治療の研究"
+    },
+    {
+      "type": "compare",
+      "label": "約9年間に喘息を発症した大人（%）",
+      "bars": [
+        {
+          "name": "鼻炎もアレルギー体質もない",
+          "value": 1.1,
+          "tone": "muted"
+        },
+        {
+          "name": "アレルギー性鼻炎",
+          "value": 4.0,
+          "tone": "accent"
+        }
+      ],
+      "caption": "調整後のリスクは<b>3.53倍</b>",
+      "note": "主に西ヨーロッパの6,461人（20〜44歳）<br>関連を見た研究で、原因とは言い切れない",
+      "src": "Shaaban R, et al. Lancet 2008｜PMID 18805333"
+    },
+    {
+      "type": "duo",
+      "label": "点鼻ステロイドと喘息（両方ある人）",
+      "cards": [
+        {
+          "name": "偽薬と比べて",
+          "value": "改善",
+          "sub": "肺機能・喘息の症状<br>発作止めの使用"
+        },
+        {
+          "name": "吸入薬に追加",
+          "value": "差なし",
+          "sub": "吸入ステロイドへの<br>追加で有意差なし",
+          "tone": "muted"
+        }
+      ],
+      "note": "18の試験、2,162人のまとめ",
+      "src": "Lohia S, et al. Allergy 2013｜PMID 23590215"
+    },
+    {
+      "type": "duo",
+      "label": "ダニ舌下錠と喘息悪化のリスク（偽薬比）",
+      "cards": [
+        {
+          "name": "低い用量",
+          "value": "28%減",
+          "sub": "6 SQ-HDM"
+        },
+        {
+          "name": "高い用量",
+          "value": "31%減",
+          "sub": "12 SQ-HDM"
+        }
+      ],
+      "note": "吸入ステロイド減量中の悪化（834人）<br>※ダニ舌下錠はアレルギー性鼻炎のみ日本で承認",
+      "src": "Virchow JC, et al. JAMA 2016｜PMID 27115376"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "鼻炎も一緒に",
+        "相談しよう"
+      ],
+      "take": "吸入薬は自己判断でやめず<br>鼻の症状も主治医に伝えて",
+      "src": "PMID 18805333／PMID 23590215／PMID 27115376"
+    }
+  ],
+  "narration": [
+    "喘息と鼻炎の、関係を調べた研究です。",
+    "鼻炎がある人は、喘息の発症が約三・五倍でした。",
+    "点鼻ステロイドは喘息の症状も改善。吸入薬への追加では差なしでした。",
+    "ダニ舌下錠で悪化のリスクが約三割減。日本では鼻炎のみ承認です。",
+    "鼻の症状も、主治医に伝えましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "9",
+      "source": "PMID 18805333",
+      "quote": "The 8.8-year cumulative incidence of asthma was 2.2% (140 events), and was different in the four groups (1.1% (36), 1.9% (13), 3.1% (42), and 4.0% (49), respectively; p<0.0001)",
+      "from": "8.8",
+      "derivation": "8.8-year → 約9年間"
+    },
+    {
+      "scene": 1,
+      "value": "1.1",
+      "source": "PMID 18805333",
+      "quote": "The 8.8-year cumulative incidence of asthma was 2.2% (140 events), and was different in the four groups (1.1% (36), 1.9% (13), 3.1% (42), and 4.0% (49), respectively; p<0.0001)"
+    },
+    {
+      "scene": 1,
+      "value": "4",
+      "source": "PMID 18805333",
+      "quote": "The 8.8-year cumulative incidence of asthma was 2.2% (140 events), and was different in the four groups (1.1% (36), 1.9% (13), 3.1% (42), and 4.0% (49), respectively; p<0.0001)",
+      "from": "4.0",
+      "derivation": "4.0% → 棒グラフの値 4"
+    },
+    {
+      "scene": 1,
+      "value": "4.0",
+      "source": "PMID 18805333",
+      "quote": "The 8.8-year cumulative incidence of asthma was 2.2% (140 events), and was different in the four groups (1.1% (36), 1.9% (13), 3.1% (42), and 4.0% (49), respectively; p<0.0001)"
+    },
+    {
+      "scene": 1,
+      "value": "3.53",
+      "source": "PMID 18805333",
+      "quote": "and 3.53 (2.11-5.91) for allergic rhinitis"
+    },
+    {
+      "scene": 1,
+      "value": "6461",
+      "source": "PMID 18805333",
+      "quote": "Frequency of asthma was studied in 6461 participants, aged 20-44 years, without asthma at baseline"
+    },
+    {
+      "scene": 1,
+      "value": "20",
+      "source": "PMID 18805333",
+      "quote": "Frequency of asthma was studied in 6461 participants, aged 20-44 years, without asthma at baseline"
+    },
+    {
+      "scene": 1,
+      "value": "44",
+      "source": "PMID 18805333",
+      "quote": "Frequency of asthma was studied in 6461 participants, aged 20-44 years, without asthma at baseline"
+    },
+    {
+      "scene": 2,
+      "value": "18",
+      "source": "PMID 23590215",
+      "quote": "Sufficient data for meta-analysis were retrieved for 18 trials with a total of 2162 patients"
+    },
+    {
+      "scene": 2,
+      "value": "2162",
+      "source": "PMID 23590215",
+      "quote": "Sufficient data for meta-analysis were retrieved for 18 trials with a total of 2162 patients"
+    },
+    {
+      "scene": 3,
+      "value": "28",
+      "source": "PMID 27115376",
+      "quote": "(hazard ratio [HR]: 0.72 [95% CI, 0.52-0.99] for the 6 SQ-HDM group, P = .045, and 0.69 [95% CI, 0.50-0.96] for the 12 SQ-HDM group, P = .03)",
+      "from": "0.72",
+      "derivation": "HR 0.72 → 28%減"
+    },
+    {
+      "scene": 3,
+      "value": "31",
+      "source": "PMID 27115376",
+      "quote": "(hazard ratio [HR]: 0.72 [95% CI, 0.52-0.99] for the 6 SQ-HDM group, P = .045, and 0.69 [95% CI, 0.50-0.96] for the 12 SQ-HDM group, P = .03)",
+      "from": "0.69",
+      "derivation": "HR 0.69 → 31%減"
+    },
+    {
+      "scene": 3,
+      "value": "6",
+      "source": "PMID 27115376",
+      "quote": "(hazard ratio [HR]: 0.72 [95% CI, 0.52-0.99] for the 6 SQ-HDM group, P = .045, and 0.69 [95% CI, 0.50-0.96] for the 12 SQ-HDM group, P = .03)"
+    },
+    {
+      "scene": 3,
+      "value": "12",
+      "source": "PMID 27115376",
+      "quote": "(hazard ratio [HR]: 0.72 [95% CI, 0.52-0.99] for the 6 SQ-HDM group, P = .045, and 0.69 [95% CI, 0.50-0.96] for the 12 SQ-HDM group, P = .03)"
+    },
+    {
+      "scene": 3,
+      "value": "834",
+      "source": "PMID 27115376",
+      "quote": "The trial included 834 adults with HDM allergy-related asthma not well controlled by ICS or combination products, and with HDM allergy-related rhinitis"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "点鼻ステロイド（例：アラミスト点鼻液、アレルギー性鼻炎）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書（アラミスト点鼻液27.5μg、2025年10月改訂 第2版）。効能又は効果は「アレルギー性鼻炎」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/340278_1329711Q1021_1_13 （sources/PMDA-allermist.txt）。喘息の治療薬としての承認ではない"
+    },
+    {
+      "treatment": "ダニ舌下錠（喘息に対する使用）",
+      "status": "not-approved",
+      "scene": 3,
+      "note": "※ダニ舌下錠はアレルギー性鼻炎のみ日本で承認",
+      "evidence": "PMDA 添付文書（ミティキュアダニ舌下錠、2023年7月改訂 第1版）。効能又は効果は「ダニ抗原によるアレルギー性鼻炎に対する減感作療法」のみ。重症の気管支喘息患者には禁忌 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480306_4490031F1029_1_07 （sources/PMDA-miticure.txt）"
+    },
+    {
+      "treatment": "吸入ステロイド（喘息の基本治療。例：フルタイド）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書：パルミコートタービュヘイラー 承認番号 21900AMX00008、効能又は効果「気管支喘息」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/670227_2290701G1039_1_16 （sources/PMDA-budesonide.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "海外の喘息と鼻炎の研究：鼻の治療で喘息は変わる？【30秒でわかるエビデンス】",
+    "summary": "主に西ヨーロッパの6,461人を約9年追った研究では、アレルギー性鼻炎がある人の喘息発症リスクは3.53倍でした（関連を見た研究）。18試験のまとめでは、点鼻ステロイドは偽薬より喘息の一部の指標を改善しましたが、吸入ステロイドへの追加では有意な変化はありませんでした。ダニ舌下錠の試験では、吸入ステロイドを減らす期間の中等度以上の悪化リスクが28〜31%減りました。生活の質などの質問票では有意差はありませんでした。日本ではダニ舌下錠はアレルギー性鼻炎のみに承認され、重症の気管支喘息の人には使えません。",
+    "tags": [
+      "喘息",
+      "アレルギー性鼻炎",
+      "点鼻ステロイド",
+      "ダニ舌下錠",
+      "舌下免疫療法",
+      "ダニアレルギー"
+    ],
+    "hashtags": [
+      "#喘息",
+      "#アレルギー性鼻炎"
+    ]
+  }
+}
