@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-28",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "asthma-pregnancy",
+  "theme": "海外の妊娠中の喘息の研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "妊娠と喘息",
+      "title": "妊娠中の<br>喘息の薬は？",
+      "sub": "続けるか、やめるか<br>迷ったときに知りたい研究"
+    },
+    {
+      "type": "compare",
+      "label": "早産のリスク（喘息のない人を1とする）",
+      "bars": [
+        {
+          "name": "喘息がある妊婦",
+          "value": 1.41,
+          "tone": "accent"
+        },
+        {
+          "name": "喘息を積極的に管理",
+          "value": 1.07,
+          "tone": "accent2"
+        }
+      ],
+      "caption": "管理した場合は<b>有意差なし</b>",
+      "note": "40の報告、約164万人のまとめ<br>関連を見た研究で、原因とは言い切れない",
+      "src": "Murphy VE, et al. BJOG 2011｜PMID 21749633"
+    },
+    {
+      "type": "duo",
+      "label": "妊娠中に喘息が悪化した人（オッズ比）",
+      "cards": [
+        {
+          "name": "低出生体重",
+          "value": "1.15倍",
+          "sub": "悪化がなかった<br>喘息の人と比べて"
+        },
+        {
+          "name": "週数より小さい",
+          "value": "1.13倍",
+          "sub": "在胎週数の割に<br>小さい赤ちゃん"
+        }
+      ],
+      "note": "複数の研究のまとめ<br>はっきりした関連がないとする報告もある",
+      "src": "Xu Z, et al. BJOG 2022｜PMID 34651419／Haastrup EJV, et al. Aust N Z J Obstet Gynaecol 2026｜PMID 41913695"
+    },
+    {
+      "type": "duo",
+      "label": "吸入ステロイドと赤ちゃんへの影響",
+      "cards": [
+        {
+          "name": "韓国 6,105件の妊娠",
+          "value": "差なし",
+          "sub": "継続と中断で比較<br>早産などに有意差なし"
+        },
+        {
+          "name": "台湾 4,538人",
+          "value": "差なし",
+          "sub": "使用の有無で比較<br>全体では有意差なし"
+        }
+      ],
+      "note": "台湾では、高用量の人で先天異常が多いと報告<br>薬の量は主治医と相談を",
+      "illustration": "inhaler-dpi",
+      "src": "Suh B, et al. JAMA Netw Open 2026｜PMID 42635984／Wu YC, et al. Respirology 2026｜PMID 40923553"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "自己判断で",
+        "やめないで"
+      ],
+      "take": "妊娠がわかったら<br>喘息の薬を主治医に相談しよう",
+      "src": "PMID 21749633／PMID 34651419／PMID 42635984／PMID 40923553"
+    }
+  ],
+  "narration": [
+    "妊娠中の喘息の薬、続けてよいのでしょうか。",
+    "喘息のある妊婦は早産が多め。積極的な管理では差が見られませんでした。",
+    "妊娠中に喘息が悪化した人では、小さく生まれる赤ちゃんがやや多めでした。",
+    "吸入ステロイドは全体で有意差なし。高用量では注意が必要との報告です。",
+    "自己判断でやめず、主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "1.41",
+      "source": "PMID 21749633",
+      "quote": "preterm delivery (RR 1.41, 95% CI 1.22-1.61)"
+    },
+    {
+      "scene": 1,
+      "value": "1.07",
+      "source": "PMID 21749633",
+      "quote": "(RR 1.07, 95% CI 0.91-1.26 for preterm delivery;"
+    },
+    {
+      "scene": 1,
+      "value": "40",
+      "source": "PMID 21749633",
+      "quote": "40 publications involving 1,637,180 subjects were included"
+    },
+    {
+      "scene": 1,
+      "value": "164",
+      "source": "PMID 21749633",
+      "quote": "40 publications involving 1,637,180 subjects were included",
+      "from": "1,637,180",
+      "derivation": "1,637,180人 → 約164万人"
+    },
+    {
+      "scene": 2,
+      "value": "1.15",
+      "source": "PMID 34651419",
+      "quote": "pooled adjusted odds ratio [OR] 1.15, 95% CI 1.02-1.29 for LBW"
+    },
+    {
+      "scene": 2,
+      "value": "1.13",
+      "source": "PMID 34651419",
+      "quote": "pooled adjusted OR 1.13, 95% CI 1.04-1.23 for SGA"
+    },
+    {
+      "scene": 3,
+      "value": "6105",
+      "source": "PMID 42635984",
+      "quote": "Among 3 909 084 pregnancies, 6105 involved prepregnancy ICS use for asthma"
+    },
+    {
+      "scene": 3,
+      "value": "4538",
+      "source": "PMID 40923553",
+      "quote": "There were 4538 pregnant women with asthma enrolled in this study"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "吸入ステロイド（例：パルミコート、気管支喘息）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書（パルミコートタービュヘイラー、2024年1月改訂 第2版、承認番号 21900AMX00008）。効能又は効果「気管支喘息」。9.5 妊婦：治療上の有益性が危険性を上回ると判断される場合にのみ投与 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/670227_2290701G1039_1_16 （sources/PMDA-pulmicort.txt）"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 1,
+      "value": "1",
+      "reason": "「喘息のない人を1とする」は相対リスクの基準値"
+    }
+  ],
+  "youtube": {
+    "title": "海外の妊娠中の喘息の研究：吸入薬は続けていい？【30秒でわかるエビデンス】",
+    "summary": "40の報告のまとめでは、喘息がある妊婦の早産リスクは1.41倍でしたが、積極的に管理した場合は有意差がありませんでした。別のまとめでは、妊娠中に喘息が悪化した人で低出生体重がやや多く（オッズ比1.15）、関連がはっきりしないとする報告もあります。韓国の研究では、妊娠初期に吸入ステロイドを続けた人と中断した人で有意差はなく、台湾の研究も全体では同様でしたが、高用量では先天異常が多いと報告されました。いずれも観察研究です。薬は自己判断でやめず、主治医に相談してください。",
+    "tags": [
+      "喘息",
+      "妊娠",
+      "妊婦",
+      "吸入ステロイド",
+      "早産"
+    ],
+    "hashtags": [
+      "#喘息",
+      "#妊娠"
+    ]
+  }
+}

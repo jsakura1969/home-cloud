@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-28",
+  "topicId": "asthma-pregnancy",
+  "edition": "world",
+  "number": 46,
+  "checks": [
+    "topic asthma-pregnancy",
+    "8 claims verified against 6 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.1 LUFS peak -1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-28T13:47:06.730Z"
+}
