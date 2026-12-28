@@ -1,0 +1,16 @@
+PMID: 43084150
+Title: Asthma Medication Use Among Pregnant Women in Japan: A Large-Scale Claims Database Study.
+Authors: Kondo T, Nakashita M, Obara T, Ariyama T, Inoue E, Sugidachi S, Ishikawa T, Kunitoki T, Obara R, Morishita K, Noda A, Adomi M, Sakai T, Hara A
+Journal: Drugs Real World Outcomes. 2026;():
+DOI: 10.1007/s40801-026-00597-z
+
+Abstract:
+BACKGROUND: Maternal asthma is associated with adverse pregnancy outcomes, and guideline-concordant maintenance therapy, particularly inhaled corticosteroids (ICS), is recommended throughout pregnancy. However, real-world evidence on asthma medication use among pregnant women undergoing long-term asthma management in Japan remains limited.
+
+OBJECTIVES: This study aimed to describe asthma medication use among pregnant women with asthma who had a live birth, using a large-scale administrative claims database in Japan.
+
+METHODS: We conducted a utilization study between January 2005 and July 2023 using data from the JMDC Inc. administrative claims database. Pregnancies ending in live births and linked to infants (delivery ≥ 2010) in women aged 15-49 years were identified using previously developed algorithms. Asthma was defined by ICD-10 codes J45-J46 plus long-term ICS-based management. We described the prevalence of class-specific asthma medication use across 90 days before pregnancy onset, during each trimester, and 90 days postpartum based on dispensing or claim records.
+
+RESULTS: We identified 2452 pregnancies among 2387 women with asthma and multiple ICS-containing inhalation uses (mean maternal age [standard deviation] 34.0 [4.4] years). Among women receiving long-term asthma management, the use of any asthma medication declined from 100% in the pre-pregnancy period (by definition) to 73.8% in the first trimester, 55.8% in the second trimester, 51.1% in the third trimester, and 50.9% postpartum. Similarly, the proportion of pregnant women using ICS-containing medications declined from 100% before pregnancy to 70.9%, 52.7%, 48.1%, and 46.0% across the corresponding periods. Use of adjunctive medications (including tulobuterol patches, leukotriene receptor antagonists, sustained-release theophylline, short-acting β2-agonists, and systemic corticosteroids) was markedly lower during pregnancy than before pregnancy.
+
+CONCLUSIONS: Asthma medication use declined from early to mid-pregnancy, whereas ICS-based therapy remained the predominant maintenance treatment throughout the perinatal period. These findings support continued guideline-concordant management during pregnancy and highlight the need for attention to unintended treatment interruption when pregnancy is recognized.

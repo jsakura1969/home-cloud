@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-28j",
+  "edition": "japan",
+  "topicId": "asthma-pregnancy",
+  "theme": "日本の妊娠中の喘息",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "妊娠と喘息",
+      "title": "妊娠したら<br>吸入薬は？",
+      "sub": "日本の妊婦さんの調査と<br>薬の公的な情報"
+    },
+    {
+      "type": "duo",
+      "label": "喘息になったことがある妊婦",
+      "cards": [
+        {
+          "name": "切迫流産・切迫早産",
+          "value": "多かった",
+          "sub": "喘息の経験がない人と<br>比べたリスク"
+        },
+        {
+          "name": "早産",
+          "value": "差なし",
+          "sub": "有意な関連は<br>見られなかった",
+          "tone": "muted"
+        }
+      ],
+      "note": "日本の妊婦 81,791人の調査<br>関連を見た研究で、原因とは言い切れない",
+      "src": "Kojima R, et al. Pediatr Int 2021｜PMID 33543544"
+    },
+    {
+      "type": "compare",
+      "label": "吸入ステロイドを使った人（%）",
+      "bars": [
+        {
+          "name": "妊娠前",
+          "value": 100,
+          "tone": "muted"
+        },
+        {
+          "name": "妊娠初期",
+          "value": 70.9,
+          "tone": "accent2"
+        },
+        {
+          "name": "妊娠中期",
+          "value": 52.7,
+          "tone": "accent"
+        },
+        {
+          "name": "妊娠後期",
+          "value": 48.1,
+          "tone": "accent"
+        }
+      ],
+      "caption": "妊娠後期には<b>約半分</b>に",
+      "note": "妊娠前に続けて使っていた人の2,452件の妊娠<br>減った理由は、この調査では不明",
+      "src": "Kondo T, et al. Drugs Real World Outcomes 2026｜PMID 43084150"
+    },
+    {
+      "type": "duo",
+      "label": "吸入ステロイドの添付文書の例",
+      "cards": [
+        {
+          "name": "妊娠中の使用",
+          "value": "医師判断",
+          "sub": "有益性が危険性を<br>上回る場合に使う"
+        },
+        {
+          "name": "突然の中止",
+          "value": "悪化も",
+          "sub": "喘息が急激に悪化<br>することがある"
+        }
+      ],
+      "illustration": "inhaler-dpi",
+      "note": "厚生労働省も、自分の判断で中断せず<br>医師や薬剤師に相談するよう案内",
+      "src": "PMDA 添付文書 パルミコート 2024／厚生労働省「妊娠と薬」"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "薬の相談は",
+        "早めに"
+      ],
+      "take": "妊娠を考えたとき・わかったとき<br>喘息の薬を主治医に確認しよう",
+      "src": "PMID 33543544／PMID 43084150／PMDA／厚生労働省"
+    }
+  ],
+  "narration": [
+    "妊娠したら、喘息の吸入薬はどうしますか。",
+    "喘息の経験がある妊婦は、切迫流産や切迫早産が多めでした。",
+    "吸入ステロイドを使う人は、妊娠後期には約半分に減っていました。",
+    "突然やめると、喘息が急に悪化することがあります。",
+    "自己判断でやめず、主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "81791",
+      "source": "PMID 33543544",
+      "quote": "Data of 81 791 pregnant women from the Japan Environment and Children's Study",
+      "from": "81 791",
+      "derivation": "81 791 → 81,791人"
+    },
+    {
+      "scene": 2,
+      "value": "100",
+      "source": "PMID 43084150",
+      "quote": "declined from 100% before pregnancy to 70.9%, 52.7%, 48.1%, and 46.0% across the corresponding periods"
+    },
+    {
+      "scene": 2,
+      "value": "70.9",
+      "source": "PMID 43084150",
+      "quote": "declined from 100% before pregnancy to 70.9%, 52.7%, 48.1%, and 46.0% across the corresponding periods"
+    },
+    {
+      "scene": 2,
+      "value": "52.7",
+      "source": "PMID 43084150",
+      "quote": "declined from 100% before pregnancy to 70.9%, 52.7%, 48.1%, and 46.0% across the corresponding periods"
+    },
+    {
+      "scene": 2,
+      "value": "48.1",
+      "source": "PMID 43084150",
+      "quote": "declined from 100% before pregnancy to 70.9%, 52.7%, 48.1%, and 46.0% across the corresponding periods"
+    },
+    {
+      "scene": 2,
+      "value": "2452",
+      "source": "PMID 43084150",
+      "quote": "We identified 2452 pregnancies among 2387 women with asthma and multiple ICS-containing inhalation uses"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 33543544",
+      "reason": "エコチル調査（日本の全国出生コホート）の妊婦81,791人"
+    },
+    {
+      "source": "PMID 43084150",
+      "reason": "日本の健康保険のレセプトデータベース（JMDC）の妊婦"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "吸入ステロイド（例：ブデソニド＝パルミコート、気管支喘息）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書（パルミコートタービュヘイラー、2024年1月改訂 第2版、承認番号 21900AMX00008）。効能又は効果「気管支喘息」。9.5 妊婦：治療上の有益性が危険性を上回ると判断される場合にのみ投与 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/670227_2290701G1039_1_16 （sources/PMDA-pulmicort.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本の妊娠中の喘息：吸入薬をやめる人は多い？【30秒でわかるエビデンス】",
+    "summary": "日本の妊婦81,791人の調査では、喘息になったことがある人で切迫流産・切迫早産のリスクが高めでしたが、早産との有意な関連はありませんでした。別の日本の調査では、妊娠前に吸入ステロイドを続けて使っていた人のうち、使用した人は妊娠初期70.9%、後期48.1%でした（減った理由は不明）。添付文書では、突然の中止で喘息が急激に悪化することがあるとされています。妊娠中の使用は医師の判断が必要です。自己判断でやめず、主治医や薬剤師に相談してください。",
+    "tags": [
+      "喘息",
+      "妊娠",
+      "妊婦",
+      "吸入ステロイド",
+      "日本"
+    ],
+    "hashtags": [
+      "#喘息",
+      "#妊娠"
+    ]
+  }
+}
