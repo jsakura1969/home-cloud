@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-29",
+  "topicId": "copd-heart",
+  "edition": "world",
+  "number": 47,
+  "checks": [
+    "topic copd-heart",
+    "7 claims verified against 7 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.7 LUFS peak -1.1",
+    "metadata.json"
+  ],
+  "createdAt": "2026-12-29T13:43:11.499Z"
+}

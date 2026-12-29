@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-29",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "copd-heart",
+  "theme": "海外のCOPDと心臓病の研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "COPDと心臓",
+      "title": "肺の病気と<br>心臓の関係",
+      "sub": "COPDの人が<br>心臓にも気をつけたい理由"
+    },
+    {
+      "type": "compare",
+      "label": "心臓や血管の病気がある（オッズ比）",
+      "bars": [
+        {
+          "name": "COPDのない人",
+          "value": 1,
+          "tone": "muted"
+        },
+        {
+          "name": "COPDのある人",
+          "value": 2.46,
+          "tone": "accent"
+        }
+      ],
+      "caption": "COPDの人に<b>多い</b>と報告",
+      "note": "29のデータのまとめ<br>関連を見た研究で、原因とは言い切れない",
+      "src": "Chen W, et al. Lancet Respir Med 2015｜PMID 26208998"
+    },
+    {
+      "type": "duo",
+      "label": "増悪後30日間の心筋梗塞・脳卒中など",
+      "cards": [
+        {
+          "name": "増悪のあと",
+          "value": "3.8倍",
+          "sub": "増悪の前と<br>比べたリスク"
+        },
+        {
+          "name": "入院した増悪",
+          "value": "9.9倍",
+          "sub": "入院が必要だった<br>増悪のあと"
+        }
+      ],
+      "note": "増悪＝せき・息切れなどが急に悪化すること<br>心臓病やその危険がある人での二次解析",
+      "src": "Kunisaki KM, et al. Am J Respir Crit Care Med 2018｜PMID 29442524"
+    },
+    {
+      "type": "duo",
+      "label": "心臓の薬を足した試験（有意差）",
+      "cards": [
+        {
+          "name": "ビソプロロール",
+          "value": "差なし",
+          "sub": "280人、偽薬と比較<br>心臓と肺の経過"
+        },
+        {
+          "name": "メトプロロール",
+          "value": "差なし",
+          "sub": "心臓病のない1,695人<br>増悪・心臓病・死亡"
+        }
+      ],
+      "note": "※COPDの薬としては日本では承認されていません<br>処方中の薬は自己判断でやめない",
+      "illustration": "pill",
+      "src": "Jenkins CR, et al. Lancet Respir Med 2026｜PMID 41579873／Sundh J, et al. NEJM Evid 2026｜PMID 42701865"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "肺と心臓を",
+        "一緒に見る"
+      ],
+      "take": "胸の痛み・動悸・むくみがあれば<br>早めに主治医に相談しよう",
+      "src": "PMID 26208998／PMID 29442524／PMID 41579873／PMID 42701865"
+    }
+  ],
+  "narration": [
+    "シーオーピーディーと心臓病、関係があるのでしょうか。",
+    "シーオーピーディーの人には、心臓や血管の病気が多いと報告されています。",
+    "症状が急に悪化したあとの三十日間は、心筋梗塞などのリスクが高めでした。",
+    "日本では未承認の使い方ですが、心臓の薬を足しても有意差なしでした。",
+    "肺だけでなく、心臓のことも主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "2.46",
+      "from": "2·46",
+      "derivation": "2·46（中点表記）→ 2.46",
+      "source": "PMID 26208998",
+      "quote": "patients with COPD were more likely to be diagnosed with cardiovascular disease (odds ratio [OR] 2·46; 95% CI 2·02-3·00; p<0·0001)"
+    },
+    {
+      "scene": 1,
+      "value": "29",
+      "source": "PMID 26208998",
+      "quote": "included 29 datasets in the meta-analyses"
+    },
+    {
+      "scene": 2,
+      "value": "3.8",
+      "source": "PMID 29442524",
+      "quote": "particularly in the first 30 days after AECOPD (HR, 3.8; 95% confidence interval, 2.7-5.5)"
+    },
+    {
+      "scene": 2,
+      "value": "30",
+      "source": "PMID 29442524",
+      "quote": "particularly in the first 30 days after AECOPD (HR, 3.8; 95% confidence interval, 2.7-5.5)"
+    },
+    {
+      "scene": 2,
+      "value": "9.9",
+      "source": "PMID 29442524",
+      "quote": "The 30-day HR after hospitalized AECOPD was more than twofold greater (HR, 9.9; 95% confidence interval, 6.6-14.9)"
+    },
+    {
+      "scene": 3,
+      "value": "280",
+      "source": "PMID 41579873",
+      "quote": "280 were randomly assigned to bisoprolol (n=143) or placebo (n=137)"
+    },
+    {
+      "scene": 3,
+      "value": "1695",
+      "source": "PMID 42701865",
+      "quote": "A total of 1695 patients underwent random assignment"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "ビソプロロール（COPDの治療として）",
+      "status": "not-approved",
+      "scene": 3,
+      "note": "※COPDの薬としては日本では承認されていません",
+      "evidence": "PMDA 添付文書（2026年9月改訂 第3版）。効能又は効果は本態性高血圧症・狭心症・心室性期外収縮・慢性心不全・頻脈性心房細動で、COPDはない https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300119_2123016F1115_1_05 （sources/PMDA-bisoprolol.txt）"
+    },
+    {
+      "treatment": "メトプロロール（COPDの治療として）",
+      "status": "not-approved",
+      "scene": 3,
+      "note": "※COPDの薬としては日本では承認されていません",
+      "evidence": "PMDA 添付文書（2026年2月改訂 第3版）。効能又は効果は本態性高血圧症・狭心症・頻脈性不整脈で、COPDはない https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/581120_2149010F1203_1_05 （sources/PMDA-metoprolol.txt）"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 1,
+      "value": "1",
+      "reason": "「COPDのない人」はオッズ比の基準値"
+    }
+  ],
+  "youtube": {
+    "title": "海外のCOPDと心臓病の研究：なぜ心臓も大事？【30秒でわかるエビデンス】",
+    "summary": "29のデータのまとめでは、COPDの人は心臓や血管の病気と診断されている割合が高く（オッズ比2.46）、別の試験の二次解析では、増悪（症状の急な悪化）のあと30日間に心筋梗塞や脳卒中などのリスクが3.8倍、入院した増悪では9.9倍でした。一方、COPDの人に心臓の薬（ビソプロロール、メトプロロール）を足した試験では、主要評価項目に有意差がありませんでした。これらの薬は日本では高血圧や狭心症などの薬で、COPDの治療薬としては承認されていません。心臓病などで処方されている薬は自己判断でやめず、主治医に相談してください。",
+    "tags": [
+      "COPD",
+      "心臓病",
+      "心筋梗塞",
+      "増悪",
+      "心血管疾患"
+    ],
+    "hashtags": [
+      "#COPD",
+      "#心臓病"
+    ]
+  }
+}

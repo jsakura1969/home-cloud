@@ -695,8 +695,17 @@
     {
       "id": "copd-heart",
       "title": "COPDと心臓病",
-      "status": "todo",
-      "hint": "COPD と心血管疾患の関係のコホート・メタ解析。日本版：日本の併存症データ（DPC・コホート） 【日本：治療の紹介は原則なし】"
+      "status": "done",
+      "hint": "COPD と心血管疾患の関係のコホート・メタ解析。日本版：日本の併存症データ（DPC・コホート） 【日本：治療の紹介は原則なし】",
+      "date": "2026-12-29",
+      "number": 47,
+      "video": "daily/2026-12-29/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-12-29j",
+        "number": 47,
+        "video": "daily/2026-12-29j/short.mp4"
+      }
     },
     {
       "id": "copd-early-detection",
