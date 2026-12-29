@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-29j",
+  "edition": "japan",
+  "topicId": "copd-heart",
+  "theme": "日本のCOPDと心臓病",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "COPDと心臓",
+      "title": "心臓の病気<br>肺は大丈夫？",
+      "sub": "日本の患者さんの調査で<br>わかったこと"
+    },
+    {
+      "type": "duo",
+      "label": "心臓や血管の病気で通院中の人の肺機能",
+      "cards": [
+        {
+          "name": "COPDの疑い",
+          "value": "27.0%",
+          "sub": "息を吐く力の検査で<br>空気の通りが悪い"
+        },
+        {
+          "name": "そのうち未診断",
+          "value": "87.7%",
+          "sub": "COPDと言われた<br>ことがなかった"
+        }
+      ],
+      "note": "喫煙歴のある40歳以上 995人の調査<br>95.5%が男性",
+      "src": "Onishi K, et al. Int J Chron Obstruct Pulmon Dis 2014｜PMID 24920894"
+    },
+    {
+      "type": "compare",
+      "label": "増悪前と比べた重い心血管の病気",
+      "bars": [
+        {
+          "name": "増悪の前",
+          "value": 1,
+          "tone": "muted"
+        },
+        {
+          "name": "増悪後30日以内",
+          "value": 1.44,
+          "tone": "accent"
+        }
+      ],
+      "caption": "急な悪化のあとに<b>高め</b>",
+      "note": "日本のCOPD患者 152,712人の調査<br>増悪＝せき・息切れなどが急に悪化すること",
+      "src": "Matsunaga K, et al. Adv Ther 2024｜PMID 38976123"
+    },
+    {
+      "type": "compare",
+      "label": "急性心不全の人の死亡・心不全再入院",
+      "bars": [
+        {
+          "name": "COPDなし",
+          "value": 1,
+          "tone": "muted"
+        },
+        {
+          "name": "COPDあり",
+          "value": 1.42,
+          "tone": "accent"
+        }
+      ],
+      "caption": "COPDがある人で<b>高め</b>",
+      "note": "地域の患者 1,102人の調査（COPDなしを1とする）<br>80歳以上では、はっきりした関連なし",
+      "src": "Takabayashi K, et al. Heart Vessels 2021｜PMID 32770265"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "息切れは",
+        "肺も心臓も"
+      ],
+      "take": "たばこを吸う・吸っていた人は<br>肺機能検査を主治医に相談しよう",
+      "src": "PMID 24920894／PMID 38976123／PMID 32770265"
+    }
+  ],
+  "narration": [
+    "心臓の病気で通院中の人、肺は大丈夫でしょうか。",
+    "喫煙歴がある人の約四人に一人に、シーオーピーディーの疑いがありました。",
+    "症状が急に悪化したあとは、重い心臓病などのリスクが高めでした。",
+    "急性心不全の人では、シーオーピーディーがあると経過が悪い傾向でした。",
+    "息切れが気になったら、肺と心臓の両方を相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "27.0",
+      "source": "PMID 24920894",
+      "quote": "The prevalence of airflow limitation compatible with COPD was 27.0% (n=269), and 87.7% of those patients (n=236) did not have a prior diagnosis of COPD"
+    },
+    {
+      "scene": 1,
+      "value": "87.7",
+      "source": "PMID 24920894",
+      "quote": "The prevalence of airflow limitation compatible with COPD was 27.0% (n=269), and 87.7% of those patients (n=236) did not have a prior diagnosis of COPD"
+    },
+    {
+      "scene": 1,
+      "value": "40",
+      "source": "PMID 24920894",
+      "quote": "cardiac outpatients ≥40 years old with a smoking history"
+    },
+    {
+      "scene": 1,
+      "value": "995",
+      "source": "PMID 24920894",
+      "quote": "Data were available for 995 patients with a mean age of 66.6±10.0 years, of whom 95.5% were male"
+    },
+    {
+      "scene": 1,
+      "value": "95.5",
+      "source": "PMID 24920894",
+      "quote": "Data were available for 995 patients with a mean age of 66.6±10.0 years, of whom 95.5% were male"
+    },
+    {
+      "scene": 2,
+      "value": "1.44",
+      "source": "PMID 38976123",
+      "quote": "increased in the first 30 days [adjusted HR (aHR) 1.44, 95% confidence interval (CI) 1.33-1.55]"
+    },
+    {
+      "scene": 2,
+      "value": "30",
+      "source": "PMID 38976123",
+      "quote": "increased in the first 30 days [adjusted HR (aHR) 1.44, 95% confidence interval (CI) 1.33-1.55]"
+    },
+    {
+      "scene": 2,
+      "value": "152712",
+      "source": "PMID 38976123",
+      "quote": "The analysis included 152,712 patients with COPD"
+    },
+    {
+      "scene": 3,
+      "value": "1.42",
+      "source": "PMID 32770265",
+      "quote": "adjusted hazard ratio: 1.42, 95% confidence interval: 1.14-1.77"
+    },
+    {
+      "scene": 3,
+      "value": "1102",
+      "source": "PMID 32770265",
+      "quote": "enrolled a total of 1,102 patients with acute HF"
+    },
+    {
+      "scene": 3,
+      "value": "80",
+      "source": "PMID 32770265",
+      "quote": "those aged ≥ 80 years (elderly) and < 80 years (nonelderly)"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 24920894",
+      "reason": "日本の17施設の循環器外来の患者"
+    },
+    {
+      "source": "PMID 38976123",
+      "reason": "日本のレセプトデータのCOPD患者（EXACOS-CV 日本）"
+    },
+    {
+      "source": "PMID 32770265",
+      "reason": "北河内地域の急性心不全患者の登録研究"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "肺機能検査（スパイロメトリー）",
+      "status": "not-applicable",
+      "evidence": "検査であり、薬・治療機器の紹介ではない。治療薬は扱っていない"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 2,
+      "value": "1",
+      "reason": "「増悪の前」はハザード比の基準値"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "reason": "「COPDなしを1とする」はハザード比の基準値"
+    }
+  ],
+  "youtube": {
+    "title": "日本のCOPDと心臓病：通院中でも気づかれない？【30秒でわかるエビデンス】",
+    "summary": "日本の循環器外来に通う、喫煙歴のある40歳以上の995人の調査では、27.0%にCOPDが疑われる気流制限があり、その87.7%は診断を受けていませんでした。COPD患者152,712人の調査では、増悪（症状の急な悪化）のあと30日以内に重い心血管の病気のリスクが1.44倍でした。急性心不全の1,102人の調査では、COPDがある人で死亡・心不全再入院のリスクが1.42倍でしたが、80歳以上でははっきりした関連はありませんでした。いずれも観察研究で、原因とは言い切れません。息切れが気になる人は主治医に相談してください。",
+    "tags": [
+      "COPD",
+      "心臓病",
+      "心不全",
+      "肺機能検査",
+      "日本"
+    ],
+    "hashtags": [
+      "#COPD",
+      "#心臓病"
+    ]
+  }
+}
