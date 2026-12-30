@@ -710,8 +710,17 @@
     {
       "id": "copd-early-detection",
       "title": "COPDの早期発見",
-      "status": "todo",
-      "hint": "スパイロメトリーによる発見・未診断の研究。日本版：日本の未診断率（NICE 研究など）、健診の研究 【日本：検査は国内で実施可】"
+      "status": "done",
+      "hint": "スパイロメトリーによる発見・未診断の研究。日本版：日本の未診断率（NICE 研究など）、健診の研究 【日本：検査は国内で実施可】",
+      "date": "2026-12-30",
+      "number": 48,
+      "video": "daily/2026-12-30/short.mp4",
+      "jp": {
+        "status": "done",
+        "date": "2026-12-30j",
+        "number": 48,
+        "video": "daily/2026-12-30j/short.mp4"
+      }
     },
     {
       "id": "covid-now",

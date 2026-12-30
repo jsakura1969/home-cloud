@@ -1,0 +1,16 @@
+PMID: 35536260
+Title: Screening for Chronic Obstructive Pulmonary Disease: US Preventive Services Task Force Reaffirmation Recommendation Statement.
+Authors: US Preventive Services Task Force, Mangione CM, Barry MJ, Nicholson WK, Cabana M, Caughey AB, Chelmow D, Coker TR, Davis EM, Donahue KE, Jaén CR, Kubik M, Li L, Ogedegbe G, Pbert L, Ruiz JM, Stevermer J, Tseng CW, Wong JB
+Journal: JAMA. 2022;327(18):1806-1811
+DOI: 10.1001/jama.2022.5692
+
+Abstract:
+IMPORTANCE: Chronic obstructive pulmonary disease (COPD) is an irreversible reduction of airflow in the lungs. Progression to severe disease can prevent participation in normal activities because of deterioration of lung function. In 2020 it was estimated that approximately 6% of US adults had been diagnosed with COPD. Chronic lower respiratory disease, composed mainly of COPD, is the sixth leading cause of death in the US.
+
+OBJECTIVE: To update its 2016 recommendation, the US Preventive Services Task Force (USPSTF) commissioned a reaffirmation evidence update that focused on targeted key questions for benefits and harms of screening for COPD in asymptomatic adults and treatment in screen-detected or screen-relevant adults.
+
+POPULATION: Asymptomatic adults who do not recognize or report respiratory symptoms.
+
+EVIDENCE ASSESSMENT: Using a reaffirmation process, the USPSTF concludes with moderate certainty that screening for COPD in asymptomatic adults has no net benefit.
+
+RECOMMENDATION: The USPSTF recommends against screening for COPD in asymptomatic adults. (D recommendation).

@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-30",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "copd-early-detection",
+  "theme": "海外のCOPD早期発見の研究",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "COPDの早期発見",
+      "title": "その息切れ<br>年のせい？",
+      "sub": "気づかれていない<br>COPDの研究"
+    },
+    {
+      "type": "stat",
+      "label": "COPDにあたる人のうち未診断",
+      "count": 81.4,
+      "unit": "%",
+      "sub": "27か国・40歳以上の調査<br>30,874人が参加",
+      "note": "息を吐く力の検査で判定<br>国や地域によって差がある",
+      "src": "Lamprecht B, et al. Chest 2015｜PMID 25950276"
+    },
+    {
+      "type": "compare",
+      "label": "呼吸器の病気での受診など（回/人・年）",
+      "bars": [
+        {
+          "name": "通常の診療",
+          "value": 1.12,
+          "tone": "muted"
+        },
+        {
+          "name": "専門医の診療",
+          "value": 0.53,
+          "tone": "accent"
+        }
+      ],
+      "caption": "専門医の診療で<b>少なかった</b>",
+      "note": "検査で見つかった508人の試験（カナダ）<br>COPDと喘息の人を含む",
+      "src": "Aaron SD, et al. N Engl J Med 2024｜PMID 38767248"
+    },
+    {
+      "type": "duo",
+      "label": "どんな人を調べる？",
+      "cards": [
+        {
+          "name": "喫煙歴のある人",
+          "value": "4%",
+          "sub": "質問票で探した群の<br>新規発見（通常は1%）"
+        },
+        {
+          "name": "症状のない人",
+          "value": "非推奨",
+          "sub": "一律の検査について<br>米国の専門委員会",
+          "tone": "muted"
+        }
+      ],
+      "note": "左は英国の試験（40〜79歳）<br>症状のある人の検査は別の話",
+      "src": "Jordan RE, et al. Lancet Respir Med 2016｜PMID 27444687／USPSTF. JAMA 2022｜PMID 35536260"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "せき・息切れは",
+        "検査の相談を"
+      ],
+      "take": "たばこを吸う・吸っていた人は<br>とくに早めに受診しよう",
+      "src": "PMID 25950276／PMID 38767248／PMID 27444687／PMID 35536260"
+    }
+  ],
+  "narration": [
+    "その息切れ、年のせいだと思っていませんか。",
+    "二十七か国の調査では、シーオーピーディーの約八割が未診断でした。",
+    "見つけて専門医が診た人は、呼吸器の病気での受診などが少なめでした。",
+    "症状のない人への一律の検査は、米国ではすすめられていません。",
+    "せきや息切れが続くなら、肺の検査を相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "81.4",
+      "source": "PMID 25950276",
+      "quote": "Overall, 81.4% of (spirometrically defined) COPD cases were undiagnosed"
+    },
+    {
+      "scene": 1,
+      "value": "27",
+      "source": "PMID 25950276",
+      "quote": "(44 sites from 27 countries)"
+    },
+    {
+      "scene": 1,
+      "value": "40",
+      "source": "PMID 25950276",
+      "quote": "representative samples of adults aged ≥ 40 years"
+    },
+    {
+      "scene": 1,
+      "value": "30874",
+      "source": "PMID 25950276",
+      "quote": "Among 30,874 participants"
+    },
+    {
+      "scene": 2,
+      "value": "1.12",
+      "source": "PMID 38767248",
+      "quote": "The annualized rate of a primary-outcome event was lower in the intervention group than in the usual-care group (0.53 vs. 1.12 events per person-year; incidence rate ratio, 0.48"
+    },
+    {
+      "scene": 2,
+      "value": "0.53",
+      "source": "PMID 38767248",
+      "quote": "The annualized rate of a primary-outcome event was lower in the intervention group than in the usual-care group (0.53 vs. 1.12 events per person-year; incidence rate ratio, 0.48"
+    },
+    {
+      "scene": 2,
+      "value": "508",
+      "source": "PMID 38767248",
+      "quote": "595 were found to have undiagnosed COPD or asthma and 508 underwent randomization"
+    },
+    {
+      "scene": 3,
+      "value": "4",
+      "source": "PMID 27444687",
+      "quote": "At 1 year, 1278 (4%) cases of COPD were newly detected in 32 789 eligible patients in the targeted case-finding group compared with 337 (1%) cases in 42 029 patients in the routine care group"
+    },
+    {
+      "scene": 3,
+      "value": "1",
+      "source": "PMID 27444687",
+      "quote": "At 1 year, 1278 (4%) cases of COPD were newly detected in 32 789 eligible patients in the targeted case-finding group compared with 337 (1%) cases in 42 029 patients in the routine care group"
+    },
+    {
+      "scene": 3,
+      "value": "40",
+      "source": "PMID 27444687",
+      "quote": "ever-smokers aged 40-79 years"
+    },
+    {
+      "scene": 3,
+      "value": "79",
+      "source": "PMID 27444687",
+      "quote": "ever-smokers aged 40-79 years"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "肺機能検査（スパイロメトリー）・質問票",
+      "status": "not-applicable",
+      "evidence": "検査・問診であり、薬・治療機器の紹介ではない"
+    },
+    {
+      "treatment": "専門医による診療（UCAP 試験）",
+      "status": "not-applicable",
+      "evidence": "診療体制の比較であり、特定の薬は画面・ナレーション・説明欄で扱っていない"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "海外のCOPD早期発見の研究：約8割が未診断？【30秒でわかるエビデンス】",
+    "summary": "27か国・30,874人の調査では、検査でCOPDにあたる人の81.4%が診断を受けていませんでした。カナダの試験では、検査で見つかったCOPD・喘息の508人のうち、専門医が診た群は通常の診療の群より呼吸器の病気での受診などが少なめでした（年0.53回と1.12回）。英国の試験では、喫煙歴のある人に質問票などで声をかけると、新しく見つかる人が増えました（4%と1%）。一方、米国の専門委員会は、症状のない人への一律の検査をすすめていません。せきや息切れが続く人は、医師に相談してください。",
+    "tags": [
+      "COPD",
+      "早期発見",
+      "肺機能検査",
+      "スパイロメトリー",
+      "息切れ"
+    ],
+    "hashtags": [
+      "#COPD",
+      "#早期発見"
+    ]
+  }
+}
