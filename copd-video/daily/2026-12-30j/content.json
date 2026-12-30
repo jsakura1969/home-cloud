@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-30j",
+  "edition": "japan",
+  "topicId": "copd-early-detection",
+  "theme": "日本のCOPD早期発見",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "COPDの早期発見",
+      "title": "健診で肺は<br>測ってる？",
+      "sub": "見つかりにくい肺の病気<br>日本の調査から"
+    },
+    {
+      "type": "duo",
+      "label": "健診で肺機能検査を受けた人",
+      "cards": [
+        {
+          "name": "空気の通りが悪い",
+          "value": "4.0%",
+          "sub": "40歳以上<br>102,190人のうち"
+        },
+        {
+          "name": "そのうち診断あり",
+          "value": "8.4%",
+          "sub": "COPDと診断されて<br>いた人の割合"
+        }
+      ],
+      "note": "「空気の通りが悪い」＝COPDなどの疑い<br>これだけで診断が決まるわけではない",
+      "src": "Koga Y, et al. Int J Chron Obstruct Pulmon Dis 2024｜PMID 38737192"
+    },
+    {
+      "type": "duo",
+      "label": "喫煙歴のある人で空気の通りが悪い割合",
+      "cards": [
+        {
+          "name": "40代",
+          "value": "2.2%",
+          "sub": "人間ドックなどの受診者",
+          "tone": "muted"
+        },
+        {
+          "name": "50代",
+          "value": "4.4%",
+          "sub": "人間ドックなどの受診者"
+        },
+        {
+          "name": "60歳以上",
+          "value": "12.8%",
+          "sub": "人間ドックなどの受診者"
+        }
+      ],
+      "note": "全国14施設、喫煙歴のある10,981人",
+      "src": "Omori H, et al. Int J Chron Obstruct Pulmon Dis 2016｜PMID 27217740"
+    },
+    {
+      "type": "stat",
+      "label": "5つの質問で調べる「COPD-Q」",
+      "count": 71.0,
+      "unit": "%",
+      "sub": "空気の通りが悪い人のうち<br>4点以上だった割合",
+      "note": "福岡県久山町の住民の調査<br>4点以上でも実際に悪い人は10.8%で、検査が必要",
+      "src": "Samukawa T, et al. Int J Chron Obstruct Pulmon Dis 2017｜PMID 28553099"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "質問でチェック",
+        "検査で確認"
+      ],
+      "take": "喫煙歴がある人、息切れが続く人は<br>肺機能検査を医師に相談しよう",
+      "src": "PMID 38737192／PMID 27217740／PMID 28553099"
+    }
+  ],
+  "narration": [
+    "健診で、肺の働きを測ったことはありますか。",
+    "空気の通りが悪い人のうち、診断を受けていたのは一割未満でした。",
+    "喫煙歴がある人では、六十歳以上で約八人に一人でした。",
+    "五つの質問で、空気の通りが悪い人の約七割が見つかりました。",
+    "気になる人は、肺機能検査を医師に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "4.0",
+      "source": "PMID 38737192",
+      "quote": "Among 102,190 participants, 4113 (4.0%) had airflow obstruction"
+    },
+    {
+      "scene": 1,
+      "value": "102190",
+      "source": "PMID 38737192",
+      "quote": "Among 102,190 participants, 4113 (4.0%) had airflow obstruction"
+    },
+    {
+      "scene": 1,
+      "value": "8.4",
+      "source": "PMID 38737192",
+      "quote": "Approximately 8.4% of participants with airflow obstruction were diagnosed with COPD"
+    },
+    {
+      "scene": 1,
+      "value": "40",
+      "source": "PMID 38737192",
+      "quote": "individuals aged ≥40 years who underwent health checkups involving spirometry"
+    },
+    {
+      "scene": 2,
+      "value": "2.2",
+      "source": "PMID 27217740",
+      "quote": "12.8% in those aged over 60 years, 4.4% in those aged 50-59 years, and 2.2% in those aged 40-49 years"
+    },
+    {
+      "scene": 2,
+      "value": "4.4",
+      "source": "PMID 27217740",
+      "quote": "12.8% in those aged over 60 years, 4.4% in those aged 50-59 years, and 2.2% in those aged 40-49 years"
+    },
+    {
+      "scene": 2,
+      "value": "12.8",
+      "source": "PMID 27217740",
+      "quote": "12.8% in those aged over 60 years, 4.4% in those aged 50-59 years, and 2.2% in those aged 40-49 years"
+    },
+    {
+      "scene": 2,
+      "value": "40",
+      "source": "PMID 27217740",
+      "quote": "12.8% in those aged over 60 years, 4.4% in those aged 50-59 years, and 2.2% in those aged 40-49 years"
+    },
+    {
+      "scene": 2,
+      "value": "50",
+      "source": "PMID 27217740",
+      "quote": "12.8% in those aged over 60 years, 4.4% in those aged 50-59 years, and 2.2% in those aged 40-49 years"
+    },
+    {
+      "scene": 2,
+      "value": "60",
+      "source": "PMID 27217740",
+      "quote": "12.8% in those aged over 60 years, 4.4% in those aged 50-59 years, and 2.2% in those aged 40-49 years"
+    },
+    {
+      "scene": 2,
+      "value": "14",
+      "source": "PMID 27217740",
+      "quote": "recruited from 14 centers in Japan"
+    },
+    {
+      "scene": 2,
+      "value": "10981",
+      "source": "PMID 27217740",
+      "quote": "Among subjects with smoking history (n=10,981)"
+    },
+    {
+      "scene": 3,
+      "value": "71",
+      "from": "71.0",
+      "derivation": "71.0% → 71%",
+      "source": "PMID 28553099",
+      "quote": "A cutoff of 4 points resulted in a sensitivity of 71.0% and a specificity of 70.1%. The positive predictive value was 10.8%, and the negative predictive value was 97.9%"
+    },
+    {
+      "scene": 3,
+      "value": "4",
+      "source": "PMID 28553099",
+      "quote": "A cutoff of 4 points resulted in a sensitivity of 71.0% and a specificity of 70.1%. The positive predictive value was 10.8%, and the negative predictive value was 97.9%"
+    },
+    {
+      "scene": 3,
+      "value": "10.8",
+      "source": "PMID 28553099",
+      "quote": "A cutoff of 4 points resulted in a sensitivity of 71.0% and a specificity of 70.1%. The positive predictive value was 10.8%, and the negative predictive value was 97.9%"
+    },
+    {
+      "scene": 3,
+      "value": "5",
+      "from": "five",
+      "derivation": "five-item → 5つの質問",
+      "source": "PMID 28553099",
+      "quote": "The five-item COPD-Q was established"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 38737192",
+      "reason": "日本の健診・レセプトのデータ（JMDC）"
+    },
+    {
+      "source": "PMID 27217740",
+      "reason": "日本の14施設の人間ドックなどの受診者"
+    },
+    {
+      "source": "PMID 28553099",
+      "reason": "福岡県久山町の住民"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "肺機能検査（スパイロメトリー）・質問票（COPD-Q）",
+      "status": "not-applicable",
+      "evidence": "検査・問診であり、薬・治療機器の紹介ではない。治療薬は扱っていない"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本のCOPD早期発見：健診で肺は測ってる？【30秒でわかるエビデンス】",
+    "summary": "日本で健診の肺機能検査を受けた40歳以上の102,190人の調査では、4.0%に空気の通りの悪さ（気流閉塞）があり、そのうちCOPDと診断されていたのは約8.4%でした。別の14施設の調査では、喫煙歴のある人の気流制限は40代2.2%、50代4.4%、60歳以上12.8%でした。5つの質問で調べる「COPD-Q」は、4点以上を目安にすると気流閉塞のある人の71.0%を拾えましたが、4点以上でも実際に気流閉塞があったのは10.8%で、確認には検査が必要です。せき・息切れが続く人は医師に相談してください。",
+    "tags": [
+      "COPD",
+      "早期発見",
+      "健診",
+      "肺機能検査",
+      "日本"
+    ],
+    "hashtags": [
+      "#COPD",
+      "#健診"
+    ]
+  }
+}
