@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-31j",
+  "edition": "japan",
+  "topicId": "covid-now",
+  "theme": "日本の新型コロナの今",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "新型コロナの今",
+      "title": "今も年間<br>約2万人",
+      "sub": "新型コロナで亡くなる人<br>日本の統計から"
+    },
+    {
+      "type": "compare",
+      "label": "新型コロナによる死亡数（万人/年）",
+      "bars": [
+        {
+          "name": "2024年",
+          "value": 3.6,
+          "tone": "muted"
+        },
+        {
+          "name": "2025年",
+          "value": 2.1,
+          "tone": "accent"
+        }
+      ],
+      "caption": "減ったが、<b>今も2万人超</b>",
+      "note": "亡くなった人の98%が65歳以上",
+      "src": "厚生労働省 人口動態統計（確定数）2025年／厚生労働省 新型コロナワクチンについて"
+    },
+    {
+      "type": "stat",
+      "label": "ワクチンの有効率（入院・60歳以上）",
+      "illustration": "injection",
+      "count": 61.8,
+      "unit": "%",
+      "sub": "日本の多施設研究<br>2024年10月〜2025年4月",
+      "note": "観察研究のため推定に幅がある<br>（21.5〜81.4%）",
+      "src": "Maeda H, et al. Vaccine 2026｜PMID 41932291"
+    },
+    {
+      "type": "duo",
+      "label": "飲み薬は早く始める",
+      "illustration": "pill",
+      "cards": [
+        {
+          "name": "ゾコーバ",
+          "value": "72時間",
+          "sub": "症状が出てから<br>この時間以内に開始"
+        },
+        {
+          "name": "パキロビッド",
+          "value": "速やかに",
+          "sub": "6日目以降の開始は<br>有効性データなし"
+        }
+      ],
+      "note": "一緒に使えない薬がある<br>ゾコーバは妊娠中は使えない",
+      "src": "PMDA 添付文書 ゾコーバ錠／パキロビッドパック"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "高齢の人は",
+        "早めに受診"
+      ],
+      "take": "65歳以上は定期接種の対象<br>主治医に相談しよう",
+      "src": "厚生労働省／PMID 41932291／PMDA 添付文書"
+    }
+  ],
+  "narration": [
+    "コロナで今も、ねんかん約二万人が亡くなっています。",
+    "二〇二五年の死亡は約二万一千人。前の年より減りました。",
+    "六十歳以上の入院に対するワクチンの有効率は、約六十二パーセント。",
+    "飲み薬は、症状が出たら早く始めることが大切です。",
+    "高齢の人は、早めに受診し、ワクチンも主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 0,
+      "value": "2",
+      "source": "MHLW-kakutei2025",
+      "quote": "22201     新型コロナウイルス感染症                    21 496    12 042      9 454         18.0     20.8      15.4       35 865",
+      "from": "21 496",
+      "derivation": "21,496人 → 約2万人"
+    },
+    {
+      "scene": 1,
+      "value": "3.6",
+      "source": "MHLW-kakutei2025",
+      "quote": "22201     新型コロナウイルス感染症                    21 496    12 042      9 454         18.0     20.8      15.4       35 865",
+      "from": "35 865",
+      "derivation": "35,865人 → 約3.6万人（令和6年）"
+    },
+    {
+      "scene": 1,
+      "value": "2.1",
+      "source": "MHLW-kakutei2025",
+      "quote": "22201     新型コロナウイルス感染症                    21 496    12 042      9 454         18.0     20.8      15.4       35 865",
+      "from": "21 496",
+      "derivation": "21,496人 → 約2.1万人（令和7年）"
+    },
+    {
+      "scene": 1,
+      "value": "2",
+      "source": "MHLW-kakutei2025",
+      "quote": "22201     新型コロナウイルス感染症                    21 496    12 042      9 454         18.0     20.8      15.4       35 865",
+      "from": "21 496",
+      "derivation": "21,496人 → 2万人超"
+    },
+    {
+      "scene": 1,
+      "value": "2024",
+      "source": "MHLW-kakutei2025",
+      "quote": "令和７年 令和６年 死 因 (2025) (2024) 簡単分類"
+    },
+    {
+      "scene": 1,
+      "value": "2025",
+      "source": "MHLW-kakutei2025",
+      "quote": "令和７年 令和６年 死 因 (2025) (2024) 簡単分類"
+    },
+    {
+      "scene": 1,
+      "value": "98",
+      "source": "MHLW-covid-vaccine",
+      "quote": "そのうち65歳以上が98%、80歳以上が81%"
+    },
+    {
+      "scene": 1,
+      "value": "65",
+      "source": "MHLW-covid-vaccine",
+      "quote": "そのうち65歳以上が98%、80歳以上が81%"
+    },
+    {
+      "scene": 2,
+      "value": "61.8",
+      "source": "PMID 41932291",
+      "quote": "VE against COVID-19 hospitalization in adults aged ≥60 was 61.8% (95% CI, 21.5-81.4) at ≥7 days after vaccination"
+    },
+    {
+      "scene": 2,
+      "value": "60",
+      "source": "PMID 41932291",
+      "quote": "VE against COVID-19 hospitalization in adults aged ≥60 was 61.8% (95% CI, 21.5-81.4) at ≥7 days after vaccination"
+    },
+    {
+      "scene": 2,
+      "value": "21.5",
+      "source": "PMID 41932291",
+      "quote": "VE against COVID-19 hospitalization in adults aged ≥60 was 61.8% (95% CI, 21.5-81.4) at ≥7 days after vaccination"
+    },
+    {
+      "scene": 2,
+      "value": "81.4",
+      "source": "PMID 41932291",
+      "quote": "VE against COVID-19 hospitalization in adults aged ≥60 was 61.8% (95% CI, 21.5-81.4) at ≥7 days after vaccination"
+    },
+    {
+      "scene": 2,
+      "value": "2024",
+      "source": "PMID 41932291",
+      "quote": "We conducted a multicenter test-negative case-control study in Japan, from October 1, 2024-April 30, 2025"
+    },
+    {
+      "scene": 2,
+      "value": "2025",
+      "source": "PMID 41932291",
+      "quote": "We conducted a multicenter test-negative case-control study in Japan, from October 1, 2024-April 30, 2025"
+    },
+    {
+      "scene": 2,
+      "value": "10",
+      "source": "PMID 41932291",
+      "quote": "We conducted a multicenter test-negative case-control study in Japan, from October 1, 2024-April 30, 2025",
+      "from": "October 1",
+      "derivation": "October → 10月"
+    },
+    {
+      "scene": 2,
+      "value": "4",
+      "source": "PMID 41932291",
+      "quote": "We conducted a multicenter test-negative case-control study in Japan, from October 1, 2024-April 30, 2025",
+      "from": "April 30",
+      "derivation": "April → 4月"
+    },
+    {
+      "scene": 3,
+      "value": "72",
+      "source": "PMDA-xocova",
+      "quote": "* 7.1 SARS-CoV-2 による感染症の症状が発現してから 72 時間以内\nに投与を開始すること"
+    },
+    {
+      "scene": 3,
+      "value": "6",
+      "source": "PMDA-paxlovid",
+      "quote": "臨床試験において、症状発現から6日目以降に投与を開\n始した患者における有効性を裏付けるデータは得られていない"
+    },
+    {
+      "scene": 4,
+      "value": "65",
+      "source": "MHLW-covid-vaccine",
+      "quote": "定期接種の対象者とスケジュール\n・65歳以上の方"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 41932291",
+      "reason": "日本の多施設共同・検査陰性デザインの症例対照研究（VERSUS）"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "新型コロナワクチン",
+      "status": "approved",
+      "evidence": "PMDA 添付文書 コミナティ筋注シリンジ12歳以上用「SARS-CoV-2による感染症の予防」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_631341DG1028_1_06 （sources/PMDA-comirnaty.txt）／ 厚生労働省 令和8年度リーフレット：ファイザー・モデルナ・第一三共・Meiji Seika ファルマ・武田薬品のワクチンを定期接種に使用 https://www.mhlw.go.jp/content/001751687.pdf",
+      "scene": 2
+    },
+    {
+      "treatment": "エンシトレルビル（ゾコーバ）",
+      "status": "approved",
+      "scene": 3,
+      "evidence": "PMDA 添付文書（2026年12月改訂 第31版）「SARS-CoV-2 による感染症の治療及びその予防」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/340018_6250052F1023_1_18 （sources/PMDA-xocova.txt）"
+    },
+    {
+      "treatment": "ニルマトレルビル・リトナビル（パキロビッド）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書（2026年12月改訂 第11版）「SARS-CoV-2による感染症」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6250120X1027_1_11 （sources/PMDA-paxlovid.txt）",
+      "scene": 3
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本の新型コロナの今：年間の死亡は約2万人【30秒でわかるエビデンス】",
+    "summary": "厚生労働省の人口動態統計（確定数）では、2025年の新型コロナによる死亡は21,496人で、2024年の35,865人より減りました。亡くなった人の98%が65歳以上です。日本の多施設研究では、60歳以上の入院に対するワクチンの有効率は61.8%と推定されました（95%信頼区間21.5〜81.4%の観察研究）。飲み薬は早く始めることが大切で、ゾコーバは症状が出てから72時間以内に開始します。一緒に使えない薬もあるため、医師・薬剤師に相談してください。",
+    "tags": [
+      "新型コロナ",
+      "ワクチン",
+      "ゾコーバ",
+      "パキロビッド",
+      "高齢者"
+    ],
+    "hashtags": [
+      "#新型コロナ",
+      "#ワクチン"
+    ]
+  }
+}
