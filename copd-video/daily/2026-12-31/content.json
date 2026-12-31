@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-31",
+  "edition": "world",
+  "region": "overseas",
+  "topicId": "covid-now",
+  "theme": "海外の新型コロナ研究の今",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "新型コロナの今",
+      "title": "コロナはもう<br>怖くない？",
+      "sub": "高齢者の重症化と<br>薬・ワクチンの研究"
+    },
+    {
+      "type": "compare",
+      "label": "65歳以上が占める割合（%）",
+      "bars": [
+        {
+          "name": "人口のうち",
+          "value": 17.7,
+          "tone": "muted"
+        },
+        {
+          "name": "コロナの死亡のうち",
+          "value": 81.2,
+          "tone": "accent"
+        }
+      ],
+      "caption": "亡くなった人の<b>約8割</b>が65歳以上",
+      "note": "アメリカの推計<br>（2023年10月〜2024年9月）",
+      "src": "Koumans EHA, et al. JAMA Intern Med 2026｜PMID 41489910"
+    },
+    {
+      "type": "compare",
+      "label": "飲み薬の試験：入院・死亡の割合（%）",
+      "bars": [
+        {
+          "name": "未接種・偽薬",
+          "value": 7.01,
+          "tone": "muted"
+        },
+        {
+          "name": "未接種・飲み薬",
+          "value": 0.77,
+          "tone": "accent"
+        },
+        {
+          "name": "接種済み・通常診療",
+          "value": 0.7,
+          "tone": "muted"
+        },
+        {
+          "name": "接種済み・飲み薬",
+          "value": 0.8,
+          "tone": "accent2"
+        }
+      ],
+      "caption": "接種済みの人では<b>減らなかった</b>",
+      "note": "薬はパキロビッド。別々の2つの試験で<br>時期も対象も違う（下の2本は英国）",
+      "src": "Hammond J, et al. N Engl J Med 2022｜PMID 35172054／Butler CC, et al. N Engl J Med 2026｜PMID 42019019"
+    },
+    {
+      "type": "duo",
+      "label": "65歳以上のワクチンの有効率",
+      "illustration": "injection",
+      "cards": [
+        {
+          "name": "入院",
+          "value": "35%",
+          "sub": "コロナによる入院"
+        },
+        {
+          "name": "重い状態",
+          "value": "41%",
+          "sub": "集中治療室への入室<br>または院内での死亡"
+        }
+      ],
+      "note": "アメリカの観察研究（2024〜25年のワクチン）<br>効果は時間とともに下がった",
+      "src": "Wiegand RE, et al. JAMA Intern Med 2026｜PMID 42295789"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "高齢の人は",
+        "今も注意"
+      ],
+      "take": "ワクチンや薬のことは<br>主治医に相談しよう",
+      "src": "PMID 41489910／PMID 35172054／PMID 42019019／PMID 42295789"
+    }
+  ],
+  "narration": [
+    "新型コロナは、もう怖くない病気でしょうか。",
+    "アメリカの推計では、亡くなった人の約八割が六十五歳以上でした。",
+    "飲み薬は未接種の人で入院や死亡が減り、接種済みの人では減りませんでした。",
+    "ワクチンの有効率は、高齢者の入院に対して三十五パーセントと推定。",
+    "高齢の人は今も注意が必要です。主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "65",
+      "source": "PMID 41489910",
+      "quote": "people 65 years and older comprised 17.7% of the total US population but accounted for 47.9% (95% UI, 27.1-66.9) of COVID-19-associated illnesses, 64.3% (95% UI, 53.1-73.4) of outpatient visits, 67.6% (95% UI, 65.9-69.2) of hospitalizations, and 81.2% (95% UI, 70.2-90.6) of deaths"
+    },
+    {
+      "scene": 1,
+      "value": "17.7",
+      "source": "PMID 41489910",
+      "quote": "people 65 years and older comprised 17.7% of the total US population but accounted for 47.9% (95% UI, 27.1-66.9) of COVID-19-associated illnesses, 64.3% (95% UI, 53.1-73.4) of outpatient visits, 67.6% (95% UI, 65.9-69.2) of hospitalizations, and 81.2% (95% UI, 70.2-90.6) of deaths"
+    },
+    {
+      "scene": 1,
+      "value": "81.2",
+      "source": "PMID 41489910",
+      "quote": "people 65 years and older comprised 17.7% of the total US population but accounted for 47.9% (95% UI, 27.1-66.9) of COVID-19-associated illnesses, 64.3% (95% UI, 53.1-73.4) of outpatient visits, 67.6% (95% UI, 65.9-69.2) of hospitalizations, and 81.2% (95% UI, 70.2-90.6) of deaths"
+    },
+    {
+      "scene": 1,
+      "value": "8",
+      "source": "PMID 41489910",
+      "quote": "people 65 years and older comprised 17.7% of the total US population but accounted for 47.9% (95% UI, 27.1-66.9) of COVID-19-associated illnesses, 64.3% (95% UI, 53.1-73.4) of outpatient visits, 67.6% (95% UI, 65.9-69.2) of hospitalizations, and 81.2% (95% UI, 70.2-90.6) of deaths",
+      "from": "81.2",
+      "derivation": "81.2% → 約8割"
+    },
+    {
+      "scene": 1,
+      "value": "2023",
+      "source": "PMID 41489910",
+      "quote": "72 176 participants from October 2023 to September 2024 (surveillance period, 2023-2024)"
+    },
+    {
+      "scene": 1,
+      "value": "2024",
+      "source": "PMID 41489910",
+      "quote": "72 176 participants from October 2023 to September 2024 (surveillance period, 2023-2024)"
+    },
+    {
+      "scene": 1,
+      "value": "10",
+      "source": "PMID 41489910",
+      "quote": "72 176 participants from October 2023 to September 2024",
+      "from": "October 2023",
+      "derivation": "October → 10月"
+    },
+    {
+      "scene": 1,
+      "value": "9",
+      "source": "PMID 41489910",
+      "quote": "72 176 participants from October 2023 to September 2024",
+      "from": "September 2024",
+      "derivation": "September → 9月"
+    },
+    {
+      "scene": 2,
+      "value": "7.01",
+      "source": "PMID 35172054",
+      "quote": "the incidence was 0.77% (3 of 389 patients) in the nirmatrelvir group, with 0 deaths, as compared with 7.01% (27 of 385 patients) in the placebo group"
+    },
+    {
+      "scene": 2,
+      "value": "0.77",
+      "source": "PMID 35172054",
+      "quote": "the incidence was 0.77% (3 of 389 patients) in the nirmatrelvir group, with 0 deaths, as compared with 7.01% (27 of 385 patients) in the placebo group"
+    },
+    {
+      "scene": 2,
+      "value": "0.7",
+      "source": "PMID 42019019",
+      "quote": "14 of 1698 participants (0.8%) in the nirmatrelvir-ritonavir group and 11 of 1673 participants (0.7%) in the usual-care group were hospitalized or died"
+    },
+    {
+      "scene": 2,
+      "value": "0.8",
+      "source": "PMID 42019019",
+      "quote": "14 of 1698 participants (0.8%) in the nirmatrelvir-ritonavir group and 11 of 1673 participants (0.7%) in the usual-care group were hospitalized or died"
+    },
+    {
+      "scene": 3,
+      "value": "65",
+      "source": "PMID 42295789",
+      "quote": "Among immunocompetent adults 65 years and older (122 663 ED/UC encounters and 63 958 hospitalizations), estimated VE was 26% (95% CI, 22%-30%) against COVID-19-associated ED/UC encounters, 35% (95% CI, 29%-40%) against COVID-19-associated hospitalization, and 41% (95% CI, 28%-52%) against COVID-19-associated critical illness 7 to 299 days after vaccination"
+    },
+    {
+      "scene": 3,
+      "value": "35",
+      "source": "PMID 42295789",
+      "quote": "Among immunocompetent adults 65 years and older (122 663 ED/UC encounters and 63 958 hospitalizations), estimated VE was 26% (95% CI, 22%-30%) against COVID-19-associated ED/UC encounters, 35% (95% CI, 29%-40%) against COVID-19-associated hospitalization, and 41% (95% CI, 28%-52%) against COVID-19-associated critical illness 7 to 299 days after vaccination"
+    },
+    {
+      "scene": 3,
+      "value": "41",
+      "source": "PMID 42295789",
+      "quote": "Among immunocompetent adults 65 years and older (122 663 ED/UC encounters and 63 958 hospitalizations), estimated VE was 26% (95% CI, 22%-30%) against COVID-19-associated ED/UC encounters, 35% (95% CI, 29%-40%) against COVID-19-associated hospitalization, and 41% (95% CI, 28%-52%) against COVID-19-associated critical illness 7 to 299 days after vaccination"
+    },
+    {
+      "scene": 3,
+      "value": "2024",
+      "source": "PMID 42295789",
+      "quote": "To assess the effectiveness of 2024-2025 COVID-19 vaccines against medically attended COVID-19"
+    },
+    {
+      "scene": 3,
+      "value": "25",
+      "source": "PMID 42295789",
+      "quote": "To assess the effectiveness of 2024-2025 COVID-19 vaccines against medically attended COVID-19"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "ニルマトレルビル・リトナビル（パキロビッド）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書（2026年12月改訂 第11版）「SARS-CoV-2による感染症」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6250120X1027_1_11 （sources/PMDA-paxlovid.txt）",
+      "scene": 2
+    },
+    {
+      "treatment": "新型コロナワクチン",
+      "status": "approved",
+      "evidence": "PMDA 添付文書 コミナティ筋注シリンジ12歳以上用「SARS-CoV-2による感染症の予防」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_631341DG1028_1_06 （sources/PMDA-comirnaty.txt）／ 厚生労働省 令和8年度リーフレット：ファイザー・モデルナ・第一三共・Meiji Seika ファルマ・武田薬品のワクチンを定期接種に使用 https://www.mhlw.go.jp/content/001751687.pdf",
+      "scene": 3
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 2,
+      "value": "2",
+      "reason": "試験の数・グラフの棒の数（数値データではない）"
+    }
+  ],
+  "youtube": {
+    "title": "海外の新型コロナ研究の今：高齢者・薬・ワクチン【30秒でわかるエビデンス】",
+    "summary": "アメリカの推計（2023年10月〜2024年9月）では、新型コロナで亡くなった人の81.2%が65歳以上でした。飲み薬パキロビッドは、未接種の高リスクの人の試験では入院・死亡が減りましたが（0.77%と7.01%）、接種済みの人が対象の英国の試験では減りませんでした（0.8%と0.7%）。アメリカの観察研究では、65歳以上のワクチンの有効率は入院に対して35%と推定され、時間とともに下がりました。薬やワクチンについては主治医に相談してください。",
+    "tags": [
+      "新型コロナ",
+      "COVID-19",
+      "ワクチン",
+      "パキロビッド",
+      "高齢者"
+    ],
+    "hashtags": [
+      "#新型コロナ",
+      "#ワクチン"
+    ]
+  }
+}

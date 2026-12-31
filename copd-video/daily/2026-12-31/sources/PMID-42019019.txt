@@ -1,0 +1,14 @@
+PMID: 42019019
+Title: Oral Nirmatrelvir-Ritonavir for Covid-19 in Higher-Risk Outpatients.
+Authors: Butler CC, Pinto AD, Harris V, Holmes J, Rahman NM, Cureton L, Hayward G, Richards DB, Lowe DM, Standing JF, Breuer J, Hood K, Png ME, Petrou S, Dorward J, Patel MG, Thomas NPB, Evans P, Hart ND, Jani BD, Hosseini B, Murthy S, McBrien K, Condon A, McDonald EG, Daley P, Greiver M, da Costa BR, Selby P, Jüni P, Lee TC, Shi H, Detry MA, Saunders CT, Fitzgerald M, Berry NS, Saville BR, Khoo SH, Nguyen-Van-Tam JS, Hobbs FDR, Yu LM, Little P, PANORAMIC Trial and CanTreatCOVID Trial Collaborative Groups
+Journal: N Engl J Med. 2026;394(16):1583-1594
+DOI: 10.1056/NEJMoa2502457
+
+Abstract:
+BACKGROUND: Nirmatrelvir-ritonavir has been shown to reduce progression to severe illness from severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) in unvaccinated high-risk outpatients. The effectiveness of nirmatrelvir-ritonavir in persons who have been vaccinated, infected naturally, or both is unclear.
+
+METHODS: In two open-label platform trials (PANORAMIC in the United Kingdom and CanTreatCOVID in Canada), we enrolled higher-risk adults (≥50 years of age or ≥18 years of age with coexisting conditions) in the community who tested positive for SARS-CoV-2 and had been unwell for 5 days or less. The participants were randomly assigned to receive usual care plus nirmatrelvir (300 mg)-ritonavir (100 mg) twice a day for 5 days or to receive usual care alone. The primary outcome was hospitalization or death from any cause within 28 days after randomization.
+
+RESULTS: From December 8, 2021, to September 30, 2024, a total of 3516 participants in the PANORAMIC trial and 716 participants in the CanTreatCOVID trial underwent randomization. In the PANORAMIC trial, 14 of 1698 participants (0.8%) in the nirmatrelvir-ritonavir group and 11 of 1673 participants (0.7%) in the usual-care group were hospitalized or died (adjusted odds ratio, 1.18; 95% Bayesian credible interval, 0.55 to 2.62; probability of superiority, 0.334). In the CanTreatCOVID trial, 2 of 343 participants (0.6%) in the nirmatrelvir-ritonavir group and 4 of 324 participants (1.2%) in the usual-care group were hospitalized or died (adjusted odds ratio, 0.48; 95% Bayesian credible interval, 0.08 to 2.23; probability of superiority, 0.830). In a substudy involving 634 participants, viral load was reduced by the end of treatment with nirmatrelvir-ritonavir. Serious adverse events with nirmatrelvir-ritonavir were reported in 9 participants in the PANORAMIC trial and in 4 participants in the CanTreatCOVID trial.
+
+CONCLUSIONS: In two open-label trials, nirmatrelvir-ritonavir did not reduce the incidence of hospitalization or death among vaccinated higher-risk participants with SARS-CoV-2 infection. (Funded by the National Institute for Health and Care Research, and others; PANORAMIC ISRCTN number, 2021-005748-31; CanTreatCOVID ClinicalTrials.gov number, NCT05614349.).
