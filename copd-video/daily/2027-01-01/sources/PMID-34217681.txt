@@ -1,0 +1,16 @@
+PMID: 34217681
+Title: Impact of Antifibrotic Therapy on Mortality and Acute Exacerbation in Idiopathic Pulmonary Fibrosis: A Systematic Review and Meta-Analysis.
+Authors: Petnak T, Lertjitbanjong P, Thongprayoon C, Moua T
+Journal: Chest. 2021;160(5):1751-1763
+DOI: 10.1016/j.chest.2021.06.049
+
+Abstract:
+BACKGROUND: Idiopathic pulmonary fibrosis (IPF) is a progressive fibrosing interstitial lung disease associated with significant morbidity and mortality. Nintedanib and pirfenidone are two antifibrotic medications currently approved for slowing the rate of lung function decline in IPF, but data on treatment effect on mortality and risk of acute exacerbation (AE) remains limited or unknown.
+
+RESEARCH QUESTION: Does antifibrotic treatment decrease risk of mortality and AE?
+
+STUDY DESIGN AND METHODS: A comprehensive search of several databases, including Ovid MEDLINE(R), Ovid Embase, Ovid Cochrane Central Register of Controlled Trials, Ovid Cochrane Database of Systematic Reviews, and Scopus, was conducted. Studies were included if they were original articles comparing mortality or AE events in IPF patients with and without antifibrotic treatment. Relative risk (RR) with 95%CI was pooled using random-effects meta-analyses with inverse variance method, assessing two primary outcomes of all-cause mortality and AE risk.
+
+RESULTS: A total of 12,956 patients across 26 studies (eight randomized controlled trials and 18 cohort studies) were included in the meta-analysis. Antifibrotic treatment was associated with decreased risk of all-cause mortality with a pooled RR of 0.55 (95% CI, 0.45-0.66) and I^2^ of 82%. This effect was consistent across additional subgroup analyses, including stratification by study type, risk of bias, duration of follow-up, and antifibrotic subtype. Antifibrotic treatment also reduced the risk of AE, with a pooled RR of 0.63 (95% CI, 0.53-0.76), and I^2^ of 0%. Effect on AE risk was consistent across subgroup analyses by study type and for nintedanib but not for pirfenidone.
+
+INTERPRETATION: Antifibrotic treatment appears to reduce the risk of all-cause mortality and AE in IPF. Despite greater heterogeneity with pooled analysis, its effect was robust in subgroup analyses by study type, duration of follow-up, and antifibrotic subtype.
