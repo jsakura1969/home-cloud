@@ -1,0 +1,215 @@
+{
+  "date": "2027-01-01j",
+  "edition": "japan",
+  "topicId": "ip-acute-exacerbation",
+  "theme": "日本の間質性肺炎の急性増悪",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "間質性肺炎の急性増悪",
+      "title": "急な悪化を<br>知っておく",
+      "sub": "間質性肺炎が急に悪化する<br>急性増悪の日本の研究"
+    },
+    {
+      "type": "duo",
+      "label": "5年以内に急性増悪が起こる割合（推定）",
+      "cards": [
+        {
+          "name": "項目なし",
+          "value": "7.7%",
+          "sub": "低めのグループ",
+          "tone": "muted"
+        },
+        {
+          "name": "1項目",
+          "value": "17.7%",
+          "sub": "中間のグループ"
+        },
+        {
+          "name": "2項目以上",
+          "value": "28.7%",
+          "sub": "高めのグループ"
+        }
+      ],
+      "note": "項目：CTの蜂の巣状の影・75歳超・LDH高値<br>原因不明の間質性肺炎889人",
+      "src": "Karayama M, et al. Eur Respir J 2023｜PMID 36822633"
+    },
+    {
+      "type": "compare",
+      "label": "急性増悪後90日の生存（%）",
+      "bars": [
+        {
+          "name": "ステロイド＋偽薬",
+          "value": 89.2,
+          "tone": "muted"
+        },
+        {
+          "name": "＋トロンボモデュリン",
+          "value": 72.5,
+          "tone": "accent"
+        }
+      ],
+      "caption": "薬を足しても<b>生存は改善せず</b>",
+      "note": "日本の27施設の試験。統計的な差はなし<br>※この病気への使用は日本では承認されていません",
+      "src": "Kondoh Y, et al. Am J Respir Crit Care Med 2020｜PMID 31917621"
+    },
+    {
+      "type": "stat",
+      "label": "急性増悪が起こりうると知っていた人",
+      "count": 46.9,
+      "unit": "%",
+      "sub": "間質性肺疾患で亡くなった患者<br>ご遺族296人への全国調査",
+      "note": "ご遺族から見た評価",
+      "src": "Koyauchi T, et al. Ann Am Thorac Soc 2025｜PMID 39513985"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "急な息切れは",
+        "すぐ相談"
+      ],
+      "take": "もしものときの連絡先と対応を<br>主治医と決めておこう",
+      "src": "PMID 36822633／PMID 31917621／PMID 39513985"
+    }
+  ],
+  "narration": [
+    "間質性肺炎の急な悪化、知っていますか？",
+    "五年以内に起こる割合は、リスクが高い人で約二十九パーセントと推定。",
+    "日本では未承認の使い方ですが、血栓を防ぐ薬を足しても生存は改善しませんでした。",
+    "亡くなった患者で、急性増悪を知っていた人は約半数でした。",
+    "急に息切れが強くなったら、すぐ主治医に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "5",
+      "source": "PMID 36822633",
+      "quote": "In a combined cohort, the estimated cumulative risks for AE-IIPs at 1, 2, 3, 5 and 10 years were 1.9%, 3.5%, 5.1%, 7.7% and 12.9%, respectively, in the total score 0 group; 4.7%, 8.3%, 12.0%, 17.7% and 28.4%, respectively, in the total score 1 group; and 8.0%, 14.2%, 19.7%, 28.7% and 43.0%, respectively, in the total score ≥2 group"
+    },
+    {
+      "scene": 1,
+      "value": "7.7",
+      "source": "PMID 36822633",
+      "quote": "In a combined cohort, the estimated cumulative risks for AE-IIPs at 1, 2, 3, 5 and 10 years were 1.9%, 3.5%, 5.1%, 7.7% and 12.9%, respectively, in the total score 0 group; 4.7%, 8.3%, 12.0%, 17.7% and 28.4%, respectively, in the total score 1 group; and 8.0%, 14.2%, 19.7%, 28.7% and 43.0%, respectively, in the total score ≥2 group"
+    },
+    {
+      "scene": 1,
+      "value": "17.7",
+      "source": "PMID 36822633",
+      "quote": "In a combined cohort, the estimated cumulative risks for AE-IIPs at 1, 2, 3, 5 and 10 years were 1.9%, 3.5%, 5.1%, 7.7% and 12.9%, respectively, in the total score 0 group; 4.7%, 8.3%, 12.0%, 17.7% and 28.4%, respectively, in the total score 1 group; and 8.0%, 14.2%, 19.7%, 28.7% and 43.0%, respectively, in the total score ≥2 group"
+    },
+    {
+      "scene": 1,
+      "value": "28.7",
+      "source": "PMID 36822633",
+      "quote": "In a combined cohort, the estimated cumulative risks for AE-IIPs at 1, 2, 3, 5 and 10 years were 1.9%, 3.5%, 5.1%, 7.7% and 12.9%, respectively, in the total score 0 group; 4.7%, 8.3%, 12.0%, 17.7% and 28.4%, respectively, in the total score 1 group; and 8.0%, 14.2%, 19.7%, 28.7% and 43.0%, respectively, in the total score ≥2 group"
+    },
+    {
+      "scene": 1,
+      "value": "1",
+      "source": "PMID 36822633",
+      "quote": "In a combined cohort, the estimated cumulative risks for AE-IIPs at 1, 2, 3, 5 and 10 years were 1.9%, 3.5%, 5.1%, 7.7% and 12.9%, respectively, in the total score 0 group; 4.7%, 8.3%, 12.0%, 17.7% and 28.4%, respectively, in the total score 1 group; and 8.0%, 14.2%, 19.7%, 28.7% and 43.0%, respectively, in the total score ≥2 group"
+    },
+    {
+      "scene": 1,
+      "value": "2",
+      "source": "PMID 36822633",
+      "quote": "In a combined cohort, the estimated cumulative risks for AE-IIPs at 1, 2, 3, 5 and 10 years were 1.9%, 3.5%, 5.1%, 7.7% and 12.9%, respectively, in the total score 0 group; 4.7%, 8.3%, 12.0%, 17.7% and 28.4%, respectively, in the total score 1 group; and 8.0%, 14.2%, 19.7%, 28.7% and 43.0%, respectively, in the total score ≥2 group",
+      "from": "≥2",
+      "derivation": "total score ≥2 → 2項目以上（1項目1点）"
+    },
+    {
+      "scene": 1,
+      "value": "75",
+      "source": "PMID 36822633",
+      "quote": "1 point each was added for honeycombing on high-resolution computed tomography (H), age >75 years (A) and lactate dehydrogenase level >222 U·L^-1^ (L)"
+    },
+    {
+      "scene": 1,
+      "value": "889",
+      "source": "PMID 36822633",
+      "quote": "Exploratory cohort Validation cohort Combined cohort Patients 487 402 889"
+    },
+    {
+      "scene": 2,
+      "value": "90",
+      "source": "PMID 31917621",
+      "quote": "The survival proportions on Day 90 were 72.5% (29 of 40) in the thrombomodulin alfa group and 89.2% (33 of 37) in the placebo group"
+    },
+    {
+      "scene": 2,
+      "value": "89.2",
+      "source": "PMID 31917621",
+      "quote": "The survival proportions on Day 90 were 72.5% (29 of 40) in the thrombomodulin alfa group and 89.2% (33 of 37) in the placebo group"
+    },
+    {
+      "scene": 2,
+      "value": "72.5",
+      "source": "PMID 31917621",
+      "quote": "The survival proportions on Day 90 were 72.5% (29 of 40) in the thrombomodulin alfa group and 89.2% (33 of 37) in the placebo group"
+    },
+    {
+      "scene": 2,
+      "value": "27",
+      "source": "PMID 31917621",
+      "quote": "phase 3 study conducted at 27 sites in Japan involved patients with an acute exacerbation"
+    },
+    {
+      "scene": 3,
+      "value": "46.9",
+      "source": "PMID 39513985",
+      "quote": "138 (46.9%; 95% CI, 41.1-52.8%) recognized that their disease could have AE"
+    },
+    {
+      "scene": 3,
+      "value": "296",
+      "source": "PMID 39513985",
+      "quote": "A total of 296 patients whose caregivers completed questionnaires were analyzed"
+    }
+  ],
+  "japanStudies": [
+    {
+      "source": "PMID 36822633",
+      "reason": "浜松の3施設の多施設研究。本文に「only evaluated Japanese patients with IIPs」"
+    },
+    {
+      "source": "PMID 31917621",
+      "reason": "日本の27施設で行われた第3相試験"
+    },
+    {
+      "source": "PMID 39513985",
+      "reason": "日本の全国遺族調査（著者の所属は日本の医療機関）"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "ステロイド（プレドニゾロン等。試験では両群に使用）",
+      "status": "approved",
+      "evidence": "PMDA 添付文書情報 プレドニゾロン錠「タケダ」：効能又は効果に「びまん性間質性肺炎（肺線維症）（放射線肺臓炎を含む）」 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/400061_2456001F1353_2_12 （sources/PMDA-prednisolone.txt）。画面では製品名・用量に触れない"
+    },
+    {
+      "treatment": "トロンボモデュリン アルファ（リコモジュリン）の特発性肺線維症の急性増悪への使用",
+      "status": "not-approved",
+      "scene": 2,
+      "note": "※この病気への使用は日本では承認されていません",
+      "evidence": "PMDA 添付文書 リコモジュリン点滴静注用12800（2026年4月改訂 第3版）：効能・効果は「汎発性血管内血液凝固症（DIC）」のみ https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/100898_3339401D1027_1_16 （sources/PMDA-recomodulin.txt）"
+    }
+  ],
+  "plainNumbers": [],
+  "youtube": {
+    "title": "日本の間質性肺炎の急性増悪：知っていた人は約半数【30秒でわかるエビデンス】",
+    "summary": "日本の3施設の研究では、原因不明の間質性肺炎で急性増悪が5年以内に起こる割合は、リスク項目の数により7.7〜28.7%と推定されました。日本の27施設の試験では、ステロイドにトロンボモデュリンを足しても90日の生存は改善しませんでした（72.5%と89.2%、統計的な差なし）。この病気への使用は日本では承認されていません。全国の遺族調査では、急性増悪が起こりうると知っていた患者は46.9%でした。急に息切れが強くなったら、すぐ主治医に相談してください。",
+    "tags": [
+      "間質性肺炎",
+      "特発性肺線維症",
+      "急性増悪",
+      "IPF",
+      "息切れ"
+    ],
+    "hashtags": [
+      "#間質性肺炎",
+      "#肺線維症"
+    ]
+  }
+}
