@@ -755,8 +755,17 @@
     {
       "id": "pneumoconiosis-asbestos",
       "title": "じん肺・アスベスト",
-      "status": "todo",
-      "hint": "職業性肺疾患・中皮腫の疫学。日本版：厚労省の中皮腫死亡（人口動態統計）・労災の統計 【日本：治療の紹介は原則なし】"
+      "status": "done",
+      "hint": "職業性肺疾患・中皮腫の疫学。日本版：厚労省の中皮腫死亡（人口動態統計）・労災の統計 【日本：治療の紹介は原則なし】",
+      "jp": {
+        "status": "done",
+        "date": "2027-01-02j",
+        "number": 51,
+        "video": "daily/2027-01-02j/short.mp4"
+      },
+      "date": "2027-01-02",
+      "number": 51,
+      "video": "daily/2027-01-02/short.mp4"
     },
     {
       "id": "exercise-lung",

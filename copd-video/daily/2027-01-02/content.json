@@ -1,0 +1,209 @@
+{
+  "date": "2027-01-02",
+  "edition": "world",
+  "region": "global",
+  "topicId": "pneumoconiosis-asbestos",
+  "theme": "世界のアスベストと肺の病気",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "アスベスト（石綿）",
+      "title": "昔の粉じん<br>今も影響",
+      "sub": "吸い込んでから長い年月をへて<br>肺の病気が起こることがある"
+    },
+    {
+      "type": "stat",
+      "label": "仕事のアスベストによる死亡（推計）",
+      "count": 21.7,
+      "unit": "万人",
+      "sub": "2021年・世界<br>肺がんと中皮腫の合計",
+      "note": "うち中皮腫は約3万人。中皮腫は<br>肺を包む膜などにできるがん",
+      "src": "Li WZ, et al. BMJ Public Health 2025｜PMID 40661254"
+    },
+    {
+      "type": "compare",
+      "label": "中皮腫と新たに診断された人（万人/年）",
+      "bars": [
+        {
+          "name": "1990年",
+          "value": 1.6,
+          "tone": "muted"
+        },
+        {
+          "name": "2021年",
+          "value": 3.2,
+          "tone": "accent"
+        }
+      ],
+      "caption": "人数は<b>約2倍</b>に",
+      "note": "世界の推計。高齢化などをならした<br>人口あたりの率は、ゆるやかに減少",
+      "src": "Jin W, et al. Lung Cancer 2025｜PMID 40215614／Luan S, et al. Cancer Epidemiol 2025｜PMID 40782460"
+    },
+    {
+      "type": "compare",
+      "label": "肺がんのリスク（オッズ比）",
+      "bars": [
+        {
+          "name": "どちらもなし",
+          "value": 1,
+          "tone": "muted"
+        },
+        {
+          "name": "石綿のみ",
+          "value": 1.7,
+          "tone": "accent2"
+        },
+        {
+          "name": "喫煙のみ",
+          "value": 5.65,
+          "tone": "accent2"
+        },
+        {
+          "name": "石綿＋喫煙",
+          "value": 8.7,
+          "tone": "accent"
+        }
+      ],
+      "caption": "石綿と喫煙が<b>重なると高い</b>",
+      "note": "17件の観察研究のまとめ",
+      "src": "Ngamwong Y, et al. PLoS One 2015｜PMID 26274395"
+    },
+    {
+      "type": "close",
+      "kicker": "まとめ",
+      "lines": [
+        "吸った人は",
+        "禁煙と相談"
+      ],
+      "take": "心当たりがあり、息切れや<br>せきが続くときは受診しよう",
+      "src": "PMID 40661254／PMID 40215614／PMID 40782460／PMID 26274395"
+    }
+  ],
+  "narration": [
+    "アスベストの影響は、何十年もたって現れることも。",
+    "仕事で吸ったアスベストによる死亡は、世界で年間約二十二万人と推計。",
+    "アスベストと関係が深いチュウヒシュの診断は、約三十年で二倍ほどに増えました。",
+    "肺がんのリスクは、アスベストと喫煙が重なると特に高いと報告。",
+    "昔の仕事に心当たりがある人は、禁煙し、医師に相談しましょう。"
+  ],
+  "claims": [
+    {
+      "scene": 1,
+      "value": "21.7",
+      "source": "PMID 40661254",
+      "quote": "In 2021, an estimated 216 535 deaths from ARTCs (including 29 619 from mesothelioma and 189 398 from lung cancer)",
+      "from": "216 535",
+      "derivation": "216,535人 → 約21.7万人"
+    },
+    {
+      "scene": 1,
+      "value": "2021",
+      "source": "PMID 40661254",
+      "quote": "In 2021, an estimated 216 535 deaths from ARTCs (including 29 619 from mesothelioma and 189 398 from lung cancer)"
+    },
+    {
+      "scene": 1,
+      "value": "3",
+      "source": "PMID 40661254",
+      "quote": "In 2021, an estimated 216 535 deaths from ARTCs (including 29 619 from mesothelioma and 189 398 from lung cancer)",
+      "from": "29 619",
+      "derivation": "29,619人 → 約3万人"
+    },
+    {
+      "scene": 2,
+      "value": "2021",
+      "source": "PMID 40215614",
+      "quote": "In 2021, global incident cases of mesothelioma slightly increased to 31,908 [29,643, 34,115]"
+    },
+    {
+      "scene": 2,
+      "value": "3.2",
+      "source": "PMID 40215614",
+      "quote": "In 2021, global incident cases of mesothelioma slightly increased to 31,908 [29,643, 34,115]",
+      "from": "31,908",
+      "derivation": "31,908人 → 約3.2万人"
+    },
+    {
+      "scene": 2,
+      "value": "1990",
+      "source": "PMID 40215614",
+      "quote": "approximately double the number in 1990 (16,493 [15,325, 17,783])"
+    },
+    {
+      "scene": 2,
+      "value": "1.6",
+      "source": "PMID 40215614",
+      "quote": "approximately double the number in 1990 (16,493 [15,325, 17,783])",
+      "from": "16,493",
+      "derivation": "16,493人 → 約1.6万人"
+    },
+    {
+      "scene": 2,
+      "value": "2",
+      "source": "PMID 40215614",
+      "quote": "approximately double the number in 1990 (16,493 [15,325, 17,783])",
+      "from": "approximately double",
+      "derivation": "approximately double → 約2倍"
+    },
+    {
+      "scene": 3,
+      "value": "1.7",
+      "source": "PMID 26274395",
+      "quote": "odds ratios for the disease (95% CI) were (i) 1.70 (A+S-, 1.31-2.21), (ii) 5.65; (A-S+, 3.38-9.42), (iii) 8.70 (A+S+, 5.8-13.10)",
+      "from": "1.70",
+      "derivation": "1.70 → 1.7"
+    },
+    {
+      "scene": 3,
+      "value": "5.65",
+      "source": "PMID 26274395",
+      "quote": "odds ratios for the disease (95% CI) were (i) 1.70 (A+S-, 1.31-2.21), (ii) 5.65; (A-S+, 3.38-9.42), (iii) 8.70 (A+S+, 5.8-13.10)"
+    },
+    {
+      "scene": 3,
+      "value": "8.7",
+      "source": "PMID 26274395",
+      "quote": "odds ratios for the disease (95% CI) were (i) 1.70 (A+S-, 1.31-2.21), (ii) 5.65; (A-S+, 3.38-9.42), (iii) 8.70 (A+S+, 5.8-13.10)",
+      "from": "8.70",
+      "derivation": "8.70 → 8.7"
+    },
+    {
+      "scene": 3,
+      "value": "17",
+      "source": "PMID 26274395",
+      "quote": "All case-control (N = 10) and cohort (N = 7) studies were included in the analysis",
+      "from": "10",
+      "derivation": "症例対照研究10件＋コホート研究7件＝17件"
+    }
+  ],
+  "japan": [
+    {
+      "treatment": "禁煙",
+      "status": "not-applicable",
+      "evidence": "薬・機器ではない（特定の禁煙補助薬には触れない）"
+    }
+  ],
+  "plainNumbers": [
+    {
+      "scene": 3,
+      "value": "1",
+      "reason": "オッズ比の基準（石綿も喫煙もない群＝1）"
+    }
+  ],
+  "youtube": {
+    "title": "世界のアスベストと肺の病気：死亡は年約22万人と推計【30秒でわかるエビデンス】",
+    "summary": "世界疾病負荷研究（GBD 2021）を使った分析では、仕事で吸ったアスベスト（石綿）による肺がんと中皮腫の死亡は、2021年に世界で約21.7万人と推計されました。中皮腫と新たに診断された人は1990年の約1.6万人から2021年の約3.2万人に増えましたが、年齢調整した率はゆるやかに減っています。17件の観察研究のまとめでは、肺がんのリスクは石綿と喫煙が重なると特に高いと報告されています。心当たりがあり、息切れやせきが続くときは受診してください。",
+    "tags": [
+      "アスベスト",
+      "石綿",
+      "中皮腫",
+      "肺がん",
+      "じん肺",
+      "禁煙"
+    ],
+    "hashtags": [
+      "#アスベスト",
+      "#中皮腫"
+    ]
+  }
+}

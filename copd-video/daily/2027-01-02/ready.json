@@ -1,0 +1,16 @@
+{
+  "date": "2027-01-02",
+  "topicId": "pneumoconiosis-asbestos",
+  "edition": "world",
+  "number": 51,
+  "checks": [
+    "topic pneumoconiosis-asbestos",
+    "12 claims verified against 4 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -14.4 LUFS peak -2.9",
+    "metadata.json"
+  ],
+  "createdAt": "2027-01-02T13:46:51.224Z"
+}
