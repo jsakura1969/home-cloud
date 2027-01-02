@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-02j",
+  "topicId": "pneumoconiosis-asbestos",
+  "edition": "japan",
+  "number": 51,
+  "checks": [
+    "topic pneumoconiosis-asbestos（日本版）",
+    "日本のデータ 19 件",
+    "19 claims verified against 3 source files",
+    "hyperframes lint",
+    "layout (no overflow / unexpected wraps)",
+    "narration fits every scene",
+    "media: 30s 1080x1920 aac -13.9 LUFS peak -2.9",
+    "metadata.json"
+  ],
+  "createdAt": "2027-01-02T13:46:50.068Z"
+}
